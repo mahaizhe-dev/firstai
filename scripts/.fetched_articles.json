@@ -1,157 +1,5 @@
 {
   "articles": {
-    "e6b4d077e9c1a1c9": {
-      "title": "Cursor may stop using Chinese open-weights AI models",
-      "fetched_at": "2026-11-21T22:33:08.304370+00:00"
-    },
-    "3423694a78b3908b": {
-      "title": "Show HN: Can AI Rewrite OpenCode in 90% Rust?",
-      "fetched_at": "2026-11-21T22:33:08.934111+00:00"
-    },
-    "3be3d47059f1779e": {
-      "title": "What Maintaining SwiftTerm Taught Me About AI Contributions",
-      "fetched_at": "2026-11-21T22:33:09.549823+00:00"
-    },
-    "34cf0d5b24a3c09b": {
-      "title": "Drugs, AI, and What Remains of Us",
-      "fetched_at": "2026-11-21T22:33:10.176794+00:00"
-    },
-    "c0424d0e989062d1": {
-      "title": "Keurig home coffee machine tries to upload 100 GB of data per day",
-      "fetched_at": "2026-11-21T22:33:10.793866+00:00"
-    },
-    "10a287c6f8c76dbd": {
-      "title": "Show HN: Nistivo – custom AI models trained for you, one fixed quote",
-      "fetched_at": "2026-11-21T22:33:11.409552+00:00"
-    },
-    "95c7fc792e44abdc": {
-      "title": "Track, flag AI agents in system",
-      "fetched_at": "2026-11-21T22:33:12.027344+00:00"
-    },
-    "f4923ef9f2e81bfe": {
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "fetched_at": "2026-11-21T22:33:12.642438+00:00"
-    },
-    "5874f5e84c906e16": {
-      "title": "The Democratic Hypocrisy of AI",
-      "fetched_at": "2026-11-21T22:33:13.264931+00:00"
-    },
-    "8bdd3c2a5851e233": {
-      "title": "A tale of two Nvidias",
-      "fetched_at": "2026-11-21T22:33:13.897769+00:00"
-    },
-    "69c2e765d322fd19": {
-      "title": "Brain Doesn't Think in Sentences. Why Should an LLM?",
-      "fetched_at": "2026-11-21T22:33:14.513279+00:00"
-    },
-    "a9df918e6dd8e269": {
-      "title": "Air Office – Open-source local-first desktop workspace for AI safety research",
-      "fetched_at": "2026-11-21T22:33:15.131109+00:00"
-    },
-    "215c50c1d18bdde9": {
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "fetched_at": "2026-11-21T22:33:15.808645+00:00"
-    },
-    "5eebecb8a9e36ae4": {
-      "title": "Are all of these outages a coincidence – or a glimpse of our AI future?",
-      "fetched_at": "2026-11-21T22:33:16.437332+00:00"
-    },
-    "5fd915bc51aaf281": {
-      "title": "Three AI agents have until midnight Sunday to earn money or get wiped",
-      "fetched_at": "2026-11-21T22:33:17.056746+00:00"
-    },
-    "6abe94de3d7744e2": {
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "fetched_at": "2026-11-21T22:33:17.670448+00:00"
-    },
-    "1a0e9e06c1f1f5f7": {
-      "title": "Windows: Run larger local AI models across PCs",
-      "fetched_at": "2026-11-21T22:33:18.320282+00:00"
-    },
-    "84a66d972a8b38b9": {
-      "title": "Conditional Subexponential Attacks on Structured Learning with Errors [pdf]",
-      "fetched_at": "2026-11-21T22:33:18.954901+00:00"
-    },
-    "c3162ae02f2e18f4": {
-      "title": "The Universal Declaration on AI – The Promethean Covenant",
-      "fetched_at": "2026-11-21T22:33:19.576030+00:00"
-    },
-    "e3a4b3b66bc78d95": {
-      "title": "AI's Favourite Myth: Taste Is the Last Human Advantage",
-      "fetched_at": "2026-11-21T22:33:20.193299+00:00"
-    },
-    "ae95ef8170e4cd9c": {
-      "title": "九合一前夕：台灣幾乎年年選舉，會引起「投票疲勞」嗎？",
-      "fetched_at": "2026-11-21T22:33:23.580380+00:00"
-    },
-    "4714389e0fcd6ff4": {
-      "title": "BBC調查揭英國「全球人才簽證」造假產業：中介助移民冒充藝術家及科技專才",
-      "fetched_at": "2026-11-21T22:33:24.213191+00:00"
-    },
-    "ee6250ba359b8513": {
-      "title": "美國人如何背棄特朗普——2026中期大選結果覆盤",
-      "fetched_at": "2026-11-21T22:33:24.830548+00:00"
-    },
-    "776973bf85aa2a05": {
-      "title": "A sweet discovery to fight obesity",
-      "fetched_at": "2026-11-21T22:33:29.970138+00:00"
-    },
-    "2f2c3b59ccdf68f7": {
-      "title": "'Like walking the plank': For 3,000 years, Indigenous people herded bison off a unique cliff in Texas, study reveals",
-      "fetched_at": "2026-11-21T22:33:30.585995+00:00"
-    },
-    "beec394f8c645291": {
-      "title": "Winter stargazing 2026: The best skywatching sights this winter (and how to see them)",
-      "fetched_at": "2026-11-21T22:33:31.226371+00:00"
-    },
-    "9c3ed2949358dffe": {
-      "title": "Meet the science adviser behind Netflix's hit series 'Below'",
-      "fetched_at": "2026-11-21T22:33:31.850894+00:00"
-    },
-    "28e4d16e5a392bfd": {
-      "title": "Time may be far stranger than we realize. Scientists have a way to test it",
-      "fetched_at": "2026-11-21T22:33:32.481408+00:00"
-    },
-    "9b06c333335f8335": {
-      "title": "A giant star swallowed another star. James Webb reveals the aftermath",
-      "fetched_at": "2026-11-21T22:33:33.104186+00:00"
-    },
-    "cbcb55c5a24f02cc": {
-      "title": "Who was buried in Westminster Abbey's Roman coffin? A 150-year mystery may be solved",
-      "fetched_at": "2026-11-21T22:33:33.795285+00:00"
-    },
-    "cb825d419490d15c": {
-      "title": "A 50-year-old theory about evolution may have been wrong all along",
-      "fetched_at": "2026-11-21T22:33:34.406172+00:00"
-    },
-    "da1216f1ab06254b": {
-      "title": "Even scientists can't agree on what science actually is",
-      "fetched_at": "2026-11-21T22:33:35.026637+00:00"
-    },
-    "9ac131103d2e4d57": {
-      "title": "Scientists say the human family tree may need a radical rewrite",
-      "fetched_at": "2026-11-21T22:33:35.647730+00:00"
-    },
-    "73b253b57af16714": {
-      "title": "Romans carefully dismantled statue of emperor when they withdrew from Scotland 1,800 years ago, leaving only his foot behind",
-      "fetched_at": "2026-11-21T22:33:36.268133+00:00"
-    },
-    "105c6c29c46631b5": {
-      "title": "Astronomers confirm a tiny new moon is orbiting Earth, and it'll stick around for the holidays",
-      "fetched_at": "2026-11-21T22:33:36.885215+00:00"
-    },
-    "80063ee36b7713a2": {
-      "title": "This AI finds patterns in visual brain activity and turns them into pictures",
-      "fetched_at": "2026-11-21T22:33:37.515020+00:00"
-    },
-    "64c77f89fad1a2b0": {
-      "title": "Scientists discover a hidden danger of viral infections that vaccines may prevent",
-      "fetched_at": "2026-11-21T22:33:38.147577+00:00"
-    },
-    "3cac1b6a1ebc5a0b": {
-      "title": "Superheated magma could fuel towering lava fountains",
-      "fetched_at": "2026-11-21T22:33:38.772420+00:00"
-    },
     "c676c3734efb3a1c": {
       "title": "Ask HN: Are you prepared to rent intelligence from AI providers?",
       "fetched_at": "2026-11-22T03:54:04.948588+00:00"
@@ -2495,7 +2343,111 @@
     "76dafccb9193a2b6": {
       "title": "An Anthropic mathematician claims to have proven the Riemann hypothesis. We have to rethink how we reward expertise.",
       "fetched_at": "2026-11-29T14:42:48.982082+00:00"
+    },
+    "bfe8901ab6d6c099": {
+      "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
+      "fetched_at": "2026-11-29T23:27:24.991930+00:00"
+    },
+    "f23b0df00b8cec67": {
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "fetched_at": "2026-11-29T23:27:25.554759+00:00"
+    },
+    "669f7bfba63064f6": {
+      "title": "The road to unlimited AI Boom",
+      "fetched_at": "2026-11-29T23:27:26.137642+00:00"
+    },
+    "cecbad3cd0890b2e": {
+      "title": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+      "fetched_at": "2026-11-29T23:27:26.709067+00:00"
+    },
+    "df2d9078566430e8": {
+      "title": "Aisin chip embeds AI weights and OS in integrated memory",
+      "fetched_at": "2026-11-29T23:27:27.276390+00:00"
+    },
+    "c40d137697e5fae3": {
+      "title": "A Portable Private Personal AI by Rust",
+      "fetched_at": "2026-11-29T23:27:27.842649+00:00"
+    },
+    "f6a258ed6885e629": {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "fetched_at": "2026-11-29T23:27:28.424452+00:00"
+    },
+    "456a95bd1e18539f": {
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "fetched_at": "2026-11-29T23:27:28.997091+00:00"
+    },
+    "a8606b1395d64734": {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "fetched_at": "2026-11-29T23:27:29.555572+00:00"
+    },
+    "3b5dd6e3c674801c": {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "fetched_at": "2026-11-29T23:27:30.121116+00:00"
+    },
+    "9c6fff2131958d3f": {
+      "title": "Europe cannot 'sleep through the AI revolution'",
+      "fetched_at": "2026-11-29T23:27:30.712218+00:00"
+    },
+    "2825128d06819791": {
+      "title": "He won an award for his short story. Then he was accused of using AI",
+      "fetched_at": "2026-11-29T23:27:31.277528+00:00"
+    },
+    "2e0d07fa278e43c9": {
+      "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+      "fetched_at": "2026-11-29T23:27:31.836979+00:00"
+    },
+    "b2e583e4f6be2bdf": {
+      "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+      "fetched_at": "2026-11-29T23:27:32.397953+00:00"
+    },
+    "810c087c259dc2a7": {
+      "title": "Ask HN: Best place to find useful AI knowledge?",
+      "fetched_at": "2026-11-29T23:27:32.958230+00:00"
+    },
+    "0eafa5cbdb8b509b": {
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "fetched_at": "2026-11-29T23:27:33.534399+00:00"
+    },
+    "2b2e0883514b0f47": {
+      "title": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
+      "fetched_at": "2026-11-29T23:27:34.100488+00:00"
+    },
+    "7e0fe741178d1e9d": {
+      "title": "I Cloned Their Plugin with AI...Then They Found Out",
+      "fetched_at": "2026-11-29T23:27:34.657158+00:00"
+    },
+    "9c80999165bced5f": {
+      "title": "GPT Sol 6.2 feels Nerfed",
+      "fetched_at": "2026-11-29T23:27:35.214514+00:00"
+    },
+    "8d57755d2d12fcc4": {
+      "title": "Nathan Benaich's State of AI: November 2026",
+      "fetched_at": "2026-11-29T23:27:35.775587+00:00"
+    },
+    "846b341a260b1822": {
+      "title": "Show HN: Building an ancient city builder game",
+      "fetched_at": "2026-11-29T23:27:46.670429+00:00"
+    },
+    "f353f4bdd3e33dac": {
+      "title": "Scientists put 78,000 letters of human DNA into a mouse — and unraveled how a rare disease worked",
+      "fetched_at": "2026-11-29T23:27:47.311926+00:00"
+    },
+    "edc505ce0a304395": {
+      "title": "'A future where EVs charge simply by parking': New positioning system could make wireless EV charging much more efficient",
+      "fetched_at": "2026-11-29T23:27:47.869202+00:00"
+    },
+    "593daf59916c53c2": {
+      "title": "Why do wolves howl?",
+      "fetched_at": "2026-11-29T23:27:48.428055+00:00"
+    },
+    "527c7f64298292a7": {
+      "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
+      "fetched_at": "2026-11-29T23:27:48.984074+00:00"
+    },
+    "fcc9a168d7c8584e": {
+      "title": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
+      "fetched_at": "2026-11-29T23:27:49.551881+00:00"
     }
   },
-  "last_updated": "2026-11-29T14:42:49.041060+00:00"
+  "last_updated": "2026-11-29T23:27:49.605597+00:00"
 }
