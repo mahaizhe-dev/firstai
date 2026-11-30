@@ -1,93 +1,5 @@
 {
   "articles": {
-    "c676c3734efb3a1c": {
-      "title": "Ask HN: Are you prepared to rent intelligence from AI providers?",
-      "fetched_at": "2026-11-22T03:54:04.948588+00:00"
-    },
-    "8986a2a44c3d2e06": {
-      "title": "Ask HN: Printing documents in the age of AI cyberattacks",
-      "fetched_at": "2026-11-22T03:54:05.531229+00:00"
-    },
-    "c56d1c90e604e71a": {
-      "title": "Can AI Make Its Own Manufacturing Decisions?",
-      "fetched_at": "2026-11-22T03:54:06.127854+00:00"
-    },
-    "8cc3962d17be140d": {
-      "title": "Current Efforts Aren't Enough to Slow the AI Cyber Virus",
-      "fetched_at": "2026-11-22T03:54:06.746055+00:00"
-    },
-    "85f3a26a36fb4d5f": {
-      "title": "Learning the Language of Machine Learning",
-      "fetched_at": "2026-11-22T03:54:07.346701+00:00"
-    },
-    "b962b7a4f1c75ede": {
-      "title": "Together.ai: Prompt Leakage for Requests",
-      "fetched_at": "2026-11-22T03:54:07.943215+00:00"
-    },
-    "1805808eda9fdc6e": {
-      "title": "Since last year, we asked: \"What if AI solved the Riemann Hypothesis?\"",
-      "fetched_at": "2026-11-22T03:54:08.533297+00:00"
-    },
-    "eb9db005cb6c5feb": {
-      "title": "Wall Street Asks What Can Save AI Trade After Anthropic Wipeout",
-      "fetched_at": "2026-11-22T03:54:09.123588+00:00"
-    },
-    "fc589538071166a3": {
-      "title": "The Mythology of Conscious AI",
-      "fetched_at": "2026-11-22T03:54:09.742872+00:00"
-    },
-    "43a9b09dbf7ed2ed": {
-      "title": "The AI cyber threat is here",
-      "fetched_at": "2026-11-22T03:54:10.366677+00:00"
-    },
-    "9633c03be4e78906": {
-      "title": "Apple's iPhone camera chief, an opponent of AI-altered photos, has retired",
-      "fetched_at": "2026-11-22T03:54:10.969705+00:00"
-    },
-    "4e993c39e257d423": {
-      "title": "The No AI Slop Manifesto",
-      "fetched_at": "2026-11-22T03:54:11.580960+00:00"
-    },
-    "f6eec03faf6849e5": {
-      "title": "从深圳到上海，少数派的共创故事还在继续",
-      "fetched_at": "2026-11-22T03:54:12.175639+00:00"
-    },
-    "1e6a31d94b9082b7": {
-      "title": "TonkAI – OpenAI-Compatible Gateway for GPT, Claude, Gemini, DeepSeek, and Qwen",
-      "fetched_at": "2026-11-22T03:54:12.796446+00:00"
-    },
-    "8a0aa00f86a61ecf": {
-      "title": "Show HN: WorldFoundry – AI agents need experience, not just training data",
-      "fetched_at": "2026-11-22T03:54:13.386137+00:00"
-    },
-    "447fe5f751b24509": {
-      "title": "Modular workflow governance and evals for AI-DLC",
-      "fetched_at": "2026-11-22T03:54:13.967823+00:00"
-    },
-    "075f6d7a0839de39": {
-      "title": "Careers in the Age of AI",
-      "fetched_at": "2026-11-22T03:54:14.560269+00:00"
-    },
-    "ad016b9970d3473b": {
-      "title": "Fley AI Update 1.2v a voice AI assistant",
-      "fetched_at": "2026-11-22T03:54:15.144749+00:00"
-    },
-    "d5797a0dc322bfe9": {
-      "title": "Open-source harness and MCP dataset for options trading with AI agents",
-      "fetched_at": "2026-11-22T03:54:15.741173+00:00"
-    },
-    "cd94e2044eced245": {
-      "title": "Say which AI wrote it: AI transparency for Open Source projects",
-      "fetched_at": "2026-11-22T03:54:16.329223+00:00"
-    },
-    "cf3ec7abe9849c89": {
-      "title": "分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
-      "fetched_at": "2026-11-22T03:54:19.481509+00:00"
-    },
-    "9b40f9ea04473b96": {
-      "title": "地球迎來新的「迷你月亮」——它並不孤單",
-      "fetched_at": "2026-11-22T03:54:20.076260+00:00"
-    },
     "3bef6b25785bd8c3": {
       "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
       "fetched_at": "2026-11-22T13:43:56.415636+00:00"
@@ -2447,7 +2359,95 @@
     "fcc9a168d7c8584e": {
       "title": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
       "fetched_at": "2026-11-29T23:27:49.551881+00:00"
+    },
+    "be4d4fb306791794": {
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "fetched_at": "2026-11-30T04:56:49.737790+00:00"
+    },
+    "c6659d7ed7773520": {
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "fetched_at": "2026-11-30T04:56:50.427724+00:00"
+    },
+    "7a885f20733e5624": {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "fetched_at": "2026-11-30T04:56:51.079217+00:00"
+    },
+    "d7acaeff5c7a951c": {
+      "title": "邓小平启动改革开放和一个新超级大国的诞生",
+      "fetched_at": "2026-11-30T04:56:54.168543+00:00"
+    },
+    "48febe9282221b83": {
+      "title": "金正恩將訪華，中方首次定性為「國事訪問」",
+      "fetched_at": "2026-11-30T04:56:54.785787+00:00"
+    },
+    "b514e09736402af9": {
+      "title": "从风光无限到身陷囹圄：一名中国商人的巴拿马沉浮录",
+      "fetched_at": "2026-11-30T04:56:55.431226+00:00"
+    },
+    "4f630cdcce6a23f2": {
+      "title": "特朗普对华立场软化引发两党议员不满",
+      "fetched_at": "2026-11-30T04:56:56.045196+00:00"
+    },
+    "11bedee674c2ca5e": {
+      "title": "菲律賓前總統杜特爾特為何在海牙受審？",
+      "fetched_at": "2026-11-30T04:56:56.683716+00:00"
+    },
+    "11ba31c91d5af831": {
+      "title": "「他們只是不停地殺戮」：菲前總統杜特爾特庭審重揭其暴力禁毒戰爭記憶",
+      "fetched_at": "2026-11-30T04:56:57.312377+00:00"
+    },
+    "ae95ef8170e4cd9c": {
+      "title": "九合一前夕：台灣幾乎年年選舉，會引起「投票疲勞」嗎？",
+      "fetched_at": "2026-11-30T04:56:57.936650+00:00"
+    },
+    "ee6250ba359b8513": {
+      "title": "美國人如何背棄特朗普——2026中期大選結果覆盤",
+      "fetched_at": "2026-11-30T04:56:58.572651+00:00"
+    },
+    "eabf12e6a419304c": {
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "fetched_at": "2026-11-30T04:57:00.165571+00:00"
+    },
+    "a04cfd920a15b7e5": {
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "fetched_at": "2026-11-30T04:57:00.774438+00:00"
+    },
+    "2f2c3b59ccdf68f7": {
+      "title": "'Like walking the plank': For 3,000 years, Indigenous people herded bison off a unique cliff in Texas, study reveals",
+      "fetched_at": "2026-11-30T04:57:01.410847+00:00"
+    },
+    "beec394f8c645291": {
+      "title": "Winter stargazing 2026: The best skywatching sights this winter (and how to see them)",
+      "fetched_at": "2026-11-30T04:57:02.061334+00:00"
+    },
+    "9c3ed2949358dffe": {
+      "title": "Meet the science adviser behind Netflix's hit series 'Below'",
+      "fetched_at": "2026-11-30T04:57:02.675590+00:00"
+    },
+    "28e4d16e5a392bfd": {
+      "title": "Time may be far stranger than we realize. Scientists have a way to test it",
+      "fetched_at": "2026-11-30T04:57:03.289518+00:00"
+    },
+    "9b06c333335f8335": {
+      "title": "A giant star swallowed another star. James Webb reveals the aftermath",
+      "fetched_at": "2026-11-30T04:57:03.910063+00:00"
+    },
+    "cbcb55c5a24f02cc": {
+      "title": "Who was buried in Westminster Abbey's Roman coffin? A 150-year mystery may be solved",
+      "fetched_at": "2026-11-30T04:57:04.533436+00:00"
+    },
+    "cb825d419490d15c": {
+      "title": "A 50-year-old theory about evolution may have been wrong all along",
+      "fetched_at": "2026-11-30T04:57:05.167789+00:00"
+    },
+    "da1216f1ab06254b": {
+      "title": "Even scientists can't agree on what science actually is",
+      "fetched_at": "2026-11-30T04:57:05.789247+00:00"
+    },
+    "9ac131103d2e4d57": {
+      "title": "Scientists say the human family tree may need a radical rewrite",
+      "fetched_at": "2026-11-30T04:57:06.439601+00:00"
     }
   },
-  "last_updated": "2026-11-29T23:27:49.605597+00:00"
+  "last_updated": "2026-11-30T04:57:06.488779+00:00"
 }
