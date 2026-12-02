@@ -1,329 +1,5 @@
 {
   "articles": {
-    "13ccb809cd36fd41": {
-      "title": "Applied Digital signs $5.4B AI data center lease with hyperscaler",
-      "fetched_at": "2026-11-23T16:45:03.878096+00:00"
-    },
-    "4f0dc72c724b7344": {
-      "title": "$1 of GPT-5.1 tokens finds new ways around China's Great Firewall",
-      "fetched_at": "2026-11-23T16:45:04.498707+00:00"
-    },
-    "0be7474ad4dafb1c": {
-      "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-      "fetched_at": "2026-11-23T16:45:05.137814+00:00"
-    },
-    "f95ab5aa490c9f81": {
-      "title": "We went from browser AI to a cloud for agents",
-      "fetched_at": "2026-11-23T16:45:05.766883+00:00"
-    },
-    "dabce93e4f4033c5": {
-      "title": "Show HN: A free creative suite, built in Rust, for AI collaboration",
-      "fetched_at": "2026-11-23T16:45:06.396180+00:00"
-    },
-    "8576391d73154ce6": {
-      "title": "Tech leaders are celebrating Jensen Huang’s return",
-      "fetched_at": "2026-11-23T16:45:07.004129+00:00"
-    },
-    "8ef2609e12c84adc": {
-      "title": "My AI coding agents spend most of their time waiting",
-      "fetched_at": "2026-11-23T16:45:07.615413+00:00"
-    },
-    "ecbabccfc4a9eee2": {
-      "title": "Show HN: Clai – AI multitool for terminal powerusers",
-      "fetched_at": "2026-11-23T16:45:08.242199+00:00"
-    },
-    "3e047e76dab89717": {
-      "title": "'The Code Is Copied Everywhere': The AI Hacking Tool Causing Havoc",
-      "fetched_at": "2026-11-23T16:45:08.911738+00:00"
-    },
-    "b0e1d857c3305db2": {
-      "title": "AI Goes Mainstream [pdf]",
-      "fetched_at": "2026-11-23T16:45:09.523897+00:00"
-    },
-    "10288c292b4f3bfa": {
-      "title": "I built a spa for AI agents",
-      "fetched_at": "2026-11-23T16:45:10.135201+00:00"
-    },
-    "e2b551bfc05a6241": {
-      "title": "Buckle Up the AI Bubble Is Popping",
-      "fetched_at": "2026-11-23T16:45:10.754660+00:00"
-    },
-    "1e50aafb838e91ca": {
-      "title": "Detecting AI agent loops without sending raw payloads",
-      "fetched_at": "2026-11-23T16:45:11.375399+00:00"
-    },
-    "0dd3e21c9087d21e": {
-      "title": "Show HN: Wyrd (OSS) – Real-time verification for AI systems",
-      "fetched_at": "2026-11-23T16:45:11.992006+00:00"
-    },
-    "320804512343104b": {
-      "title": "42% of business leaders less likely to promote someone sending AI-generated work [pdf]",
-      "fetched_at": "2026-11-23T16:45:12.603019+00:00"
-    },
-    "a7fb1da771b8d63b": {
-      "title": "The AI Code Review Report 2026",
-      "fetched_at": "2026-11-23T16:45:13.214984+00:00"
-    },
-    "3391c55f0dc10444": {
-      "title": "We created AI and found ourselves back in Eden",
-      "fetched_at": "2026-11-23T16:45:13.828502+00:00"
-    },
-    "d036454202a2078c": {
-      "title": "LLM Programming and Theory Building",
-      "fetched_at": "2026-11-23T16:45:14.457415+00:00"
-    },
-    "ea0b44fa385a8ac0": {
-      "title": "Is This the New King of Local AI Coding (Inkling 2 Mini)",
-      "fetched_at": "2026-11-23T16:45:15.069221+00:00"
-    },
-    "e3c5bbbe8a2e7a09": {
-      "title": "Amazon signs $7.5B deal for Israeli AI startup Decart",
-      "fetched_at": "2026-11-23T16:45:15.685618+00:00"
-    },
-    "a1d6aebfe5098d84": {
-      "title": "黃仁勳辭職11天後重掌Nvidia：白宮背書下上演大逆轉，盤前股價漲超30%",
-      "fetched_at": "2026-11-23T16:45:18.526046+00:00"
-    },
-    "d47f9e27ad487abb": {
-      "title": "胰臟癌治療現突破，新藥試驗顯示部分患者腫瘤消失",
-      "fetched_at": "2026-11-23T16:45:19.162168+00:00"
-    },
-    "8e2c187098116d65": {
-      "title": "COP31氣候談判破裂，各國為何未能達成共識？",
-      "fetched_at": "2026-11-23T16:45:19.782457+00:00"
-    },
-    "167a6fec855a9ec1": {
-      "title": "COP31未能達成重大氣候協議，談判暴露出嚴重分歧",
-      "fetched_at": "2026-11-23T16:45:20.417082+00:00"
-    },
-    "22e3021547ec923d": {
-      "title": "斥责、威胁、精神折磨：黄仁勋如何把羞辱变成管理日常",
-      "fetched_at": "2026-11-23T16:45:21.037838+00:00"
-    },
-    "58aded9de4a17b59": {
-      "title": "穷人交社保、富人交税：中国“盯上”所有人的钱包",
-      "fetched_at": "2026-11-23T16:45:21.669868+00:00"
-    },
-    "43b76fd33a30aa62": {
-      "title": "情报披露黄乐与中国国安部接触时间线",
-      "fetched_at": "2026-11-23T16:45:22.287798+00:00"
-    },
-    "b6501bfbcc1f9eee": {
-      "title": "Show HN: Sticks & Stones – 4,600yrs of historical conflict on an interactive map",
-      "fetched_at": "2026-11-23T16:46:03.195603+00:00"
-    },
-    "d9f8f74c47b026c1": {
-      "title": "Live Science crossword puzzle #70: The 'A' in AC/DC — 10 across",
-      "fetched_at": "2026-11-23T16:46:03.796361+00:00"
-    },
-    "a0f731126a17f745": {
-      "title": "Hoxne ‘Empress’ pepper pot: A 1,600-year-old silver and gold pepper shaker that a UK farmer unearthed while looking for his hammer",
-      "fetched_at": "2026-11-23T16:46:04.408127+00:00"
-    },
-    "4852e60456292ab5": {
-      "title": "A galactic shock wave could rewrite the map of the Milky Way",
-      "fetched_at": "2026-11-23T16:46:05.014639+00:00"
-    },
-    "99014049c0fa5ef8": {
-      "title": "Two monster black holes from the dawn of time defy explanation",
-      "fetched_at": "2026-11-23T16:46:05.623960+00:00"
-    },
-    "84c95100b5525284": {
-      "title": "Mysterious new viruses reveal a missing link in evolution",
-      "fetched_at": "2026-11-23T16:46:06.229156+00:00"
-    },
-    "86bb461498c86e1c": {
-      "title": "Impossible volcanic eruption spotted in deepest part of the ocean, perplexing scientists",
-      "fetched_at": "2026-11-23T16:46:06.827048+00:00"
-    },
-    "885d51c03051943d": {
-      "title": "Archaeologists reveal a powerful Iron Age king may have been a woman",
-      "fetched_at": "2026-11-23T16:46:07.430794+00:00"
-    },
-    "048d2f7b32f090ff": {
-      "title": "This tiny spider named after Stephen Colbert has a genome 50% larger than a human’s",
-      "fetched_at": "2026-11-23T16:46:08.026109+00:00"
-    },
-    "33dd73ff4126dc74": {
-      "title": "Liberal license for ancient Unix sources (2002)",
-      "fetched_at": "2026-11-23T16:46:08.647876+00:00"
-    },
-    "1885f8e85c711785": {
-      "title": "Black holes can spin so fast they rip in half 'like pants', study finds",
-      "fetched_at": "2026-11-23T16:46:09.288732+00:00"
-    },
-    "d0e55b4a0eb5acb4": {
-      "title": "Scientists find 2 'peculiar' spiral galaxies pulling each other apart",
-      "fetched_at": "2026-11-23T16:46:09.909626+00:00"
-    },
-    "610a742fb9c80625": {
-      "title": "r/RedditEngin: We Let AI Approve PRs at Reddit. Here's What Happened",
-      "fetched_at": "2026-11-24T03:34:28.983252+00:00"
-    },
-    "ad878104565aa65e": {
-      "title": "Apple Releases New AI Health App",
-      "fetched_at": "2026-11-24T03:34:29.643379+00:00"
-    },
-    "580b27b4228bb682": {
-      "title": "Declare is a UI language for you and your AI",
-      "fetched_at": "2026-11-24T03:34:30.209787+00:00"
-    },
-    "9ba15c45a2677972": {
-      "title": "Trump Posts AI Meme of Jensen Huang Holding Up a Bra",
-      "fetched_at": "2026-11-24T03:34:30.776656+00:00"
-    },
-    "fa6128fbbb643f0a": {
-      "title": "AI is massively speeding up AI research",
-      "fetched_at": "2026-11-24T03:34:31.346380+00:00"
-    },
-    "b4dc9ff1b773e6d7": {
-      "title": "Incognide, the AI-native IDE for research and development, reaches 500 gh stars",
-      "fetched_at": "2026-11-24T03:34:32.017489+00:00"
-    },
-    "c9a5eb5c6e52bfcc": {
-      "title": "Fewer Rungs, New Bridges: How AI is realigning the career ladder",
-      "fetched_at": "2026-11-24T03:34:32.607803+00:00"
-    },
-    "c4d289e61ca3fa8d": {
-      "title": "I've never hunted for a software vulnerability. AI helped me find one in 6 hrs",
-      "fetched_at": "2026-11-24T03:34:33.182223+00:00"
-    },
-    "32aa84e4bbf4c334": {
-      "title": "NeuralOps Nexus – self-hosted AI teammates that ask before they act",
-      "fetched_at": "2026-11-24T03:34:33.788067+00:00"
-    },
-    "bc37027fa35d96be": {
-      "title": "Sentry: An external self-improving failure management layer for LLM agents",
-      "fetched_at": "2026-11-24T03:34:34.351243+00:00"
-    },
-    "d9d37ee7b1721693": {
-      "title": "What AI Is Bad At?",
-      "fetched_at": "2026-11-24T03:34:34.923193+00:00"
-    },
-    "ab40aa5ea8e6c10b": {
-      "title": "The Invisible Puzzle Box: What a Verified AI System Proves",
-      "fetched_at": "2026-11-24T03:34:35.486243+00:00"
-    },
-    "ac1e6a38a84e2a34": {
-      "title": "What Google's Classroom AI Sees",
-      "fetched_at": "2026-11-24T03:34:36.134379+00:00"
-    },
-    "a0ac6c49425ae93a": {
-      "title": "Last Week in AI Topic Deep Dive: The Geopolitics of AI (I.e. The China Episode)",
-      "fetched_at": "2026-11-24T03:34:36.728749+00:00"
-    },
-    "de61070206a4a8cf": {
-      "title": "派早报：黄仁勋重回英伟达，荣耀发布荣耀 700 系列新机等",
-      "fetched_at": "2026-11-24T03:34:37.342485+00:00"
-    },
-    "1dec87f32efa3157": {
-      "title": "AI conquered chess. What happened next should give us hope",
-      "fetched_at": "2026-11-24T03:34:37.917725+00:00"
-    },
-    "ed113434e0b187aa": {
-      "title": "The Institutional Laundering of AI Safety",
-      "fetched_at": "2026-11-24T03:34:38.556444+00:00"
-    },
-    "afa5363a81f8b2db": {
-      "title": "The AI bubble is deflating and that's good news",
-      "fetched_at": "2026-11-24T03:34:39.149868+00:00"
-    },
-    "401976a6d46d6243": {
-      "title": "The AI bubble hasn't burst, but it has significantly deflated",
-      "fetched_at": "2026-11-24T03:34:39.712602+00:00"
-    },
-    "5d5b9409aa0a5d78": {
-      "title": "Securing AI agents against intent hijacking with Semantic governance policies",
-      "fetched_at": "2026-11-24T03:34:40.281607+00:00"
-    },
-    "10ed909a4046b028": {
-      "title": "美国将Megaspeed列入贸易黑名单",
-      "fetched_at": "2026-11-24T03:34:42.501775+00:00"
-    },
-    "c4292698a0323a71": {
-      "title": "黄仁勋复职凸显特朗普不惜代价力保人工智能发展",
-      "fetched_at": "2026-11-24T03:34:43.083685+00:00"
-    },
-    "638be2f9b7f4e995": {
-      "title": "中国的另一种人工智能焦虑：担忧美国在核竞争中占得先机",
-      "fetched_at": "2026-11-24T03:34:43.644836+00:00"
-    },
-    "eb024f22b0008bc3": {
-      "title": "特朗普促成黄仁勋复职：派万斯斡旋，提供关键保证",
-      "fetched_at": "2026-11-24T03:34:44.237721+00:00"
-    },
-    "c748f851a4f9f6e6": {
-      "title": "伊朗女歌手演出不戴頭巾「已遭執行74鞭笞刑」",
-      "fetched_at": "2026-11-24T03:34:44.807158+00:00"
-    },
-    "b2738930933d173a": {
-      "title": "黄仁勋复职重掌英伟达，美股大涨但两党批评声不断",
-      "fetched_at": "2026-11-24T03:34:45.393478+00:00"
-    },
-    "a33dcfe0c5e5d21a": {
-      "title": "我們如何知道疫苗安全？它們是如何經過測試？",
-      "fetched_at": "2026-11-24T03:34:46.044526+00:00"
-    },
-    "081b6c193a4866e4": {
-      "title": "美國六成AI風投資金湧入舊金山，但崩盤憂慮日益加深",
-      "fetched_at": "2026-11-24T03:34:46.607837+00:00"
-    },
-    "15f99f4745c74ebe": {
-      "title": "Nvidia和黃仁勳對美國經濟有多重要？",
-      "fetched_at": "2026-11-24T03:34:47.205388+00:00"
-    },
-    "eaaa1cb4f7b51753": {
-      "title": "為何黃仁勳大到不能被解僱？",
-      "fetched_at": "2026-11-24T03:34:47.859161+00:00"
-    },
-    "d6c51e598f88c1e1": {
-      "title": "黃仁勳的崛起、殞落與東山再起",
-      "fetched_at": "2026-11-24T03:34:48.431718+00:00"
-    },
-    "a96ad9d539fb0ce8": {
-      "title": "黃仁勳辭職11天後重掌Nvidia：大逆轉下盤前股價漲超30%",
-      "fetched_at": "2026-11-24T03:34:49.010406+00:00"
-    },
-    "0b3b63338ba6c509": {
-      "title": "BepiColombo ends 8-year interplanetary journey to Mercury. What's next for the ambitious spacecraft?",
-      "fetched_at": "2026-11-24T03:34:58.019577+00:00"
-    },
-    "7fd1951ed54d02e8": {
-      "title": "Gold, weapons or a 'Rosetta stone': Which archaeological treasure would you most like to discover?",
-      "fetched_at": "2026-11-24T03:34:58.607308+00:00"
-    },
-    "a49316ae4e93e519": {
-      "title": "Study Suggests People Traveled Long Distances to Roman Britain’s First Capital",
-      "fetched_at": "2026-11-24T03:34:59.183938+00:00"
-    },
-    "25624ad47c057157": {
-      "title": "Cars Unearthed at WWII Airfield in the Netherlands",
-      "fetched_at": "2026-11-24T03:34:59.777442+00:00"
-    },
-    "1a93a49f5223c728": {
-      "title": "Early Bronze Age Jewelry Discovered in Switzerland",
-      "fetched_at": "2026-11-24T03:35:00.347982+00:00"
-    },
-    "69e6ba8b36b2fb9e": {
-      "title": "Hoxne 'Empress' pepper pot: A 1,600-year-old silver and gold pepper shaker that a UK farmer unearthed while looking for his hammer",
-      "fetched_at": "2026-11-24T03:35:00.348083+00:00"
-    },
-    "8a222f0e2f0b78f6": {
-      "title": "NASA's Voyager 1 mission forever changed our view of Jupiter",
-      "fetched_at": "2026-11-24T03:35:01.009192+00:00"
-    },
-    "289a2035680d9553": {
-      "title": "How did Cleopatra really die?",
-      "fetched_at": "2026-11-24T03:35:01.572065+00:00"
-    },
-    "f142ea3e5c248442": {
-      "title": "Alzheimer’s may start shrinking two brain regions years before memory loss",
-      "fetched_at": "2026-11-24T03:35:02.150265+00:00"
-    },
-    "d0871d161083c6c4": {
-      "title": "Euclid discovers ancient cosmic beacons from the dawn of time, shining like a trillion suns",
-      "fetched_at": "2026-11-24T03:35:02.719897+00:00"
-    },
     "df282db73c937312": {
       "title": "Hackathon: Build an iOS app in 1 hour, $1k in AI credits",
       "fetched_at": "2026-11-24T16:39:49.612494+00:00"
@@ -2435,7 +2111,203 @@
     "1054b50bf19d05b0": {
       "title": "Which came first: black holes or galaxies?",
       "fetched_at": "2026-12-01T08:02:53.349228+00:00"
+    },
+    "e18212f4bbd3e5f5": {
+      "title": "A finance team should set and optimize an AI budget",
+      "fetched_at": "2026-12-02T09:40:43.162922+00:00"
+    },
+    "20a615915b7fc43f": {
+      "title": "Letter to Prime Minister Andy Burnham from AI Security Institute",
+      "fetched_at": "2026-12-02T09:40:43.792781+00:00"
+    },
+    "48ead7d4c209de42": {
+      "title": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
+      "fetched_at": "2026-12-02T09:40:44.430869+00:00"
+    },
+    "c834998e664a6f79": {
+      "title": "AI x BIO is not _just_ a data problem",
+      "fetched_at": "2026-12-02T09:40:45.046736+00:00"
+    },
+    "13ee5c1ed5f26906": {
+      "title": "What AI Cannot Solve: Rethinking the Foundations of Cryptography",
+      "fetched_at": "2026-12-02T09:40:45.754143+00:00"
+    },
+    "6f8e640256441ce3": {
+      "title": "GLM-5.4 API Now Available on Z.ai API Platform",
+      "fetched_at": "2026-12-02T09:40:46.414437+00:00"
+    },
+    "062bd3eb8b03f5ca": {
+      "title": "LLMs are prokaryotes: AI slop as the Great Oxidation Event",
+      "fetched_at": "2026-12-02T09:40:47.041409+00:00"
+    },
+    "232a09c5ce6f13b0": {
+      "title": "Deterministic pre-execution gate vs. LLM refusal on identical grid JSON",
+      "fetched_at": "2026-12-02T09:40:47.671208+00:00"
+    },
+    "1b7fe523fc5136b4": {
+      "title": "Advent of AI",
+      "fetched_at": "2026-12-02T09:40:48.314182+00:00"
+    },
+    "0c2086b05de4bfdb": {
+      "title": "Mole鼹 – Clean GB of junk and stale AI data",
+      "fetched_at": "2026-12-02T09:40:49.001252+00:00"
+    },
+    "8f981baf3c62d2a9": {
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "fetched_at": "2026-12-02T09:40:49.630246+00:00"
+    },
+    "c907b95af6dee811": {
+      "title": "Why AI Detectors/Pangram Are a Falsehood",
+      "fetched_at": "2026-12-02T09:40:50.282915+00:00"
+    },
+    "94510e7147512735": {
+      "title": "A major step change in AI's offensive cyber capability",
+      "fetched_at": "2026-12-02T09:40:50.901894+00:00"
+    },
+    "1b70917999c5b12c": {
+      "title": "Show HN: Biviu – AI list builder powered by Jev",
+      "fetched_at": "2026-12-02T09:40:51.508807+00:00"
+    },
+    "581dc7eeceb0e271": {
+      "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+      "fetched_at": "2026-12-02T09:40:52.132824+00:00"
+    },
+    "bebc7908b84e6f7a": {
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "fetched_at": "2026-12-02T09:40:52.805828+00:00"
+    },
+    "d52e59154a0451cc": {
+      "title": "Not Slop: Haskell in the Age of AI",
+      "fetched_at": "2026-12-02T09:40:53.437777+00:00"
+    },
+    "3c5680f8cf62dfea": {
+      "title": "Protect the AI We Love. Preserve Our Freedom to Choose",
+      "fetched_at": "2026-12-02T09:40:54.083637+00:00"
+    },
+    "eb03e0ae7dbb4efb": {
+      "title": "Not Slop: Haskell in the Age of AI",
+      "fetched_at": "2026-12-02T09:40:54.083738+00:00"
+    },
+    "445a0c9e53826b96": {
+      "title": "A new AI model for plotting bio-assays graph",
+      "fetched_at": "2026-12-02T09:40:54.709995+00:00"
+    },
+    "ef0fe951fc0da904": {
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "fetched_at": "2026-12-02T09:40:57.248165+00:00"
+    },
+    "6f75606e84a8a6de": {
+      "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
+      "fetched_at": "2026-12-02T09:40:57.903731+00:00"
+    },
+    "f4630214c15a2821": {
+      "title": "金正恩渴望被视为大国领袖，习近平满足了他的愿望",
+      "fetched_at": "2026-12-02T09:40:58.591069+00:00"
+    },
+    "26e9a8be20fd1ccf": {
+      "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
+      "fetched_at": "2026-12-02T09:40:59.218766+00:00"
+    },
+    "d784777c064108eb": {
+      "title": "黄仁勋接受国会议员质询，称英伟达没有违反任何法律",
+      "fetched_at": "2026-12-02T09:40:59.836794+00:00"
+    },
+    "9a3883565cc85032": {
+      "title": "黄乐亲属及商业伙伴与中国军工承包商有广泛联系",
+      "fetched_at": "2026-12-02T09:41:00.462554+00:00"
+    },
+    "cbe11aa7e405a1cc": {
+      "title": "对华芯片走私警报频发，英伟达多次无视危险信号",
+      "fetched_at": "2026-12-02T09:41:01.082315+00:00"
+    },
+    "4bcd016906b2096b": {
+      "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+      "fetched_at": "2026-12-02T09:41:01.720499+00:00"
+    },
+    "e4dc6c1804a0e8c8": {
+      "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
+      "fetched_at": "2026-12-02T09:41:02.355586+00:00"
+    },
+    "a856f50cc127cb9e": {
+      "title": "从金日成到金正恩，朝鲜领导人出访为何都爱坐火车",
+      "fetched_at": "2026-12-02T09:41:02.980960+00:00"
+    },
+    "0efc7dc08c041bc0": {
+      "title": "“股神”巴菲特逝世，享年96岁",
+      "fetched_at": "2026-12-02T09:41:03.596062+00:00"
+    },
+    "00ffdd25a5d98c6f": {
+      "title": "英伟达先进芯片流入与黄乐有关联的中国公司",
+      "fetched_at": "2026-12-02T09:41:04.211554+00:00"
+    },
+    "0535896e1914bcea": {
+      "title": "你的孩子會說謊嗎？這或許並非壞事",
+      "fetched_at": "2026-12-02T09:41:04.845358+00:00"
+    },
+    "fd14867393aaf095": {
+      "title": "APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
+      "fetched_at": "2026-12-02T09:41:05.461134+00:00"
+    },
+    "3a949a8e85885289": {
+      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "fetched_at": "2026-12-02T09:41:11.635259+00:00"
+    },
+    "f36192d1581873ab": {
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "fetched_at": "2026-12-02T09:41:12.280282+00:00"
+    },
+    "537f1899b70a2a26": {
+      "title": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
+      "fetched_at": "2026-12-02T09:41:12.975962+00:00"
+    },
+    "e527e1966e7d0d18": {
+      "title": "New tumor-freezing procedure may be as effective as surgery for early breast cancer",
+      "fetched_at": "2026-12-02T09:41:13.610426+00:00"
+    },
+    "79412f2eb3e41f89": {
+      "title": "Possible Roman Funerary Monument Unearthed in Italy",
+      "fetched_at": "2026-12-02T09:41:14.232663+00:00"
+    },
+    "e16109641e8a5635": {
+      "title": "Physicians’ Quarters Identified in Japanese Imperial Palace",
+      "fetched_at": "2026-12-02T09:41:14.883470+00:00"
+    },
+    "b7046d49e5b0e27c": {
+      "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+      "fetched_at": "2026-12-02T09:41:15.530145+00:00"
+    },
+    "5ff38a8d438a0f44": {
+      "title": "Well-Preserved Roman Chain Found in Switzerland",
+      "fetched_at": "2026-12-02T09:41:16.161814+00:00"
+    },
+    "e4a37fc7c3bc4111": {
+      "title": "Prehistoric Settlement Uncovered in Egypt’s Western Desert",
+      "fetched_at": "2026-12-02T09:41:16.807909+00:00"
+    },
+    "ef72ca8aee7e513d": {
+      "title": "Were the Los Angeles, Alaska and Mexico City earthquakes related — and will they make the 'Big One' more likely?",
+      "fetched_at": "2026-12-02T09:41:17.438978+00:00"
+    },
+    "ed6e0944af69319d": {
+      "title": "Ancient Indonesians pulled out healthy teeth to 'show their identity,' 3,700-year-old skeletons reveal",
+      "fetched_at": "2026-12-02T09:41:18.068196+00:00"
+    },
+    "a18ce3214f7f5f6e": {
+      "title": "Mexican hairy dwarf porcupines glow bright colors under UV light, and scientists have captured it on camera for the first time",
+      "fetched_at": "2026-12-02T09:41:18.708693+00:00"
+    },
+    "7295ea1f395cde41": {
+      "title": "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?",
+      "fetched_at": "2026-12-02T09:41:19.368525+00:00"
+    },
+    "feabf38da219f9d3": {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "fetched_at": "2026-12-02T09:41:19.991278+00:00"
+    },
+    "68223d860c4de371": {
+      "title": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge",
+      "fetched_at": "2026-12-02T09:41:20.610229+00:00"
     }
   },
-  "last_updated": "2026-12-01T08:02:53.393149+00:00"
+  "last_updated": "2026-12-02T09:41:20.684638+00:00"
 }
