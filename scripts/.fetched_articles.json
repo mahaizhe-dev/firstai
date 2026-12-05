@@ -1,57 +1,5 @@
 {
   "articles": {
-    "81a54538c0c9f651": {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "fetched_at": "2026-11-27T01:15:57.023810+00:00"
-    },
-    "1adde3bbb87c1765": {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "fetched_at": "2026-11-27T01:15:57.642069+00:00"
-    },
-    "4afd7c196b8b2295": {
-      "title": "写在动荡之后：漫步巴黎的寻常一日",
-      "fetched_at": "2026-11-27T01:15:58.264929+00:00"
-    },
-    "244ad4a9eff2f123": {
-      "title": "高市早苗访问中国时是否遭到冷遇？",
-      "fetched_at": "2026-11-27T01:16:01.632689+00:00"
-    },
-    "b450a72d40836d69": {
-      "title": "身體最常受傷、卻很少人會刻意鍛鍊的部位：腳踝",
-      "fetched_at": "2026-11-27T01:16:02.255431+00:00"
-    },
-    "c370c3d1b8e57a85": {
-      "title": "高雄選戰「知識藍」對決「新潮流」，國民黨能複製「韓流」嗎？",
-      "fetched_at": "2026-11-27T01:16:02.887209+00:00"
-    },
-    "1b9af848d42bd598": {
-      "title": "Oldest male orca on record may have been identified thanks to historical atomic bomb testing",
-      "fetched_at": "2026-11-27T01:16:04.850590+00:00"
-    },
-    "37c98726231e9e78": {
-      "title": "'Alpha-gal follows none of the rules': Why a red-meat allergy triggered by tick bites is perplexing scientists",
-      "fetched_at": "2026-11-27T01:16:05.469933+00:00"
-    },
-    "92fe256c155a5e17": {
-      "title": "Earliest monster black hole found at the universe's edge — pushing theories to their limits",
-      "fetched_at": "2026-11-27T01:16:06.095797+00:00"
-    },
-    "8239043e88d3df6d": {
-      "title": "New discovery reveals what may be holding back room-temperature superconductors",
-      "fetched_at": "2026-11-27T01:16:06.774741+00:00"
-    },
-    "ff450759e4393a71": {
-      "title": "More than a billion years of Earth's history vanished. Scientists may finally know why",
-      "fetched_at": "2026-11-27T01:16:07.441261+00:00"
-    },
-    "46fd78460276411e": {
-      "title": "Bizarre deep-sea fish with a see-through head captured in stunning 4K",
-      "fetched_at": "2026-11-27T01:16:08.065149+00:00"
-    },
-    "b8ea12cf8501153b": {
-      "title": "Autistic brains look surprisingly similar on average. Then scientists looked closer.",
-      "fetched_at": "2026-11-27T01:16:08.687141+00:00"
-    },
     "8b1601c81279d984": {
       "title": "Locally: Azure and Entra [emulators] on your machine",
       "fetched_at": "2026-11-27T15:45:57.297663+00:00"
@@ -2039,7 +1987,91 @@
     "cca0c0607a6214fa": {
       "title": "Ancient 'supermountains' under Antarctica supercharged complex life on Earth, study claims ‪—‬ but not everyone agrees",
       "fetched_at": "2026-12-04T20:01:28.772418+00:00"
+    },
+    "2b7ad14678df4e72": {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "fetched_at": "2026-12-05T05:01:37.205174+00:00"
+    },
+    "1093bd13ab5bebf7": {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "fetched_at": "2026-12-05T05:01:37.874916+00:00"
+    },
+    "529481c568bf912a": {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "fetched_at": "2026-12-05T05:01:38.510127+00:00"
+    },
+    "c6beec0f2b520237": {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "fetched_at": "2026-12-05T05:01:39.109163+00:00"
+    },
+    "b0efbc316adf9d9c": {
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "fetched_at": "2026-12-05T05:01:41.710038+00:00"
+    },
+    "c24f763cfe3c12d5": {
+      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
+      "fetched_at": "2026-12-05T05:01:42.303967+00:00"
+    },
+    "856b877efe72283f": {
+      "title": "Celtic Iron Ingots Analyzed",
+      "fetched_at": "2026-12-05T05:01:44.049013+00:00"
+    },
+    "441195f0da605476": {
+      "title": "Islamic-Era Bowls Bearing “Magic” Incantations Unearthed in Israel",
+      "fetched_at": "2026-12-05T05:01:44.647749+00:00"
+    },
+    "0a1435012d52b697": {
+      "title": "Iron Armor Recovered From Chinese Tomb",
+      "fetched_at": "2026-12-05T05:01:45.261409+00:00"
+    },
+    "fdf8af13e4551a5c": {
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "fetched_at": "2026-12-05T05:01:45.862944+00:00"
+    },
+    "aa3daf9c99bdf9a5": {
+      "title": "One of the world’s largest insects is making an incredible comeback",
+      "fetched_at": "2026-12-05T05:01:46.465272+00:00"
+    },
+    "142b5f529fa08479": {
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "fetched_at": "2026-12-05T05:01:47.070049+00:00"
+    },
+    "e472e4679b5ca669": {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "fetched_at": "2026-12-05T05:01:47.671144+00:00"
+    },
+    "06c71ebd7939732c": {
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "fetched_at": "2026-12-05T05:01:48.281164+00:00"
+    },
+    "b58da213a38f5864": {
+      "title": "'I would love to discover Attila's grave': Live Science readers weigh in on which archaeological discoveries they would want to find",
+      "fetched_at": "2026-12-05T05:01:48.892588+00:00"
+    },
+    "5ebdd282c5e41040": {
+      "title": "The surprising reason women seem better at multitasking than men",
+      "fetched_at": "2026-12-05T05:01:49.516054+00:00"
+    },
+    "9468afcec3f47c2c": {
+      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
+      "fetched_at": "2026-12-05T05:01:50.145032+00:00"
+    },
+    "22c5e7e2959df933": {
+      "title": "This 345-million-year-old fossil had scientists fooled for decades",
+      "fetched_at": "2026-12-05T05:01:50.763650+00:00"
+    },
+    "95b9863f5ab97bb4": {
+      "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
+      "fetched_at": "2026-12-05T05:01:51.383004+00:00"
+    },
+    "9915592b2b692783": {
+      "title": "Astronomers may have discovered a black hole born before the first stars",
+      "fetched_at": "2026-12-05T05:01:52.005694+00:00"
+    },
+    "c329e1c13c72fe2c": {
+      "title": "'Like designing a new key to open a defective lock': AI-designed protein tricks defective insulin receptors into working",
+      "fetched_at": "2026-12-05T05:01:52.637811+00:00"
     }
   },
-  "last_updated": "2026-12-04T20:01:28.869508+00:00"
+  "last_updated": "2026-12-05T05:01:52.692802+00:00"
 }
