@@ -1,173 +1,5 @@
 {
   "articles": {
-    "8b1601c81279d984": {
-      "title": "Locally: Azure and Entra [emulators] on your machine",
-      "fetched_at": "2026-11-27T15:45:57.297663+00:00"
-    },
-    "e382367ae6e9b76c": {
-      "title": "Show HN: Open-source ESP32 desk body for a local AI assistant",
-      "fetched_at": "2026-11-27T15:45:57.913030+00:00"
-    },
-    "d00893fe9ba507a6": {
-      "title": "I Built IQ-Stream: Streaming LLM Tokens to the Browser Without the Workarounds",
-      "fetched_at": "2026-11-27T15:45:58.526625+00:00"
-    },
-    "e6c7e64d2ae1512e": {
-      "title": "Show HN: AI agents can now call you",
-      "fetched_at": "2026-11-27T15:45:59.157597+00:00"
-    },
-    "3dc9e8566ea1fdf3": {
-      "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-      "fetched_at": "2026-11-27T15:45:59.798876+00:00"
-    },
-    "56c4a0eaf7cd6960": {
-      "title": "Retail Self-Checkouts Targeted in Fight to Shield Jobs from AI",
-      "fetched_at": "2026-11-27T15:46:00.415752+00:00"
-    },
-    "9f8a4de2a816694b": {
-      "title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
-      "fetched_at": "2026-11-27T15:46:01.051563+00:00"
-    },
-    "a55502be49b1c0bb": {
-      "title": "Show HN: I made a FREE note-taking app that connects to your AI",
-      "fetched_at": "2026-11-27T15:46:01.752524+00:00"
-    },
-    "5faa9e5075ee2e0e": {
-      "title": "OpenAI offering up to $8k a month to teach small businesses AI",
-      "fetched_at": "2026-11-27T15:46:02.380325+00:00"
-    },
-    "5e42d36e9adc8a1e": {
-      "title": "Our AI QA agent on Momentic's open QA Bench, with every run and verdict",
-      "fetched_at": "2026-11-27T15:46:03.017665+00:00"
-    },
-    "b82fc8bfcdddd213": {
-      "title": "AI is straining America's open records systems",
-      "fetched_at": "2026-11-27T15:46:03.632492+00:00"
-    },
-    "89eb47603dab4aeb": {
-      "title": "AI Success Factors – Food for Agile Thought 572",
-      "fetched_at": "2026-11-27T15:46:04.255790+00:00"
-    },
-    "63e1662b72c3704f": {
-      "title": "Show HN: Place AI and math breakthroughs on a timeline vs. Scott Aaronson",
-      "fetched_at": "2026-11-27T15:46:04.893080+00:00"
-    },
-    "91a97c1649f439e7": {
-      "title": "What defenders need to know about agentic AI framework ARTEX threat actors abuse",
-      "fetched_at": "2026-11-27T15:46:05.519044+00:00"
-    },
-    "d140152b0b450211": {
-      "title": "What ten years as a retail investor taught me, and how AI helped me test it",
-      "fetched_at": "2026-11-27T15:46:06.147561+00:00"
-    },
-    "ec78b84bf30394d9": {
-      "title": "AI Hacking Incidents",
-      "fetched_at": "2026-11-27T15:46:06.790138+00:00"
-    },
-    "e191211c41b2c7e7": {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "fetched_at": "2026-11-27T15:46:07.418141+00:00"
-    },
-    "77d561ac8ad00b18": {
-      "title": "Carpool – cut LLM costs by batching tasks and compiling repeated calls into code",
-      "fetched_at": "2026-11-27T15:46:08.051084+00:00"
-    },
-    "dfa4d53abe68c15c": {
-      "title": "Winning in the AI Age",
-      "fetched_at": "2026-11-27T15:46:08.676217+00:00"
-    },
-    "9c7fb0e881fb313e": {
-      "title": "Superhuman Pokemon AI Is Here",
-      "fetched_at": "2026-11-27T15:46:09.324590+00:00"
-    },
-    "71f5512dd93b7707": {
-      "title": "押注英偉達發展AI，亞洲在黃仁勳復職後前景如何？",
-      "fetched_at": "2026-11-27T15:46:12.436363+00:00"
-    },
-    "6dfaf011e9438081": {
-      "title": "小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果",
-      "fetched_at": "2026-11-27T15:46:13.065996+00:00"
-    },
-    "8d4d6d886669d1ff": {
-      "title": "台中市選戰：江啟臣對決何欣純，盧秀燕問鼎總統前哨戰",
-      "fetched_at": "2026-11-27T15:46:13.713944+00:00"
-    },
-    "df10cb63ca3dfb5f": {
-      "title": "為何特朗普新一輪關稅的威脅不如以往？",
-      "fetched_at": "2026-11-27T15:46:14.330397+00:00"
-    },
-    "b09fa6daa16340f3": {
-      "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-      "fetched_at": "2026-11-27T15:46:14.987505+00:00"
-    },
-    "af860d0012f49ab1": {
-      "title": "特朗普新关税再将矛头指向北京，旨在削弱中国供应链优势",
-      "fetched_at": "2026-11-27T15:46:15.607906+00:00"
-    },
-    "671b8669297c575d": {
-      "title": "英伟达暂停向东南亚销售部分芯片，回应政府对华限制措施",
-      "fetched_at": "2026-11-27T15:46:16.220401+00:00"
-    },
-    "8dd26dd0e2ff28ae": {
-      "title": "宏福苑大火一周年：民众纪念逝者，北京警告“以灾乱港”",
-      "fetched_at": "2026-11-27T15:46:16.839001+00:00"
-    },
-    "d102e386ef072889": {
-      "title": "在中国，“女凝”正在推动一场新的娱乐消费热潮",
-      "fetched_at": "2026-11-27T15:46:17.466280+00:00"
-    },
-    "3cee3920b316ceb5": {
-      "title": "华为：从被美国制裁到成为中国人工智能战略的核心",
-      "fetched_at": "2026-11-27T15:46:18.106245+00:00"
-    },
-    "1d04abb30578a9c5": {
-      "title": "台湾喜剧演员黄逸豪：“习近平是我的缪斯”",
-      "fetched_at": "2026-11-27T15:46:18.737488+00:00"
-    },
-    "cd37ce464b986e5b": {
-      "title": "台灣時隔一年再「核電公投」：這次投什麼？通過門檻為何？",
-      "fetched_at": "2026-11-27T15:46:19.373401+00:00"
-    },
-    "747333df100dab94": {
-      "title": "2026台灣地方選舉：「九合一」為何重要？選舉時程是什麼？",
-      "fetched_at": "2026-11-27T15:46:20.010832+00:00"
-    },
-    "867afb8f7b458559": {
-      "title": "James Webb telescope discovers mysterious red object just 450 million years after the Big Bang — and it could be a baby black hole",
-      "fetched_at": "2026-11-27T15:46:23.917147+00:00"
-    },
-    "7ad37a387f443682": {
-      "title": "DARPA is assessing Microsoft's controversial quantum computing technology. What will happen if the Majorana 2 platform is vindicated?",
-      "fetched_at": "2026-11-27T15:46:24.532677+00:00"
-    },
-    "2751c9b465ba64af": {
-      "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-      "fetched_at": "2026-11-27T15:46:25.145557+00:00"
-    },
-    "0fd0d0de910ac7e1": {
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "fetched_at": "2026-11-27T15:46:25.782034+00:00"
-    },
-    "148e731cd50623e0": {
-      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "fetched_at": "2026-11-27T15:46:26.409275+00:00"
-    },
-    "f76320fa39b395eb": {
-      "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-      "fetched_at": "2026-11-27T15:46:27.027468+00:00"
-    },
-    "f68afd4ca1f87aa6": {
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "fetched_at": "2026-11-27T15:46:27.657878+00:00"
-    },
-    "b4fdfe5d940f254e": {
-      "title": "For decades, scientists may have misunderstood how brain cells work",
-      "fetched_at": "2026-11-27T15:46:28.287072+00:00"
-    },
-    "dadb39edfb51e797": {
-      "title": "Stars in your eyes? These are the best Black Friday telescope, smart telescope, binoculars and star projector deals we've found to raise your skywatching game",
-      "fetched_at": "2026-11-27T15:46:28.287239+00:00"
-    },
     "a17303960de5a9fa": {
       "title": "Game-Changing Move Just Gave America the Edge over China in AI",
       "fetched_at": "2026-11-28T00:47:43.246059+00:00"
@@ -2211,7 +2043,147 @@
     "fb2dae0d844fd998": {
       "title": "Earth's next ice age may have already begun. Global warming stopped it",
       "fetched_at": "2026-12-05T14:51:34.648505+00:00"
+    },
+    "18fa29968d2f52e3": {
+      "title": "The AI backlash has arrived. Silicon Valley refuses to blink",
+      "fetched_at": "2026-12-05T23:34:38.802943+00:00"
+    },
+    "44751968d7b29ef7": {
+      "title": "What We Learned Running an LLM Honeypot Network",
+      "fetched_at": "2026-12-05T23:34:39.422338+00:00"
+    },
+    "07c197a45f48382a": {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "fetched_at": "2026-12-05T23:34:40.058170+00:00"
+    },
+    "0d1eb7e5d29d3e48": {
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "fetched_at": "2026-12-05T23:34:40.672405+00:00"
+    },
+    "881a9c8a84428cba": {
+      "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+      "fetched_at": "2026-12-05T23:34:41.289213+00:00"
+    },
+    "83b45008563c1727": {
+      "title": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
+      "fetched_at": "2026-12-05T23:34:41.942906+00:00"
+    },
+    "2301bd1a6e759b90": {
+      "title": "The answer to AI is engineering",
+      "fetched_at": "2026-12-05T23:34:42.569385+00:00"
+    },
+    "7ab3d00964762734": {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "fetched_at": "2026-12-05T23:34:43.197220+00:00"
+    },
+    "0efc432c0e94cc41": {
+      "title": "AGI timelines: when AI leaders expect human-level AI, with primary sources",
+      "fetched_at": "2026-12-05T23:34:43.823569+00:00"
+    },
+    "d985cb3c460ca473": {
+      "title": "AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats",
+      "fetched_at": "2026-12-05T23:34:44.436745+00:00"
+    },
+    "588671174b336361": {
+      "title": "Free Private AI Text Detector in the Browser",
+      "fetched_at": "2026-12-05T23:34:45.058455+00:00"
+    },
+    "e865cc2504b56938": {
+      "title": "Connect your AI to this site",
+      "fetched_at": "2026-12-05T23:34:45.686163+00:00"
+    },
+    "15a4ad760875e9f3": {
+      "title": "Shafi Goldwasser: In the age of AI, we need more cryptography, not less",
+      "fetched_at": "2026-12-05T23:34:46.303111+00:00"
+    },
+    "d1fc039842622a6c": {
+      "title": "AI points researchers to novel coronaviruses in museum's frozen bats",
+      "fetched_at": "2026-12-05T23:34:46.948953+00:00"
+    },
+    "5061d4a65538c747": {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "fetched_at": "2026-12-05T23:34:47.597832+00:00"
+    },
+    "8cead8439b1d4300": {
+      "title": "Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane",
+      "fetched_at": "2026-12-05T23:34:48.220205+00:00"
+    },
+    "e54dd3dc75640e8a": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "fetched_at": "2026-12-05T23:34:48.846416+00:00"
+    },
+    "dcf9fed843db53dd": {
+      "title": "Blunderbuss: The non-toxic LLM coding harness",
+      "fetched_at": "2026-12-05T23:34:49.480618+00:00"
+    },
+    "e8e0a8e24c50a201": {
+      "title": "Praxis AI – an AI gateway. Composable by design",
+      "fetched_at": "2026-12-05T23:34:50.102871+00:00"
+    },
+    "64ba8e314d6cb477": {
+      "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+      "fetched_at": "2026-12-05T23:34:50.755124+00:00"
+    },
+    "a74a99dc5e2704a2": {
+      "title": "Traces of an ancient mountain range bigger than anything on Earth today",
+      "fetched_at": "2026-12-05T23:35:32.715251+00:00"
+    },
+    "f2b5ef5ba2109d5e": {
+      "title": "Demand for U.S. Legal Services in Historical Perspective [pdf]",
+      "fetched_at": "2026-12-05T23:35:33.337035+00:00"
+    },
+    "3b1c52f7d5ebd014": {
+      "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+      "fetched_at": "2026-12-05T23:35:33.984489+00:00"
+    },
+    "d66480b8061fbaf2": {
+      "title": "Worker rescues 1,132 ancient Mexican artifacts out of a Mass. dumpster",
+      "fetched_at": "2026-12-05T23:35:34.610746+00:00"
+    },
+    "20d20e0a83dfcc41": {
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "fetched_at": "2026-12-05T23:35:35.240640+00:00"
+    },
+    "a48efd2c267c92cb": {
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "fetched_at": "2026-12-05T23:35:35.858051+00:00"
+    },
+    "3b779c4cae444df8": {
+      "title": "Terrifying Figures From Ancient Winter Folklore",
+      "fetched_at": "2026-12-05T23:35:36.479377+00:00"
+    },
+    "163d0b58ae06cd1c": {
+      "title": "Show HN: Glamscribe: Collaborative Browser-Only OCR of Historical Documents",
+      "fetched_at": "2026-12-05T23:35:37.115051+00:00"
+    },
+    "c99a338eeb192868": {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "fetched_at": "2026-12-05T23:35:37.749143+00:00"
+    },
+    "e630e33325aaef3b": {
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "fetched_at": "2026-12-05T23:35:38.366213+00:00"
+    },
+    "2f42ebb58abd081a": {
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "fetched_at": "2026-12-05T23:35:38.979932+00:00"
+    },
+    "b51f657e8e39b9fa": {
+      "title": "On Building a Book Discovery Engine, and Why I Shut It Down",
+      "fetched_at": "2026-12-05T23:35:39.595603+00:00"
+    },
+    "6df0c5af8768434b": {
+      "title": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+      "fetched_at": "2026-12-05T23:35:40.228332+00:00"
+    },
+    "0531ab42a2263e84": {
+      "title": "Jeff Dean's Discovery Loop raises a $1.2B seed to automate research",
+      "fetched_at": "2026-12-05T23:35:40.837495+00:00"
+    },
+    "21a70d7d08f01a09": {
+      "title": "A web game where you debate historical figures like Napoleon",
+      "fetched_at": "2026-12-05T23:35:41.463459+00:00"
     }
   },
-  "last_updated": "2026-12-05T14:51:34.692328+00:00"
+  "last_updated": "2026-12-05T23:35:41.515558+00:00"
 }
