@@ -1,161 +1,5 @@
 {
   "articles": {
-    "17f23f0fb6a437b9": {
-      "title": "Understanding and Building an AI Agent",
-      "fetched_at": "2026-11-29T14:42:20.198727+00:00"
-    },
-    "ee7667722b6507e2": {
-      "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
-      "fetched_at": "2026-11-29T14:42:20.825417+00:00"
-    },
-    "970d0c810151c1a9": {
-      "title": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
-      "fetched_at": "2026-11-29T14:42:21.427946+00:00"
-    },
-    "e0b03eb55295af5b": {
-      "title": "Businesses race to counter machine-driven cyber threats",
-      "fetched_at": "2026-11-29T14:42:22.078174+00:00"
-    },
-    "38bb0d9405d0d7c4": {
-      "title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
-      "fetched_at": "2026-11-29T14:42:22.710223+00:00"
-    },
-    "156110ac1d707ca1": {
-      "title": "A free clone of the Vast.ai front end/back end system",
-      "fetched_at": "2026-11-29T14:42:23.344035+00:00"
-    },
-    "e002173ddc363f47": {
-      "title": "LLM knows what's on your wrist",
-      "fetched_at": "2026-11-29T14:42:24.032962+00:00"
-    },
-    "655a5da392088417": {
-      "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
-      "fetched_at": "2026-11-29T14:42:24.670784+00:00"
-    },
-    "08448bbc18334969": {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "fetched_at": "2026-11-29T14:42:25.284769+00:00"
-    },
-    "550da17c22fa31df": {
-      "title": "Uncensor any LLM with abliteration (2024)",
-      "fetched_at": "2026-11-29T14:42:25.890714+00:00"
-    },
-    "f75931123eecaa53": {
-      "title": "OpenBot: Run a team of AI agents on your computer",
-      "fetched_at": "2026-11-29T14:42:26.500706+00:00"
-    },
-    "215cb1f8e416e06c": {
-      "title": "Thoughts on AI-Driven Development",
-      "fetched_at": "2026-11-29T14:42:27.217897+00:00"
-    },
-    "e60c282db5af88d1": {
-      "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
-      "fetched_at": "2026-11-29T14:42:27.855863+00:00"
-    },
-    "90b467cbe2429f6a": {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "fetched_at": "2026-11-29T14:42:28.480018+00:00"
-    },
-    "ef8f1572a11213c9": {
-      "title": "VLC Lead Developer Jean Baptiste Kempf accidentally publishes AI writing prompt",
-      "fetched_at": "2026-11-29T14:42:29.089749+00:00"
-    },
-    "bb22b7bb41ca2bc3": {
-      "title": "Observers, LLM Alingment and Cartography",
-      "fetched_at": "2026-11-29T14:42:29.681880+00:00"
-    },
-    "1329e28ee7d09e44": {
-      "title": "AI judges men more harshly: Gender bias in artificial intelligence",
-      "fetched_at": "2026-11-29T14:42:30.284351+00:00"
-    },
-    "64d3541422d0048a": {
-      "title": "What it’s like to be told AI wrote your story",
-      "fetched_at": "2026-11-29T14:42:30.895316+00:00"
-    },
-    "12a541de96413ab5": {
-      "title": "Thomas L. Friedman author talks of AI as a \"new species.\" [video]",
-      "fetched_at": "2026-11-29T14:42:31.508552+00:00"
-    },
-    "666dc6f4e84494e0": {
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "fetched_at": "2026-11-29T14:42:32.135836+00:00"
-    },
-    "ec00a43b74bba83b": {
-      "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
-      "fetched_at": "2026-11-29T14:42:34.945709+00:00"
-    },
-    "41d2d22427c0c224": {
-      "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
-      "fetched_at": "2026-11-29T14:42:35.550483+00:00"
-    },
-    "2c686214bbd6f8a5": {
-      "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
-      "fetched_at": "2026-11-29T14:42:36.168988+00:00"
-    },
-    "0bcce0184ac3d2af": {
-      "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
-      "fetched_at": "2026-11-29T14:42:36.784678+00:00"
-    },
-    "64591bed8236af81": {
-      "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
-      "fetched_at": "2026-11-29T14:42:37.378354+00:00"
-    },
-    "cc9b856566f75cfa": {
-      "title": "「你甚至不會告訴密友」：分娩後遺症，為何多年後仍揮之不去？",
-      "fetched_at": "2026-11-29T14:42:37.980772+00:00"
-    },
-    "4f1e40f987c6bf27": {
-      "title": "Adhesive coatings in naval archaeology: Materials from Roman Republican wreck",
-      "fetched_at": "2026-11-29T14:42:41.531664+00:00"
-    },
-    "54422eb55acff62d": {
-      "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
-      "fetched_at": "2026-11-29T14:42:42.144744+00:00"
-    },
-    "59cd1f2486700051": {
-      "title": "Why does holding a magnet near a candle make the flame move?",
-      "fetched_at": "2026-11-29T14:42:42.763918+00:00"
-    },
-    "4a8d28fced97b83d": {
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "fetched_at": "2026-11-29T14:42:43.365050+00:00"
-    },
-    "828b53ae1e07dcfd": {
-      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-      "fetched_at": "2026-11-29T14:42:43.992859+00:00"
-    },
-    "7764879dc008b7fb": {
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "fetched_at": "2026-11-29T14:42:44.611724+00:00"
-    },
-    "a76df0c38cc4eab9": {
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "fetched_at": "2026-11-29T14:42:45.219195+00:00"
-    },
-    "730245001d72d884": {
-      "title": "Greatest Ancient Mysteries That No One Has Ever Solved",
-      "fetched_at": "2026-11-29T14:42:45.824217+00:00"
-    },
-    "6bfac9bf81bc00e8": {
-      "title": "Brains of people with PTSD have unique epigenetic marks, study finds",
-      "fetched_at": "2026-11-29T14:42:46.481298+00:00"
-    },
-    "389666e727c3883e": {
-      "title": "Waterfall of fog spills over Mallorca cliffs in stunning winning image for Weather Photographer of the Year 2026",
-      "fetched_at": "2026-11-29T14:42:47.095808+00:00"
-    },
-    "8e8c3df8083f857d": {
-      "title": "Possible Ancient Tavern Investigated Near Baghdad",
-      "fetched_at": "2026-11-29T14:42:47.731033+00:00"
-    },
-    "7e0bb238156ab65e": {
-      "title": "James Webb telescope spots giant star swallowing its companion in first-ever observations of a stellar merger",
-      "fetched_at": "2026-11-29T14:42:48.358544+00:00"
-    },
-    "76dafccb9193a2b6": {
-      "title": "An Anthropic mathematician claims to have proven the Riemann hypothesis. We have to rethink how we reward expertise.",
-      "fetched_at": "2026-11-29T14:42:48.982082+00:00"
-    },
     "bfe8901ab6d6c099": {
       "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
       "fetched_at": "2026-11-29T23:27:24.991930+00:00"
@@ -2223,7 +2067,163 @@
     "18df2a01fdfd7fe6": {
       "title": "Ancient islanders ferried wallabies across the open sea",
       "fetched_at": "2026-12-07T05:00:59.193112+00:00"
+    },
+    "e0d68309d0c727c6": {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "fetched_at": "2026-12-07T17:47:47.234804+00:00"
+    },
+    "a505302b87b3f164": {
+      "title": "A16Z 'private AI' inference provider sends data to China",
+      "fetched_at": "2026-12-07T17:47:47.851248+00:00"
+    },
+    "86518b9dee06cd1e": {
+      "title": "You Bought the AI. Then You Scared Everyone Off It",
+      "fetched_at": "2026-12-07T17:47:48.478821+00:00"
+    },
+    "21fdc2db9f5362a4": {
+      "title": "Socialism AI by the World Socialist Web Site",
+      "fetched_at": "2026-12-07T17:47:49.097779+00:00"
+    },
+    "8692896614a7ed0f": {
+      "title": "Muse: Your Personal AI Agent, Now in the EU",
+      "fetched_at": "2026-12-07T17:47:49.725776+00:00"
+    },
+    "0c8aa32a20bfaa2c": {
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "fetched_at": "2026-12-07T17:47:50.344426+00:00"
+    },
+    "52860df74eafa537": {
+      "title": "Before AI Can Design Boards, It Needs a Spellcheck",
+      "fetched_at": "2026-12-07T17:47:50.965475+00:00"
+    },
+    "d60e7cfeae76f8d0": {
+      "title": "Show HN: RudderWP – AI agents in wp-admin with Remote MCP and write approvals",
+      "fetched_at": "2026-12-07T17:47:51.586815+00:00"
+    },
+    "b232b6ea5d34c17e": {
+      "title": "AI Requests (Jepsen)",
+      "fetched_at": "2026-12-07T17:47:52.209782+00:00"
+    },
+    "ae75f8da32768963": {
+      "title": "A philosopher's take on AI: Responsibility must rest in human hands",
+      "fetched_at": "2026-12-07T17:47:52.841302+00:00"
+    },
+    "09728ef0ee1a89da": {
+      "title": "Show HN: AI vs. Market – US and Chinese AIs forecast 12 markets daily, sealed",
+      "fetched_at": "2026-12-07T17:47:53.537375+00:00"
+    },
+    "2e89c6b15cb31bdc": {
+      "title": "Deep Reinforcement Learning from Human Preferences [pdf, 2017]",
+      "fetched_at": "2026-12-07T17:47:54.152853+00:00"
+    },
+    "c0907270c8b175ee": {
+      "title": "C# NATS: C# AI and distributed computing",
+      "fetched_at": "2026-12-07T17:47:54.778951+00:00"
+    },
+    "4c505322a549dac5": {
+      "title": "China clamps down on flood of 'vulgar' and 'homogeneous' AI microdramas",
+      "fetched_at": "2026-12-07T17:47:55.407489+00:00"
+    },
+    "c6d8a8353df85e2c": {
+      "title": "I bet sharing keys and values across layers would hurt my small GPT. It didn't",
+      "fetched_at": "2026-12-07T17:47:56.031643+00:00"
+    },
+    "74a3a4c1918977da": {
+      "title": "'Buying a fire extinguisher from the arsonists': Bankers fume re Tech's AI risk",
+      "fetched_at": "2026-12-07T17:47:56.667348+00:00"
+    },
+    "29c9fd7b544dadc2": {
+      "title": "Replication of Agentic Security Events: Audit and Investigation (Rogue-AI)",
+      "fetched_at": "2026-12-07T17:47:57.290713+00:00"
+    },
+    "ca53b761026b092f": {
+      "title": "CrowdStrike traces three Apereo CAS break-ins to an LLM-driven operator",
+      "fetched_at": "2026-12-07T17:47:57.924702+00:00"
+    },
+    "abecfd3eb8c4af9a": {
+      "title": "They're Sacrificing Everything for the AI Bubble [video]",
+      "fetched_at": "2026-12-07T17:47:58.543047+00:00"
+    },
+    "6ae09d3be4147ed9": {
+      "title": "MiniMax: Restricted, closed-source AI may be needed amid encryption concerns",
+      "fetched_at": "2026-12-07T17:47:59.208070+00:00"
+    },
+    "b257a35b685d86e6": {
+      "title": "2026年遊戲大盤點：爆款、失利與遺珠",
+      "fetched_at": "2026-12-07T17:48:02.748531+00:00"
+    },
+    "461ebceff533626e": {
+      "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
+      "fetched_at": "2026-12-07T17:48:03.490462+00:00"
+    },
+    "bb0187177d9175f7": {
+      "title": "同一貼文、兩種留言：社群平台如何用AI製造兩套現實",
+      "fetched_at": "2026-12-07T17:48:04.120523+00:00"
+    },
+    "8a630c4eb2951032": {
+      "title": "起底黄乐丈夫康伟：游走金融灰色地带的幕后推手",
+      "fetched_at": "2026-12-07T17:48:04.734643+00:00"
+    },
+    "9fec2a75556fa19d": {
+      "title": "美军高官称中国测试天基武器",
+      "fetched_at": "2026-12-07T17:48:05.361032+00:00"
+    },
+    "db25a0e419398147": {
+      "title": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
+      "fetched_at": "2026-12-07T17:48:09.730025+00:00"
+    },
+    "5e1df33927282a48": {
+      "title": "What's the difference between a possum and an opossum?",
+      "fetched_at": "2026-12-07T17:48:10.356629+00:00"
+    },
+    "59e62aaa91735075": {
+      "title": "Claude's new discovery is not what you think",
+      "fetched_at": "2026-12-07T17:48:10.994699+00:00"
+    },
+    "8bb49f555bada4c7": {
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "fetched_at": "2026-12-07T17:48:11.603956+00:00"
+    },
+    "1976cbe6eb67f067": {
+      "title": "A natural antibiotic disarms a deadly fungus without killing it",
+      "fetched_at": "2026-12-07T17:48:12.230275+00:00"
+    },
+    "17a1366d6f13c6c6": {
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "fetched_at": "2026-12-07T17:48:12.844017+00:00"
+    },
+    "0ea9333eb510a3b3": {
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "fetched_at": "2026-12-07T17:48:13.462132+00:00"
+    },
+    "2825c80f50d7e668": {
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "fetched_at": "2026-12-07T17:48:14.080235+00:00"
+    },
+    "d0a1c144284dca63": {
+      "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+      "fetched_at": "2026-12-07T17:48:14.703851+00:00"
+    },
+    "7cfbdae660bd7b52": {
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "fetched_at": "2026-12-07T17:48:15.350401+00:00"
+    },
+    "bfd09d2733b5dc6d": {
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "fetched_at": "2026-12-07T17:48:15.971030+00:00"
+    },
+    "c376383bbb6ea757": {
+      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+      "fetched_at": "2026-12-07T17:48:16.594305+00:00"
+    },
+    "b6b6e9f7df42c72c": {
+      "title": "Why damaged nerves struggle to heal may come down to a single protein",
+      "fetched_at": "2026-12-07T17:48:17.217770+00:00"
+    },
+    "89197a2495b6777f": {
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "fetched_at": "2026-12-07T17:48:17.849710+00:00"
     }
   },
-  "last_updated": "2026-12-07T05:00:59.240037+00:00"
+  "last_updated": "2026-12-07T17:48:17.914816+00:00"
 }
