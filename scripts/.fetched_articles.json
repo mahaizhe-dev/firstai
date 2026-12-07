@@ -1,61 +1,5 @@
 {
   "articles": {
-    "85d961300ddce676": {
-      "title": "Learning Smalltalk with AI after reading a 1981 paper",
-      "fetched_at": "2026-11-29T04:25:48.568894+00:00"
-    },
-    "f0ef77905e5daf97": {
-      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-      "fetched_at": "2026-11-29T04:25:49.228713+00:00"
-    },
-    "3972ec38b3932f0c": {
-      "title": "AI bots wreak havoc with UK restaurant bookings",
-      "fetched_at": "2026-11-29T04:25:49.869129+00:00"
-    },
-    "9aa4bbfe9928857b": {
-      "title": "Show HN: Compunity – Local LLM with Monitoring",
-      "fetched_at": "2026-11-29T04:25:50.501439+00:00"
-    },
-    "620020dbb4876d29": {
-      "title": "Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam",
-      "fetched_at": "2026-11-29T04:25:51.176625+00:00"
-    },
-    "d51822effa447289": {
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "fetched_at": "2026-11-29T04:25:51.822072+00:00"
-    },
-    "95e2f65d8754af08": {
-      "title": "MatchBit: A matchmaking API for your AI agent",
-      "fetched_at": "2026-11-29T04:25:52.466331+00:00"
-    },
-    "de07a36aba13ca41": {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "fetched_at": "2026-11-29T04:25:53.104523+00:00"
-    },
-    "25066dc07b5f3674": {
-      "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
-      "fetched_at": "2026-11-29T04:25:55.586689+00:00"
-    },
-    "9ddab5144ab26f35": {
-      "title": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
-      "fetched_at": "2026-11-29T04:25:56.201378+00:00"
-    },
-    "bfd09d2733b5dc6d": {
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "fetched_at": "2026-11-29T04:25:57.951496+00:00"
-    },
-    "c376383bbb6ea757": {
-      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "fetched_at": "2026-11-29T04:25:58.632637+00:00"
-    },
-    "b6b6e9f7df42c72c": {
-      "title": "Why damaged nerves struggle to heal may come down to a single protein",
-      "fetched_at": "2026-11-29T04:25:59.271013+00:00"
-    },
-    "89197a2495b6777f": {
-      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "fetched_at": "2026-11-29T04:25:59.909709+00:00"
-    },
     "17f23f0fb6a437b9": {
       "title": "Understanding and Building an AI Agent",
       "fetched_at": "2026-11-29T14:42:20.198727+00:00"
@@ -2179,7 +2123,107 @@
     "670f144f365bf4d0": {
       "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
       "fetched_at": "2026-12-06T23:43:43.635127+00:00"
+    },
+    "bff94707a7d33a6e": {
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "fetched_at": "2026-12-07T05:00:34.131428+00:00"
+    },
+    "2041fa8a41e2b932": {
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "fetched_at": "2026-12-07T05:00:34.711769+00:00"
+    },
+    "5a4d66cfe1f63d36": {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "fetched_at": "2026-12-07T05:00:35.310936+00:00"
+    },
+    "ce8a40949463bc87": {
+      "title": "Apple could build an App Store for AI agents",
+      "fetched_at": "2026-12-07T05:00:35.886418+00:00"
+    },
+    "e1690d8763bb0e62": {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "fetched_at": "2026-12-07T05:00:36.477094+00:00"
+    },
+    "45189f6e8885a675": {
+      "title": "YouTube is demonetizing AI music",
+      "fetched_at": "2026-12-07T05:00:37.039376+00:00"
+    },
+    "3c58f653de49a319": {
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "fetched_at": "2026-12-07T05:00:37.600272+00:00"
+    },
+    "77b77ee0d10873dc": {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "fetched_at": "2026-12-07T05:00:38.178751+00:00"
+    },
+    "0226fc258d73eba4": {
+      "title": "Jensen Huang does not recall",
+      "fetched_at": "2026-12-07T05:00:38.745004+00:00"
+    },
+    "0d0cc65d66d90d6b": {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "fetched_at": "2026-12-07T05:00:39.326858+00:00"
+    },
+    "064679d11730ea11": {
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "fetched_at": "2026-12-07T05:00:39.898257+00:00"
+    },
+    "e9cc6b3bdaeabdeb": {
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "fetched_at": "2026-12-07T05:00:40.456438+00:00"
+    },
+    "20f787d7b1c19777": {
+      "title": "官员称中国借助AI技术攻击多个美国机构",
+      "fetched_at": "2026-12-07T05:00:43.227151+00:00"
+    },
+    "563bef7079c561bc": {
+      "title": "伊朗宣布女性可騎摩托車，但須戴頭巾",
+      "fetched_at": "2026-12-07T05:00:43.801090+00:00"
+    },
+    "f84b65ca41ebe26c": {
+      "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
+      "fetched_at": "2026-12-07T05:00:44.360584+00:00"
+    },
+    "2992461e8f260009": {
+      "title": "华裔厨师在纽约地铁被殴打致死：目前我们所知的",
+      "fetched_at": "2026-12-07T05:00:44.916918+00:00"
+    },
+    "5f258ab09c2b1ea3": {
+      "title": "中国公民必须向共产党报告一切吗？",
+      "fetched_at": "2026-12-07T05:00:45.525121+00:00"
+    },
+    "46263de92ee31a0e": {
+      "title": "CIA局长大致证实黄乐与中国情报部门的联系",
+      "fetched_at": "2026-12-07T05:00:46.091017+00:00"
+    },
+    "2db0b19448e8a351": {
+      "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "fetched_at": "2026-12-07T05:00:46.666875+00:00"
+    },
+    "53562e608d1e52f3": {
+      "title": "中国人如何如何看待黄仁勋遭严厉质询：同情与关切",
+      "fetched_at": "2026-12-07T05:00:47.230223+00:00"
+    },
+    "6dd34f2d0540c88a": {
+      "title": "黄仁勋对中美科技战的“无知”是天真还是故意视而不见",
+      "fetched_at": "2026-12-07T05:00:47.788337+00:00"
+    },
+    "6204d54ac01a5c63": {
+      "title": "黃仁勳遭參議院嚴厲質詢 美國科技巨頭的考驗或才剛開始",
+      "fetched_at": "2026-12-07T05:00:48.357507+00:00"
+    },
+    "c3c5ea0b8bd97ef7": {
+      "title": "從倉頡換成漢語拼音：電腦輸入法會影響下一代學習中文嗎？",
+      "fetched_at": "2026-12-07T05:00:48.912527+00:00"
+    },
+    "80453fc9392a32a2": {
+      "title": "中美能源大戰如何影響你的帳單？",
+      "fetched_at": "2026-12-07T05:00:49.469242+00:00"
+    },
+    "18df2a01fdfd7fe6": {
+      "title": "Ancient islanders ferried wallabies across the open sea",
+      "fetched_at": "2026-12-07T05:00:59.193112+00:00"
     }
   },
-  "last_updated": "2026-12-06T23:43:43.673992+00:00"
+  "last_updated": "2026-12-07T05:00:59.240037+00:00"
 }
