@@ -1,133 +1,5 @@
 {
   "articles": {
-    "558544092145a3eb": {
-      "title": "TrialTrace: AI-Powered Evidence Review for Clinical Trial Outcomes",
-      "fetched_at": "2026-11-30T17:40:59.343642+00:00"
-    },
-    "39956aaf6ced98ee": {
-      "title": "The Cris Walk: Survival Driving in an AI Formula 1 Car",
-      "fetched_at": "2026-11-30T17:40:59.967474+00:00"
-    },
-    "5c405a64f623f54a": {
-      "title": "AI and the Decentering of Disciplinary Creativity",
-      "fetched_at": "2026-11-30T17:41:00.582466+00:00"
-    },
-    "eec9091b5f4a8e16": {
-      "title": "Raspberry Pi OS goes to daily images, drops bundled browsers over AI-found bugs",
-      "fetched_at": "2026-11-30T17:41:01.195122+00:00"
-    },
-    "f5f20bd13f97ecac": {
-      "title": "Barthes could not have seen AI authorship coming. With no author, who's dead?",
-      "fetched_at": "2026-11-30T17:41:01.797085+00:00"
-    },
-    "7ad44d6ab74b2846": {
-      "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
-      "fetched_at": "2026-11-30T17:41:02.403841+00:00"
-    },
-    "9c2572beb8a3ae9e": {
-      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "fetched_at": "2026-11-30T17:41:03.001034+00:00"
-    },
-    "34ecb5b8fd742f73": {
-      "title": "Show HN: Secure email infra for AI agents",
-      "fetched_at": "2026-11-30T17:41:03.603001+00:00"
-    },
-    "6cf9b3c50bc4d351": {
-      "title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip",
-      "fetched_at": "2026-11-30T17:41:04.207417+00:00"
-    },
-    "79dcda8f918543e5": {
-      "title": "Build a Basic AI Agent from Scratch: Skills",
-      "fetched_at": "2026-11-30T17:41:04.822507+00:00"
-    },
-    "434164e813e9c0ee": {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "fetched_at": "2026-11-30T17:41:05.430552+00:00"
-    },
-    "bda466f32179d1ac": {
-      "title": "$50 of LLM credits for $1 – cyber Monday deal",
-      "fetched_at": "2026-11-30T17:41:06.032251+00:00"
-    },
-    "3a6009c379aff249": {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived–Sort Of",
-      "fetched_at": "2026-11-30T17:41:06.648507+00:00"
-    },
-    "086dc37e782ca7c6": {
-      "title": "AI Science Tracker – what AI found and what scientists tested",
-      "fetched_at": "2026-11-30T17:41:07.256628+00:00"
-    },
-    "ad340daaa9887d17": {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "fetched_at": "2026-11-30T17:41:07.876849+00:00"
-    },
-    "8c7e9bb0a0f345f6": {
-      "title": "If you're not in AI search, you don't exist",
-      "fetched_at": "2026-11-30T17:41:08.478476+00:00"
-    },
-    "70e7057bd5d7fc13": {
-      "title": "Tidal Bans AI Songs",
-      "fetched_at": "2026-11-30T17:41:09.076132+00:00"
-    },
-    "2cf96c202c16fcf9": {
-      "title": "I Wanted to Replace Myself Before AI Did",
-      "fetched_at": "2026-11-30T17:41:09.684191+00:00"
-    },
-    "4400ee4723694eda": {
-      "title": "Coding with AI Is Harder, Actually",
-      "fetched_at": "2026-11-30T17:41:10.330969+00:00"
-    },
-    "74e283f0c2bd611e": {
-      "title": "Google backtracks on controversial AI training policy",
-      "fetched_at": "2026-11-30T17:41:10.953178+00:00"
-    },
-    "5163f05bb26a25b7": {
-      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
-      "fetched_at": "2026-11-30T17:41:13.638960+00:00"
-    },
-    "6bcff41be0336501": {
-      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
-      "fetched_at": "2026-11-30T17:41:14.273796+00:00"
-    },
-    "8221893748da09de": {
-      "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
-      "fetched_at": "2026-11-30T17:41:14.920880+00:00"
-    },
-    "00b862de1ffa982a": {
-      "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
-      "fetched_at": "2026-11-30T17:41:15.577909+00:00"
-    },
-    "ffef71a3215e2fe6": {
-      "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
-      "fetched_at": "2026-11-30T17:41:16.232358+00:00"
-    },
-    "30a3f1bbb7ef92f7": {
-      "title": "黄金与瘟疫：金价攀升背后，致命传染病的死亡阴影",
-      "fetched_at": "2026-11-30T17:41:16.859507+00:00"
-    },
-    "23312286af3b0ac6": {
-      "title": "金正恩将访问中国，特朗普外交示好遇冷",
-      "fetched_at": "2026-11-30T17:41:17.492046+00:00"
-    },
-    "2b362e86707793d6": {
-      "title": "Mokumanamana stone figurines: 500-year-old naked male statues used in mysterious rituals on abandoned Hawaiian island",
-      "fetched_at": "2026-11-30T17:41:19.486612+00:00"
-    },
-    "037e6924a3f2b953": {
-      "title": "'It would look like the collapse of civilization': Catastrophic shifts in Earth's frozen regions are here, says climate scientist",
-      "fetched_at": "2026-11-30T17:41:20.122760+00:00"
-    },
-    "6b6c043b716a9342": {
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "fetched_at": "2026-11-30T17:41:20.770949+00:00"
-    },
-    "a28225bd4ce6a725": {
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "fetched_at": "2026-11-30T17:41:21.409537+00:00"
-    },
-    "3e08015c2613b5d2": {
-      "title": "Stars in your eyes? These are the best Cyber Monday telescope, smart telescope, binoculars and star projector deals we've found to raise your skywatching game",
-      "fetched_at": "2026-11-30T17:41:22.058495+00:00"
-    },
     "fce806215fe3a25b": {
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "fetched_at": "2026-12-01T08:02:14.831142+00:00"
@@ -2359,7 +2231,131 @@
     "a04cfd920a15b7e5": {
       "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
       "fetched_at": "2026-12-08T17:23:56.730233+00:00"
+    },
+    "8d19c5fd995c4090": {
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "fetched_at": "2026-12-09T02:59:33.683676+00:00"
+    },
+    "0622ec73a00ab11d": {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "fetched_at": "2026-12-09T02:59:34.303813+00:00"
+    },
+    "39b4d8a9ff267791": {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "fetched_at": "2026-12-09T02:59:34.956881+00:00"
+    },
+    "93b3cd9aea4c852b": {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "fetched_at": "2026-12-09T02:59:35.657194+00:00"
+    },
+    "d4517c108943e0a8": {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "fetched_at": "2026-12-09T02:59:36.307700+00:00"
+    },
+    "2fb57952317c64e5": {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "fetched_at": "2026-12-09T02:59:36.941150+00:00"
+    },
+    "9b13c72d279675b4": {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "fetched_at": "2026-12-09T02:59:37.568729+00:00"
+    },
+    "c5776c8e3f77efe6": {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "fetched_at": "2026-12-09T02:59:38.191976+00:00"
+    },
+    "89905db9f1fde004": {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "fetched_at": "2026-12-09T02:59:38.852183+00:00"
+    },
+    "4e93c33e84cb81d1": {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "fetched_at": "2026-12-09T02:59:39.474863+00:00"
+    },
+    "334886301cdefc24": {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "fetched_at": "2026-12-09T02:59:40.132221+00:00"
+    },
+    "da21cf410b8ccdb4": {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "fetched_at": "2026-12-09T02:59:40.758048+00:00"
+    },
+    "605f29548839aa63": {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "fetched_at": "2026-12-09T02:59:41.400400+00:00"
+    },
+    "ad9118a3c8c6f5d8": {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "fetched_at": "2026-12-09T02:59:42.048468+00:00"
+    },
+    "056764ed00f0d583": {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "fetched_at": "2026-12-09T02:59:42.674053+00:00"
+    },
+    "7ae02cc76a78055a": {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "fetched_at": "2026-12-09T02:59:43.290687+00:00"
+    },
+    "6a69187e54a276a6": {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "fetched_at": "2026-12-09T02:59:43.920927+00:00"
+    },
+    "6a9ab28f53dc640a": {
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "fetched_at": "2026-12-09T02:59:44.545985+00:00"
+    },
+    "6afaf237e2779127": {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "fetched_at": "2026-12-09T02:59:45.173493+00:00"
+    },
+    "d48d16d822b5bef3": {
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "fetched_at": "2026-12-09T02:59:45.787938+00:00"
+    },
+    "d791db4e81a34e8b": {
+      "title": "情报显示Megaspeed多名高管与中国国安部有联系",
+      "fetched_at": "2026-12-09T02:59:48.963777+00:00"
+    },
+    "24f0723345f2584f": {
+      "title": "检方指控Megaspeed参与将英伟达芯片转移至中国",
+      "fetched_at": "2026-12-09T02:59:49.674171+00:00"
+    },
+    "16f2c4a297afdd6d": {
+      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+      "fetched_at": "2026-12-09T02:59:50.317484+00:00"
+    },
+    "3f20569e5ddb312c": {
+      "title": "AI告訴BBC如何製造並引爆炸彈",
+      "fetched_at": "2026-12-09T02:59:50.950692+00:00"
+    },
+    "195e6b74cfa299e0": {
+      "title": "一名澳大利亚公民因涉嫌为中国收集情报被捕",
+      "fetched_at": "2026-12-09T02:59:51.579347+00:00"
+    },
+    "de528218a0de5479": {
+      "title": "纽约与东京两起致命袭击事件，北京反应截然不同",
+      "fetched_at": "2026-12-09T02:59:52.210626+00:00"
+    },
+    "77b77122e2286d55": {
+      "title": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
+      "fetched_at": "2026-12-09T02:59:54.088562+00:00"
+    },
+    "0da093a2766b9e94": {
+      "title": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
+      "fetched_at": "2026-12-09T02:59:54.686492+00:00"
+    },
+    "919c6209b35fa4d2": {
+      "title": "Germany Repatriates Paleolithic Artifacts to Greece",
+      "fetched_at": "2026-12-09T02:59:55.320346+00:00"
+    },
+    "7a21364a42aaec58": {
+      "title": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
+      "fetched_at": "2026-12-09T02:59:55.936359+00:00"
+    },
+    "a3c7389985a504c3": {
+      "title": "Laser Scans Offer New Look at Roman Colosseum Inscription",
+      "fetched_at": "2026-12-09T02:59:56.554431+00:00"
     }
   },
-  "last_updated": "2026-12-08T17:23:56.818658+00:00"
+  "last_updated": "2026-12-09T02:59:56.586551+00:00"
 }
