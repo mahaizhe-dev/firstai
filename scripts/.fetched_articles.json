@@ -1,205 +1,5 @@
 {
   "articles": {
-    "9a2e4c064650d89d": {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "fetched_at": "2026-12-04T20:01:08.924359+00:00"
-    },
-    "f9a45d931a9c4806": {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "fetched_at": "2026-12-04T20:01:09.481130+00:00"
-    },
-    "04bbf136af6d1ad0": {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "fetched_at": "2026-12-04T20:01:10.041736+00:00"
-    },
-    "ccfb8d12573e783e": {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "fetched_at": "2026-12-04T20:01:10.613972+00:00"
-    },
-    "3db59cb8c52e7a11": {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "fetched_at": "2026-12-04T20:01:11.172976+00:00"
-    },
-    "17b416bb650e9d5c": {
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "fetched_at": "2026-12-04T20:01:11.731787+00:00"
-    },
-    "0927240142140c52": {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "fetched_at": "2026-12-04T20:01:12.294772+00:00"
-    },
-    "93c0c2e46b76db40": {
-      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-      "fetched_at": "2026-12-04T20:01:12.850227+00:00"
-    },
-    "0e5abce2b5a0c89a": {
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "fetched_at": "2026-12-04T20:01:13.408703+00:00"
-    },
-    "56b9fe2a0b8c9cde": {
-      "title": "黃仁勳在美國聽證會上說了什麼？",
-      "fetched_at": "2026-12-04T20:01:16.499612+00:00"
-    },
-    "fdeb119fe6746cdd": {
-      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "fetched_at": "2026-12-04T20:01:17.066935+00:00"
-    },
-    "1062aa00a394bbfd": {
-      "title": "从兵工厂小镇到英伟达核心圈：黄乐的人生轨迹与间谍疑云",
-      "fetched_at": "2026-12-04T20:01:17.634151+00:00"
-    },
-    "7c8bad23561b3244": {
-      "title": "白紙運動四年之後，上海青年公共空間去哪兒了？",
-      "fetched_at": "2026-12-04T20:01:18.190326+00:00"
-    },
-    "9868e813cd80b386": {
-      "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
-      "fetched_at": "2026-12-04T20:01:18.755306+00:00"
-    },
-    "9f17f650e55c94b0": {
-      "title": "Do you need a measles booster? Experts say some adults should get one.",
-      "fetched_at": "2026-12-04T20:01:20.815848+00:00"
-    },
-    "3aa535c35883ebb2": {
-      "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
-      "fetched_at": "2026-12-04T20:01:21.397826+00:00"
-    },
-    "5606a4963b1d3200": {
-      "title": "Genome Study Tracks Connections Between Ice Age Populations",
-      "fetched_at": "2026-12-04T20:01:21.958822+00:00"
-    },
-    "c0f7ca4f0ab03ec5": {
-      "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
-      "fetched_at": "2026-12-04T20:01:22.594021+00:00"
-    },
-    "fb29526bef7c617a": {
-      "title": "Hundreds of human skulls discovered at site of ancient Roman battle in Spain",
-      "fetched_at": "2026-12-04T20:01:23.151176+00:00"
-    },
-    "04695fdd13bd2b68": {
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "fetched_at": "2026-12-04T20:01:23.708730+00:00"
-    },
-    "65d47868e733e56c": {
-      "title": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel‪ —‬ and it has a connection to the first Hanukkah",
-      "fetched_at": "2026-12-04T20:01:24.270585+00:00"
-    },
-    "2ac5464a5f7269e0": {
-      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "fetched_at": "2026-12-04T20:01:24.831288+00:00"
-    },
-    "d736a4c6563d44a5": {
-      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-      "fetched_at": "2026-12-04T20:01:25.387921+00:00"
-    },
-    "7e691b70d77cc7db": {
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "fetched_at": "2026-12-04T20:01:25.944678+00:00"
-    },
-    "c467d8963ced6992": {
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "fetched_at": "2026-12-04T20:01:26.500314+00:00"
-    },
-    "1d9bd7b3035e4ebd": {
-      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-      "fetched_at": "2026-12-04T20:01:27.066873+00:00"
-    },
-    "71c16789d8c12885": {
-      "title": "'You had one job': Astrophysicist and 'Star Trek' science adviser Erin Macdonald on the secret to her success and the science flubs that haunt her",
-      "fetched_at": "2026-12-04T20:01:27.638001+00:00"
-    },
-    "e6b73dfa0ba1a95b": {
-      "title": "Your risk of heart attack and stroke could be forecasted 30 years in advance, study suggests",
-      "fetched_at": "2026-12-04T20:01:28.192501+00:00"
-    },
-    "cca0c0607a6214fa": {
-      "title": "Ancient 'supermountains' under Antarctica supercharged complex life on Earth, study claims ‪—‬ but not everyone agrees",
-      "fetched_at": "2026-12-04T20:01:28.772418+00:00"
-    },
-    "2b7ad14678df4e72": {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "fetched_at": "2026-12-05T05:01:37.205174+00:00"
-    },
-    "1093bd13ab5bebf7": {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "fetched_at": "2026-12-05T05:01:37.874916+00:00"
-    },
-    "529481c568bf912a": {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "fetched_at": "2026-12-05T05:01:38.510127+00:00"
-    },
-    "c6beec0f2b520237": {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "fetched_at": "2026-12-05T05:01:39.109163+00:00"
-    },
-    "b0efbc316adf9d9c": {
-      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
-      "fetched_at": "2026-12-05T05:01:41.710038+00:00"
-    },
-    "c24f763cfe3c12d5": {
-      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
-      "fetched_at": "2026-12-05T05:01:42.303967+00:00"
-    },
-    "856b877efe72283f": {
-      "title": "Celtic Iron Ingots Analyzed",
-      "fetched_at": "2026-12-05T05:01:44.049013+00:00"
-    },
-    "441195f0da605476": {
-      "title": "Islamic-Era Bowls Bearing “Magic” Incantations Unearthed in Israel",
-      "fetched_at": "2026-12-05T05:01:44.647749+00:00"
-    },
-    "0a1435012d52b697": {
-      "title": "Iron Armor Recovered From Chinese Tomb",
-      "fetched_at": "2026-12-05T05:01:45.261409+00:00"
-    },
-    "fdf8af13e4551a5c": {
-      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-      "fetched_at": "2026-12-05T05:01:45.862944+00:00"
-    },
-    "aa3daf9c99bdf9a5": {
-      "title": "One of the world’s largest insects is making an incredible comeback",
-      "fetched_at": "2026-12-05T05:01:46.465272+00:00"
-    },
-    "142b5f529fa08479": {
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "fetched_at": "2026-12-05T05:01:47.070049+00:00"
-    },
-    "e472e4679b5ca669": {
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "fetched_at": "2026-12-05T05:01:47.671144+00:00"
-    },
-    "06c71ebd7939732c": {
-      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-      "fetched_at": "2026-12-05T05:01:48.281164+00:00"
-    },
-    "b58da213a38f5864": {
-      "title": "'I would love to discover Attila's grave': Live Science readers weigh in on which archaeological discoveries they would want to find",
-      "fetched_at": "2026-12-05T05:01:48.892588+00:00"
-    },
-    "5ebdd282c5e41040": {
-      "title": "The surprising reason women seem better at multitasking than men",
-      "fetched_at": "2026-12-05T05:01:49.516054+00:00"
-    },
-    "9468afcec3f47c2c": {
-      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-      "fetched_at": "2026-12-05T05:01:50.145032+00:00"
-    },
-    "22c5e7e2959df933": {
-      "title": "This 345-million-year-old fossil had scientists fooled for decades",
-      "fetched_at": "2026-12-05T05:01:50.763650+00:00"
-    },
-    "95b9863f5ab97bb4": {
-      "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
-      "fetched_at": "2026-12-05T05:01:51.383004+00:00"
-    },
-    "9915592b2b692783": {
-      "title": "Astronomers may have discovered a black hole born before the first stars",
-      "fetched_at": "2026-12-05T05:01:52.005694+00:00"
-    },
-    "c329e1c13c72fe2c": {
-      "title": "'Like designing a new key to open a defective lock': AI-designed protein tricks defective insulin receptors into working",
-      "fetched_at": "2026-12-05T05:01:52.637811+00:00"
-    },
     "57743078b4c1a6bc": {
       "title": "MI6 chief warns of catastrophic risks of AI",
       "fetched_at": "2026-12-05T14:51:06.622981+00:00"
@@ -2403,7 +2203,155 @@
     "65973b5f31f5ce4d": {
       "title": "Galileo may have built a remarkable telescope that history forgot",
       "fetched_at": "2026-12-12T12:51:07.924955+00:00"
+    },
+    "8c8330277761d336": {
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "fetched_at": "2026-12-13T07:09:57.309771+00:00"
+    },
+    "b5e8eb14d3067f4c": {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "fetched_at": "2026-12-13T07:09:57.922170+00:00"
+    },
+    "168707b1807a8ef6": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "fetched_at": "2026-12-13T07:09:58.544212+00:00"
+    },
+    "72ed3dcac167f986": {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "fetched_at": "2026-12-13T07:09:59.172132+00:00"
+    },
+    "64fd151e79225d83": {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "fetched_at": "2026-12-13T07:09:59.777260+00:00"
+    },
+    "5a843fe438e8a3ee": {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "fetched_at": "2026-12-13T07:10:00.392655+00:00"
+    },
+    "38c47851b632f423": {
+      "title": "如何看待可穿戴设备给出的健康建议？",
+      "fetched_at": "2026-12-13T07:10:01.006854+00:00"
+    },
+    "77df514bf3a82a20": {
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "fetched_at": "2026-12-13T07:10:01.620769+00:00"
+    },
+    "6a9613d583b8bbc3": {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "fetched_at": "2026-12-13T07:10:02.232351+00:00"
+    },
+    "80b43292970733ae": {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "fetched_at": "2026-12-13T07:10:02.854859+00:00"
+    },
+    "a37e26cedbc99c2d": {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "fetched_at": "2026-12-13T07:10:03.499853+00:00"
+    },
+    "f91a1f1d7f6a588b": {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "fetched_at": "2026-12-13T07:10:04.120929+00:00"
+    },
+    "b5defff3b497bbe0": {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "fetched_at": "2026-12-13T07:10:04.771186+00:00"
+    },
+    "438c62393006541e": {
+      "title": "Jensen Huang had another bad day in Congress",
+      "fetched_at": "2026-12-13T07:10:05.401598+00:00"
+    },
+    "3d2a451bd11e27b5": {
+      "title": "The minimalist phones are starting to figure it out",
+      "fetched_at": "2026-12-13T07:10:06.021468+00:00"
+    },
+    "34e83d9d8f26493f": {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "fetched_at": "2026-12-13T07:10:06.638166+00:00"
+    },
+    "26b180f78c0be040": {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "fetched_at": "2026-12-13T07:10:07.246666+00:00"
+    },
+    "05ea879c32d35c86": {
+      "title": "本周看什么 | 最近值得一看的 11 部作品",
+      "fetched_at": "2026-12-13T07:10:07.898401+00:00"
+    },
+    "a44a800371782ad8": {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "fetched_at": "2026-12-13T07:10:08.525501+00:00"
+    },
+    "f357c2963b0f2ce5": {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "fetched_at": "2026-12-13T07:10:09.140255+00:00"
+    },
+    "86e088b2319ef888": {
+      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+      "fetched_at": "2026-12-13T07:10:10.880072+00:00"
+    },
+    "f5a5b4f0f431bbf1": {
+      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
+      "fetched_at": "2026-12-13T07:10:11.504924+00:00"
+    },
+    "cee8f7b5434e29c9": {
+      "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+      "fetched_at": "2026-12-13T07:10:12.128887+00:00"
+    },
+    "d7340c6376f953b0": {
+      "title": "香港宏福苑大火一週年：災後餘生，家在何方？",
+      "fetched_at": "2026-12-13T07:10:12.758912+00:00"
+    },
+    "ec9b36b0d0416e11": {
+      "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
+      "fetched_at": "2026-12-13T07:10:19.204844+00:00"
+    },
+    "7cdf1661966a5ee4": {
+      "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
+      "fetched_at": "2026-12-13T07:10:19.834890+00:00"
+    },
+    "64d360131b00d501": {
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "fetched_at": "2026-12-13T07:10:20.459667+00:00"
+    },
+    "cff2822430413c05": {
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "fetched_at": "2026-12-13T07:10:21.086961+00:00"
+    },
+    "c67e1b8f7c3e80d7": {
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "fetched_at": "2026-12-13T07:10:21.702932+00:00"
+    },
+    "c347d11fc8438eef": {
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "fetched_at": "2026-12-13T07:10:22.319687+00:00"
+    },
+    "2a0154cf40b30a71": {
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "fetched_at": "2026-12-13T07:10:22.949353+00:00"
+    },
+    "e046012a75de8229": {
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "fetched_at": "2026-12-13T07:10:23.579057+00:00"
+    },
+    "7b95ae854cc11d90": {
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "fetched_at": "2026-12-13T07:10:24.203442+00:00"
+    },
+    "20e7659e7b4ad81a": {
+      "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+      "fetched_at": "2026-12-13T07:10:24.821871+00:00"
+    },
+    "d674db7c9ec0fc92": {
+      "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
+      "fetched_at": "2026-12-13T07:10:25.442540+00:00"
+    },
+    "9a2ed8977a8ea7ed": {
+      "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
+      "fetched_at": "2026-12-13T07:10:26.053647+00:00"
+    },
+    "13a24a6d0c69ad86": {
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "fetched_at": "2026-12-13T07:10:26.671484+00:00"
     }
   },
-  "last_updated": "2026-12-12T12:51:07.967031+00:00"
+  "last_updated": "2026-12-13T07:10:26.720570+00:00"
 }
