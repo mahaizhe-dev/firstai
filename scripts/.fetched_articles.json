@@ -1,177 +1,5 @@
 {
   "articles": {
-    "1f9f6705df175eab": {
-      "title": "Shatale – A card for AI agents, with an MCP server to try in guest mode",
-      "fetched_at": "2026-12-08T17:23:22.503980+00:00"
-    },
-    "8d092d9447f29b52": {
-      "title": "Show HN:A data science studio where AI agents can't make up numbers",
-      "fetched_at": "2026-12-08T17:23:23.136399+00:00"
-    },
-    "497ba2f04d261669": {
-      "title": "Americans Don't Think Sentient AI Should Have Rights, Increasingly Hate It",
-      "fetched_at": "2026-12-08T17:23:23.755565+00:00"
-    },
-    "395065122a549aff": {
-      "title": "SQLite AI is joining Akamai",
-      "fetched_at": "2026-12-08T17:23:24.381752+00:00"
-    },
-    "7d634d8247a99247": {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "fetched_at": "2026-12-08T17:23:24.994373+00:00"
-    },
-    "135d0638f5998b32": {
-      "title": "State of AI 2026 by OpenRouter",
-      "fetched_at": "2026-12-08T17:23:25.602796+00:00"
-    },
-    "25035beff45e317b": {
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "fetched_at": "2026-12-08T17:23:26.226603+00:00"
-    },
-    "eb7ba390bf8b884c": {
-      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-      "fetched_at": "2026-12-08T17:23:26.856622+00:00"
-    },
-    "c3de853b9d97910e": {
-      "title": "Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin",
-      "fetched_at": "2026-12-08T17:23:27.486219+00:00"
-    },
-    "b99cf7754ee3da5b": {
-      "title": "Is it a good idea to let your personal AI assistant buy you insurance?",
-      "fetched_at": "2026-12-08T17:23:28.117154+00:00"
-    },
-    "88e98260bf63d6b6": {
-      "title": "Brazil Builds 7,200-Petaflop AI Powerhouse",
-      "fetched_at": "2026-12-08T17:23:28.736302+00:00"
-    },
-    "1523d1e8d7da240a": {
-      "title": "LLM Inference Optimization – MPK",
-      "fetched_at": "2026-12-08T17:23:29.344587+00:00"
-    },
-    "16d49d445d832367": {
-      "title": "OpenAI routes some Codex users to GPT 6.3 Astra",
-      "fetched_at": "2026-12-08T17:23:29.970534+00:00"
-    },
-    "0e758c0f38540c2b": {
-      "title": "The NSA Wants to Restrict AI Research That Could Break the Internet's Encryption",
-      "fetched_at": "2026-12-08T17:23:30.579214+00:00"
-    },
-    "daf0e6472b9c973e": {
-      "title": "Helping the AI bots build you an app",
-      "fetched_at": "2026-12-08T17:23:31.225344+00:00"
-    },
-    "100c8543d6c4da62": {
-      "title": "Ask HN: Has AI freed smart people from feeling they owe their brain to society?",
-      "fetched_at": "2026-12-08T17:23:31.853876+00:00"
-    },
-    "cb37658eb0eed487": {
-      "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
-      "fetched_at": "2026-12-08T17:23:32.488501+00:00"
-    },
-    "37446c3e0ae71707": {
-      "title": "Models have different opinions on pacing AI when asked in English vs. Chinese",
-      "fetched_at": "2026-12-08T17:23:33.113697+00:00"
-    },
-    "538c82f028d511bd": {
-      "title": "Ask HN: Will AI lead to a redesign of programming languages and compilers?",
-      "fetched_at": "2026-12-08T17:23:33.745987+00:00"
-    },
-    "49e372a2a58edc2b": {
-      "title": "Stop Letting an LLM Decide What a Switch Statement Should",
-      "fetched_at": "2026-12-08T17:23:34.362718+00:00"
-    },
-    "982e6e2195646e3c": {
-      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
-      "fetched_at": "2026-12-08T17:23:37.629367+00:00"
-    },
-    "54309b6169bcc073": {
-      "title": "「扶貧中」引爆中國輿論：VOGUE 編輯失言與青年就業焦慮",
-      "fetched_at": "2026-12-08T17:23:38.251175+00:00"
-    },
-    "ac7109358114234b": {
-      "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
-      "fetched_at": "2026-12-08T17:23:38.871350+00:00"
-    },
-    "66c9c4f01c78b9f7": {
-      "title": "澳洲華人涉主動替中國國安監視許智峯被捕",
-      "fetched_at": "2026-12-08T17:23:39.502152+00:00"
-    },
-    "d3ef2bd5c1530f4a": {
-      "title": "朝鮮統治家族不為人知的秘密",
-      "fetched_at": "2026-12-08T17:23:40.116279+00:00"
-    },
-    "afdc7e04d809c0ee": {
-      "title": "家長陪孩子閱讀，為何能提升下一代的人生機遇？",
-      "fetched_at": "2026-12-08T17:23:40.733131+00:00"
-    },
-    "45f61fd64369b098": {
-      "title": "英國將向烏克蘭提供更多「風暴影」導彈",
-      "fetched_at": "2026-12-08T17:23:41.433988+00:00"
-    },
-    "1e6b7d9438bf2a0e": {
-      "title": "华裔厨师被殴致死案：亚裔要求伸张正义，凶手被控谋杀",
-      "fetched_at": "2026-12-08T17:23:42.060638+00:00"
-    },
-    "1f2206bae1db91d7": {
-      "title": "Fearsome Velociraptor may actually be 4 different dinosaur species, study suggests",
-      "fetched_at": "2026-12-08T17:23:47.933373+00:00"
-    },
-    "1f6082b7c18cca5b": {
-      "title": "China's secretive Tianwen-2 probe snags first samples from Earth's mysterious 'quasi-moon'",
-      "fetched_at": "2026-12-08T17:23:48.550940+00:00"
-    },
-    "39dfb329a6bc6482": {
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "fetched_at": "2026-12-08T17:23:49.185786+00:00"
-    },
-    "0bc5189f307eb8bf": {
-      "title": "Your brain has a hidden filter that helps decide which memories to keep",
-      "fetched_at": "2026-12-08T17:23:49.819587+00:00"
-    },
-    "7bb93c4c23a65a34": {
-      "title": "Near-identical twin spirals spin side by side in Canadian fjord",
-      "fetched_at": "2026-12-08T17:23:50.456929+00:00"
-    },
-    "0f14385386122a0d": {
-      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-      "fetched_at": "2026-12-08T17:23:51.080581+00:00"
-    },
-    "6f8124cf384c65f0": {
-      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "fetched_at": "2026-12-08T17:23:51.700565+00:00"
-    },
-    "07f104dd51d1e233": {
-      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "fetched_at": "2026-12-08T17:23:52.363645+00:00"
-    },
-    "6a6cce2829c43df7": {
-      "title": "Popular sweeteners may have hidden effects that last for generations",
-      "fetched_at": "2026-12-08T17:23:52.982103+00:00"
-    },
-    "b55d0c9b2f7eff56": {
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "fetched_at": "2026-12-08T17:23:53.607151+00:00"
-    },
-    "b9d9f2022483d6cd": {
-      "title": "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe",
-      "fetched_at": "2026-12-08T17:23:54.220670+00:00"
-    },
-    "c2fba79ddd0ba873": {
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "fetched_at": "2026-12-08T17:23:54.844953+00:00"
-    },
-    "fc9417ba17493eea": {
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "fetched_at": "2026-12-08T17:23:55.478857+00:00"
-    },
-    "eabf12e6a419304c": {
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "fetched_at": "2026-12-08T17:23:56.101877+00:00"
-    },
-    "a04cfd920a15b7e5": {
-      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-      "fetched_at": "2026-12-08T17:23:56.730233+00:00"
-    },
     "8d19c5fd995c4090": {
       "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
       "fetched_at": "2026-12-09T02:59:33.683676+00:00"
@@ -1927,7 +1755,159 @@
     "142b5f529fa08479": {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "fetched_at": "2026-12-16T08:14:14.583678+00:00"
+    },
+    "71695081a77dd28a": {
+      "title": "Show HN: Buy your AI some fun this Christmas",
+      "fetched_at": "2026-12-16T20:31:49.376321+00:00"
+    },
+    "dd50e12c0b4610fd": {
+      "title": "New AI signs created for British Sign Language, including Deepfake, AI slop",
+      "fetched_at": "2026-12-16T20:31:49.941419+00:00"
+    },
+    "6ad15ab8aa7cdf36": {
+      "title": "Applied mathematics, pure mathematics, and the dawn of the AI age",
+      "fetched_at": "2026-12-16T20:31:50.508792+00:00"
+    },
+    "0c83edf8b1fbca62": {
+      "title": "AI-integrated digital breeding for crop improvement",
+      "fetched_at": "2026-12-16T20:31:51.075411+00:00"
+    },
+    "7b43ffb2e2c8e809": {
+      "title": "Where AI Shines",
+      "fetched_at": "2026-12-16T20:31:51.658012+00:00"
+    },
+    "109a9c2ba4828f79": {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "fetched_at": "2026-12-16T20:31:52.228323+00:00"
+    },
+    "f839ce49e4854a3e": {
+      "title": "Turning Art into Science: Let's Hill Climb AI Coding to Business Impact",
+      "fetched_at": "2026-12-16T20:31:52.885495+00:00"
+    },
+    "429c279fe5c822ae": {
+      "title": "13 Years Later: What Every Engineer Should Know About the Log in the Age of AI",
+      "fetched_at": "2026-12-16T20:31:53.479511+00:00"
+    },
+    "e17a75db874af66d": {
+      "title": "JEPA: Predicting Embeddings for Efficient AI World Models",
+      "fetched_at": "2026-12-16T20:31:54.052205+00:00"
+    },
+    "80815a2b63486e9b": {
+      "title": "Tell HN: AI tools running \"Written by AI\" checks might be a dangerous precedence",
+      "fetched_at": "2026-12-16T20:31:54.626596+00:00"
+    },
+    "75442650e60d6caa": {
+      "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "fetched_at": "2026-12-16T20:31:55.188858+00:00"
+    },
+    "a288ffafb1b99ee9": {
+      "title": "Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log",
+      "fetched_at": "2026-12-16T20:31:55.754128+00:00"
+    },
+    "d1dced2ede5bb653": {
+      "title": "CS 329Z: Engineering AI Agents",
+      "fetched_at": "2026-12-16T20:31:56.317723+00:00"
+    },
+    "45b0100ad69a7ca3": {
+      "title": "Show HN: Track what all your AI agents did in one feed",
+      "fetched_at": "2026-12-16T20:31:56.888354+00:00"
+    },
+    "89c3fa4543af842a": {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "fetched_at": "2026-12-16T20:31:57.459809+00:00"
+    },
+    "cf938d932d5a2bb4": {
+      "title": "Show HN: Autopilot – open-source AI software factory, from ticket to production",
+      "fetched_at": "2026-12-16T20:31:58.026816+00:00"
+    },
+    "ce2ab3370b1ce86f": {
+      "title": "Ask HN: How can I trust an LLM \"tutor\" to teach me?",
+      "fetched_at": "2026-12-16T20:31:58.590766+00:00"
+    },
+    "7c11219e10523017": {
+      "title": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
+      "fetched_at": "2026-12-16T20:31:59.162155+00:00"
+    },
+    "94afe3be49ba28ec": {
+      "title": "Ask HN: Which new problems are open now in math due to AI breakthroughs?",
+      "fetched_at": "2026-12-16T20:31:59.742892+00:00"
+    },
+    "f617ec5ca8bc1ba5": {
+      "title": "Friends don't let friends use AI on their own",
+      "fetched_at": "2026-12-16T20:32:00.304859+00:00"
+    },
+    "b25bd763a44bd184": {
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "fetched_at": "2026-12-16T20:32:02.522540+00:00"
+    },
+    "f48fdcb80e858215": {
+      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "fetched_at": "2026-12-16T20:32:03.095828+00:00"
+    },
+    "8deed4e4558a3524": {
+      "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
+      "fetched_at": "2026-12-16T20:32:03.658750+00:00"
+    },
+    "fbf437f01e0922d9": {
+      "title": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
+      "fetched_at": "2026-12-16T20:32:05.695364+00:00"
+    },
+    "8eebe82856952199": {
+      "title": "Submerged Bronze Age Harbor Town Mapped",
+      "fetched_at": "2026-12-16T20:32:06.273564+00:00"
+    },
+    "95829663eb6a439d": {
+      "title": "Finland’s Viking Age Swords Analyzed",
+      "fetched_at": "2026-12-16T20:32:06.840044+00:00"
+    },
+    "e24843400e02fba5": {
+      "title": "Oldest Incense Detected in Neolithic Arabian Monument",
+      "fetched_at": "2026-12-16T20:32:07.405709+00:00"
+    },
+    "b3a675567353a5ae": {
+      "title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+      "fetched_at": "2026-12-16T20:32:07.977443+00:00"
+    },
+    "e9eb8e8a6dae3aeb": {
+      "title": "Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works",
+      "fetched_at": "2026-12-16T20:32:08.545631+00:00"
+    },
+    "ef1223945c29e339": {
+      "title": "How did Jonathan the tortoise, the world's oldest living land animal, live to 194?",
+      "fetched_at": "2026-12-16T20:32:09.115312+00:00"
+    },
+    "3585cc7e232c4df3": {
+      "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
+      "fetched_at": "2026-12-16T20:32:09.764864+00:00"
+    },
+    "0bafcebb2f665cc1": {
+      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
+      "fetched_at": "2026-12-16T20:32:10.332643+00:00"
+    },
+    "446e58be3ad1508d": {
+      "title": "Doctors couldn't explain a newborn's rare autoimmune disease until they uncovered a secret about how he was born",
+      "fetched_at": "2026-12-16T20:32:10.894624+00:00"
+    },
+    "5dbfcc4c494342b4": {
+      "title": "AI is developing its own language — but is 'neuralese' really a threat to humanity?",
+      "fetched_at": "2026-12-16T20:32:11.464342+00:00"
+    },
+    "aafed890dcdeb599": {
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "fetched_at": "2026-12-16T20:32:12.109245+00:00"
+    },
+    "2735f935fa1dc78c": {
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "fetched_at": "2026-12-16T20:32:12.670471+00:00"
+    },
+    "ff1de94431c4f820": {
+      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "fetched_at": "2026-12-16T20:32:13.237329+00:00"
+    },
+    "4076258a1031f297": {
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "fetched_at": "2026-12-16T20:32:13.808173+00:00"
     }
   },
-  "last_updated": "2026-12-16T08:14:14.633905+00:00"
+  "last_updated": "2026-12-16T20:32:13.872626+00:00"
 }
