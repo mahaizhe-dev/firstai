@@ -1,129 +1,5 @@
 {
   "articles": {
-    "8d19c5fd995c4090": {
-      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-      "fetched_at": "2026-12-09T02:59:33.683676+00:00"
-    },
-    "0622ec73a00ab11d": {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "fetched_at": "2026-12-09T02:59:34.303813+00:00"
-    },
-    "39b4d8a9ff267791": {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "fetched_at": "2026-12-09T02:59:34.956881+00:00"
-    },
-    "93b3cd9aea4c852b": {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "fetched_at": "2026-12-09T02:59:35.657194+00:00"
-    },
-    "d4517c108943e0a8": {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "fetched_at": "2026-12-09T02:59:36.307700+00:00"
-    },
-    "2fb57952317c64e5": {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "fetched_at": "2026-12-09T02:59:36.941150+00:00"
-    },
-    "9b13c72d279675b4": {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "fetched_at": "2026-12-09T02:59:37.568729+00:00"
-    },
-    "c5776c8e3f77efe6": {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "fetched_at": "2026-12-09T02:59:38.191976+00:00"
-    },
-    "89905db9f1fde004": {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "fetched_at": "2026-12-09T02:59:38.852183+00:00"
-    },
-    "4e93c33e84cb81d1": {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "fetched_at": "2026-12-09T02:59:39.474863+00:00"
-    },
-    "334886301cdefc24": {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "fetched_at": "2026-12-09T02:59:40.132221+00:00"
-    },
-    "da21cf410b8ccdb4": {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "fetched_at": "2026-12-09T02:59:40.758048+00:00"
-    },
-    "605f29548839aa63": {
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "fetched_at": "2026-12-09T02:59:41.400400+00:00"
-    },
-    "ad9118a3c8c6f5d8": {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "fetched_at": "2026-12-09T02:59:42.048468+00:00"
-    },
-    "056764ed00f0d583": {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "fetched_at": "2026-12-09T02:59:42.674053+00:00"
-    },
-    "7ae02cc76a78055a": {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "fetched_at": "2026-12-09T02:59:43.290687+00:00"
-    },
-    "6a69187e54a276a6": {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "fetched_at": "2026-12-09T02:59:43.920927+00:00"
-    },
-    "6a9ab28f53dc640a": {
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "fetched_at": "2026-12-09T02:59:44.545985+00:00"
-    },
-    "6afaf237e2779127": {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "fetched_at": "2026-12-09T02:59:45.173493+00:00"
-    },
-    "d48d16d822b5bef3": {
-      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-      "fetched_at": "2026-12-09T02:59:45.787938+00:00"
-    },
-    "d791db4e81a34e8b": {
-      "title": "情报显示Megaspeed多名高管与中国国安部有联系",
-      "fetched_at": "2026-12-09T02:59:48.963777+00:00"
-    },
-    "24f0723345f2584f": {
-      "title": "检方指控Megaspeed参与将英伟达芯片转移至中国",
-      "fetched_at": "2026-12-09T02:59:49.674171+00:00"
-    },
-    "16f2c4a297afdd6d": {
-      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
-      "fetched_at": "2026-12-09T02:59:50.317484+00:00"
-    },
-    "3f20569e5ddb312c": {
-      "title": "AI告訴BBC如何製造並引爆炸彈",
-      "fetched_at": "2026-12-09T02:59:50.950692+00:00"
-    },
-    "195e6b74cfa299e0": {
-      "title": "一名澳大利亚公民因涉嫌为中国收集情报被捕",
-      "fetched_at": "2026-12-09T02:59:51.579347+00:00"
-    },
-    "de528218a0de5479": {
-      "title": "纽约与东京两起致命袭击事件，北京反应截然不同",
-      "fetched_at": "2026-12-09T02:59:52.210626+00:00"
-    },
-    "77b77122e2286d55": {
-      "title": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
-      "fetched_at": "2026-12-09T02:59:54.088562+00:00"
-    },
-    "0da093a2766b9e94": {
-      "title": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
-      "fetched_at": "2026-12-09T02:59:54.686492+00:00"
-    },
-    "919c6209b35fa4d2": {
-      "title": "Germany Repatriates Paleolithic Artifacts to Greece",
-      "fetched_at": "2026-12-09T02:59:55.320346+00:00"
-    },
-    "7a21364a42aaec58": {
-      "title": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
-      "fetched_at": "2026-12-09T02:59:55.936359+00:00"
-    },
-    "a3c7389985a504c3": {
-      "title": "Laser Scans Offer New Look at Roman Colosseum Inscription",
-      "fetched_at": "2026-12-09T02:59:56.554431+00:00"
-    },
     "fb556f4cbd26408f": {
       "title": "CIA Is Sharing Chinese Tech Secrets with U.S. AI Companies: Report",
       "fetched_at": "2026-12-09T19:35:35.040292+00:00"
@@ -1907,7 +1783,143 @@
     "4076258a1031f297": {
       "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
       "fetched_at": "2026-12-16T20:32:13.808173+00:00"
+    },
+    "73f9cf7d21d34afc": {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "fetched_at": "2026-12-17T03:48:44.451794+00:00"
+    },
+    "3dcd1f15788a7c79": {
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "fetched_at": "2026-12-17T03:48:45.042072+00:00"
+    },
+    "32db01d80853f097": {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "fetched_at": "2026-12-17T03:48:45.660118+00:00"
+    },
+    "0c17719ffb9a0778": {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "fetched_at": "2026-12-17T03:48:46.270735+00:00"
+    },
+    "5ae681ccd4788c74": {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "fetched_at": "2026-12-17T03:48:46.867968+00:00"
+    },
+    "0f2e6b907889ebbe": {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "fetched_at": "2026-12-17T03:48:47.505833+00:00"
+    },
+    "4f16557be4ecebc1": {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "fetched_at": "2026-12-17T03:48:48.126670+00:00"
+    },
+    "00f2360558a60114": {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "fetched_at": "2026-12-17T03:48:48.731114+00:00"
+    },
+    "d6064548003daead": {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "fetched_at": "2026-12-17T03:48:49.331430+00:00"
+    },
+    "5f11a92b39866c7d": {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "fetched_at": "2026-12-17T03:48:49.945653+00:00"
+    },
+    "41f020ee21eccd39": {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "fetched_at": "2026-12-17T03:48:50.550004+00:00"
+    },
+    "d733e6f22eb35da7": {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "fetched_at": "2026-12-17T03:48:51.180134+00:00"
+    },
+    "610860e32ecc77d2": {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "fetched_at": "2026-12-17T03:48:51.792778+00:00"
+    },
+    "4b7c6860f0f52800": {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "fetched_at": "2026-12-17T03:48:52.410759+00:00"
+    },
+    "cb646002ed2fe832": {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "fetched_at": "2026-12-17T03:48:53.016003+00:00"
+    },
+    "97ddfddd58281020": {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "fetched_at": "2026-12-17T03:48:53.629445+00:00"
+    },
+    "4b7968e948885887": {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "fetched_at": "2026-12-17T03:48:54.237771+00:00"
+    },
+    "5b89ae2e8a9e1b62": {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "fetched_at": "2026-12-17T03:48:54.882359+00:00"
+    },
+    "ef2d5d1928bd422e": {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "fetched_at": "2026-12-17T03:48:55.479390+00:00"
+    },
+    "ba80ca4982d99c19": {
+      "title": "有关后量子加密，你值得了解的这些事",
+      "fetched_at": "2026-12-17T03:48:56.072191+00:00"
+    },
+    "819df6759996fb0b": {
+      "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+      "fetched_at": "2026-12-17T03:49:00.652733+00:00"
+    },
+    "59a2fdebd629ac82": {
+      "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
+      "fetched_at": "2026-12-17T03:49:01.257165+00:00"
+    },
+    "20409f7c1fa738a5": {
+      "title": "北京对“习特会”高度评价，但现实情况更为复杂",
+      "fetched_at": "2026-12-17T03:49:01.901777+00:00"
+    },
+    "7f301ebc9e6bf2f0": {
+      "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
+      "fetched_at": "2026-12-17T03:49:02.524895+00:00"
+    },
+    "3216f9468f233820": {
+      "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
+      "fetched_at": "2026-12-17T03:49:03.145720+00:00"
+    },
+    "7a14baa5525e198a": {
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "fetched_at": "2026-12-17T03:49:10.011095+00:00"
+    },
+    "39dfb329a6bc6482": {
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "fetched_at": "2026-12-17T03:49:10.633869+00:00"
+    },
+    "0bc5189f307eb8bf": {
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "fetched_at": "2026-12-17T03:49:11.221401+00:00"
+    },
+    "6a6cce2829c43df7": {
+      "title": "Popular sweeteners may have hidden effects that last for generations",
+      "fetched_at": "2026-12-17T03:49:11.847965+00:00"
+    },
+    "b55d0c9b2f7eff56": {
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "fetched_at": "2026-12-17T03:49:12.459167+00:00"
+    },
+    "c2fba79ddd0ba873": {
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "fetched_at": "2026-12-17T03:49:13.062486+00:00"
+    },
+    "fc9417ba17493eea": {
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "fetched_at": "2026-12-17T03:49:13.658726+00:00"
+    },
+    "8bb49f555bada4c7": {
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "fetched_at": "2026-12-17T03:49:14.327345+00:00"
+    },
+    "7cfbdae660bd7b52": {
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "fetched_at": "2026-12-17T03:49:14.925000+00:00"
     }
   },
-  "last_updated": "2026-12-16T20:32:13.872626+00:00"
+  "last_updated": "2026-12-17T03:49:14.957633+00:00"
 }
