@@ -1,177 +1,5 @@
 {
   "articles": {
-    "316f0c6c04f61ad8": {
-      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "fetched_at": "2026-12-10T11:55:50.716505+00:00"
-    },
-    "1fab4605d098cd7c": {
-      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "fetched_at": "2026-12-10T11:55:51.329384+00:00"
-    },
-    "706af40493cf2769": {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "fetched_at": "2026-12-10T11:55:51.953463+00:00"
-    },
-    "895cc93c9199afef": {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "fetched_at": "2026-12-10T11:55:52.595895+00:00"
-    },
-    "a22d8f33e8d32ab4": {
-      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-      "fetched_at": "2026-12-10T11:55:53.241452+00:00"
-    },
-    "5e3ec3cfedd9f7e8": {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "fetched_at": "2026-12-10T11:55:53.866561+00:00"
-    },
-    "1f461e6abb889e3a": {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "fetched_at": "2026-12-10T11:55:54.501997+00:00"
-    },
-    "a4f5a3c162a1e4f4": {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "fetched_at": "2026-12-10T11:55:55.137043+00:00"
-    },
-    "2257d00386cbdd14": {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "fetched_at": "2026-12-10T11:55:55.758721+00:00"
-    },
-    "9df292415153ad2a": {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "fetched_at": "2026-12-10T11:55:56.396209+00:00"
-    },
-    "3f03d10d6266ba4e": {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "fetched_at": "2026-12-10T11:55:57.030963+00:00"
-    },
-    "de444148bf6e7b5d": {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "fetched_at": "2026-12-10T11:55:57.649077+00:00"
-    },
-    "6ab72c1da04a7554": {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "fetched_at": "2026-12-10T11:55:58.288437+00:00"
-    },
-    "67daded9b448eedf": {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "fetched_at": "2026-12-10T11:55:58.934053+00:00"
-    },
-    "ce6cc3062ab11826": {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "fetched_at": "2026-12-10T11:55:59.622923+00:00"
-    },
-    "bafed72942c40821": {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "fetched_at": "2026-12-10T11:56:00.260410+00:00"
-    },
-    "9e4385e6d63b7b06": {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "fetched_at": "2026-12-10T11:56:00.892298+00:00"
-    },
-    "4cedce14cf38f1e2": {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "fetched_at": "2026-12-10T11:56:01.531532+00:00"
-    },
-    "169218687fc987c5": {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "fetched_at": "2026-12-10T11:56:02.167512+00:00"
-    },
-    "dc9c05ffb2080583": {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "fetched_at": "2026-12-10T11:56:02.813584+00:00"
-    },
-    "fb687a78f7de4c82": {
-      "title": "「洗過頭」了嗎？來揭開洗澡迷思真相",
-      "fetched_at": "2026-12-10T11:56:05.514349+00:00"
-    },
-    "11b220db25387159": {
-      "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
-      "fetched_at": "2026-12-10T11:56:06.154387+00:00"
-    },
-    "6fffc9e43fd585bb": {
-      "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
-      "fetched_at": "2026-12-10T11:56:06.781379+00:00"
-    },
-    "d65cce445922001f": {
-      "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
-      "fetched_at": "2026-12-10T11:56:07.410149+00:00"
-    },
-    "3301d41582be5566": {
-      "title": "奥巴马：相信中美在人工智能问题上能找到共同点",
-      "fetched_at": "2026-12-10T11:56:08.031000+00:00"
-    },
-    "2d3ed1d9891a4930": {
-      "title": "英伟达概述公司面临的一系列新风险",
-      "fetched_at": "2026-12-10T11:56:08.653023+00:00"
-    },
-    "6f7d98e38f927f39": {
-      "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
-      "fetched_at": "2026-12-10T11:56:09.273608+00:00"
-    },
-    "4cce4260ada26afe": {
-      "title": "美国众议院通过法案，禁止中国汽车在美国销售",
-      "fetched_at": "2026-12-10T11:56:09.899357+00:00"
-    },
-    "8be4be3fe3f7227a": {
-      "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
-      "fetched_at": "2026-12-10T11:56:10.543513+00:00"
-    },
-    "63483fefffbc9f56": {
-      "title": "鲁比奥称特朗普政府内部在英伟达问题上存在分歧",
-      "fetched_at": "2026-12-10T11:56:11.175944+00:00"
-    },
-    "ad505177ab6173a6": {
-      "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
-      "fetched_at": "2026-12-10T11:56:11.794420+00:00"
-    },
-    "876aca7543205072": {
-      "title": "白宫通讯主任张振熙辞职：特朗普政府的“斗犬”",
-      "fetched_at": "2026-12-10T11:56:12.426996+00:00"
-    },
-    "fca84fa0b412b97c": {
-      "title": "何为正义？如何应对暴力？梁杰财案引发亚裔思考与辩论",
-      "fetched_at": "2026-12-10T11:56:13.056094+00:00"
-    },
-    "0bd0cd7e0cb380cc": {
-      "title": "纽约市长马姆达尼就梁杰财案道歉",
-      "fetched_at": "2026-12-10T11:56:13.680392+00:00"
-    },
-    "0191235d95d40f47": {
-      "title": "Anthropic和OpenAI称发现互联网加密技术漏洞",
-      "fetched_at": "2026-12-10T11:56:14.347576+00:00"
-    },
-    "1f0285a20be2a7da": {
-      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
-      "fetched_at": "2026-12-10T11:56:14.975678+00:00"
-    },
-    "0e12aba7736fca75": {
-      "title": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
-      "fetched_at": "2026-12-10T11:56:16.909025+00:00"
-    },
-    "8cafe7dd32d0a3e4": {
-      "title": "China's secret space plane spotted by US satellite — revealing first view of its interior",
-      "fetched_at": "2026-12-10T11:56:17.539379+00:00"
-    },
-    "c02c873ca2bacd60": {
-      "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
-      "fetched_at": "2026-12-10T11:56:18.160226+00:00"
-    },
-    "ddf200438313ef14": {
-      "title": "Elaborate Greek Tomb Investigated in Romania",
-      "fetched_at": "2026-12-10T11:56:18.790950+00:00"
-    },
-    "1f2133ae0dbaa7cb": {
-      "title": "Gold Objects Made by Colombia’s Muisca People Analyzed",
-      "fetched_at": "2026-12-10T11:56:19.412484+00:00"
-    },
-    "2219f95251f08810": {
-      "title": "Ancient skulls challenge decades of thinking about human evolution",
-      "fetched_at": "2026-12-10T11:56:20.031549+00:00"
-    },
-    "ea65c207f2baae9f": {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "fetched_at": "2026-12-10T11:56:20.654045+00:00"
-    },
     "678ced5bb4b0c35a": {
       "title": "AI 时代，孩子还需要培养阅读能力吗？",
       "fetched_at": "2026-12-11T04:59:01.165764+00:00"
@@ -2255,7 +2083,135 @@
     "3adfadd130e80cac": {
       "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
       "fetched_at": "2026-12-18T11:44:13.609518+00:00"
+    },
+    "28cfc20b7afc1a8e": {
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "fetched_at": "2026-12-18T17:02:11.216597+00:00"
+    },
+    "5e610e22de403193": {
+      "title": "AI& Signs Letter of Intent to Join Modular Alliance for Heterogeneous AI Compute",
+      "fetched_at": "2026-12-18T17:02:11.836742+00:00"
+    },
+    "536c3dd962960a54": {
+      "title": "Mini-infer – Build an LLM inference engine from scratch",
+      "fetched_at": "2026-12-18T17:02:12.459229+00:00"
+    },
+    "911614db8eee7609": {
+      "title": "GPT‑Live‑1.2",
+      "fetched_at": "2026-12-18T17:02:13.077952+00:00"
+    },
+    "77890797fa683708": {
+      "title": "Running GPT-2 in Turbopuffer",
+      "fetched_at": "2026-12-18T17:02:13.681110+00:00"
+    },
+    "bee12c4d1a3bd377": {
+      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+      "fetched_at": "2026-12-18T17:02:14.272100+00:00"
+    },
+    "affeca4bc3262a56": {
+      "title": "Ask HN: If you could put the AI genie back in the bottle would you?",
+      "fetched_at": "2026-12-18T17:02:14.881265+00:00"
+    },
+    "82e9d25f938fb06b": {
+      "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
+      "fetched_at": "2026-12-18T17:02:15.521612+00:00"
+    },
+    "1fe371c52ccd6ba7": {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "fetched_at": "2026-12-18T17:02:16.126102+00:00"
+    },
+    "a4b8375f26f93b05": {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "fetched_at": "2026-12-18T17:02:16.727239+00:00"
+    },
+    "c70295b07f977545": {
+      "title": "Inkling Interaction: Full-duplex AI that runs background tasks as you talk",
+      "fetched_at": "2026-12-18T17:02:17.335810+00:00"
+    },
+    "d068097166722c26": {
+      "title": "Our sons trusted AI. Now they're dead – BBC News [video]",
+      "fetched_at": "2026-12-18T17:02:17.955142+00:00"
+    },
+    "cc19a3f472a9547d": {
+      "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
+      "fetched_at": "2026-12-18T17:02:18.595470+00:00"
+    },
+    "07f676eff5518a8c": {
+      "title": "A Proposed Constitutional Amendment for an AI Future",
+      "fetched_at": "2026-12-18T17:02:19.191333+00:00"
+    },
+    "4b8f6b8174e5cee2": {
+      "title": "AI Evals: Everything You Need to Know",
+      "fetched_at": "2026-12-18T17:02:19.799088+00:00"
+    },
+    "c5fd121f495a9e36": {
+      "title": "Show HN: NovaCPP – Single-binary C++17 full-stack web and agentic AI framework",
+      "fetched_at": "2026-12-18T17:02:20.403186+00:00"
+    },
+    "24ce48e0c2b35d4e": {
+      "title": "Show HN: An offline AI archive that fits into your storage space",
+      "fetched_at": "2026-12-18T17:02:21.004288+00:00"
+    },
+    "958b0ad5a5e67fe2": {
+      "title": "Show HN: An AI harness for real-time graphics",
+      "fetched_at": "2026-12-18T17:02:21.624724+00:00"
+    },
+    "14709b14ef991f05": {
+      "title": "We gave an AI agent $200 and told it to market our launch",
+      "fetched_at": "2026-12-18T17:02:22.246819+00:00"
+    },
+    "cd36a5cc93b21efa": {
+      "title": "The Machines Are Gaining Ground: The dangers of AI, imagined in the age of steam",
+      "fetched_at": "2026-12-18T17:02:22.858099+00:00"
+    },
+    "93dca506d8fb36a4": {
+      "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+      "fetched_at": "2026-12-18T17:03:35.318285+00:00"
+    },
+    "76f98c485afa6905": {
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "fetched_at": "2026-12-18T17:03:35.925449+00:00"
+    },
+    "3f49adff60d59ca9": {
+      "title": "Ancient Romans may have loved this mysterious plant into extinction",
+      "fetched_at": "2026-12-18T17:03:36.537129+00:00"
+    },
+    "b1c11a2c74592987": {
+      "title": "Explaining ancient rituals to my kids – what discmans are and photos on cameras",
+      "fetched_at": "2026-12-18T17:03:37.142338+00:00"
+    },
+    "90b2ae28d65510a2": {
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "fetched_at": "2026-12-18T17:03:37.737438+00:00"
+    },
+    "6a8f18eee3098e2a": {
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "fetched_at": "2026-12-18T17:03:38.343580+00:00"
+    },
+    "9fef7ff67496e50a": {
+      "title": "Blog-Archaeology",
+      "fetched_at": "2026-12-18T17:03:38.977954+00:00"
+    },
+    "9fe2abf0c257b4b1": {
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "fetched_at": "2026-12-18T17:03:39.612277+00:00"
+    },
+    "ff66b37e56b051ab": {
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "fetched_at": "2026-12-18T17:03:40.213689+00:00"
+    },
+    "0c9dcb7d807fc2cc": {
+      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+      "fetched_at": "2026-12-18T17:03:40.824001+00:00"
+    },
+    "506ed5cb685ed6c8": {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "fetched_at": "2026-12-18T17:03:41.516295+00:00"
+    },
+    "27e328f69053563b": {
+      "title": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+      "fetched_at": "2026-12-18T17:03:42.121634+00:00"
     }
   },
-  "last_updated": "2026-12-18T11:44:13.676801+00:00"
+  "last_updated": "2026-12-18T17:03:42.169934+00:00"
 }
