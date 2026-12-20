@@ -1,105 +1,5 @@
 {
   "articles": {
-    "49d6fc282b3fae65": {
-      "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling",
-      "fetched_at": "2026-12-12T12:50:48.926450+00:00"
-    },
-    "6842275ed574e5a5": {
-      "title": "If History's Geniuses Asked AI [video]",
-      "fetched_at": "2026-12-12T12:50:49.538578+00:00"
-    },
-    "35196b21ec4e7aa5": {
-      "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
-      "fetched_at": "2026-12-12T12:50:50.160724+00:00"
-    },
-    "24d9ba7b7ebc6526": {
-      "title": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
-      "fetched_at": "2026-12-12T12:50:50.766247+00:00"
-    },
-    "f3a955aeaef38d55": {
-      "title": "Show HN: GPT in MS Word",
-      "fetched_at": "2026-12-12T12:50:51.387299+00:00"
-    },
-    "fe6df315c15e737a": {
-      "title": "Show HN: VisaFileCheck – AI checks a visa file against the embassy's own list",
-      "fetched_at": "2026-12-12T12:50:52.012357+00:00"
-    },
-    "6838d88293ea178e": {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "fetched_at": "2026-12-12T12:50:52.634805+00:00"
-    },
-    "f00e01a314f21bec": {
-      "title": "We couldn't find an AI playground with prompt forking, so we built our own",
-      "fetched_at": "2026-12-12T12:50:53.307667+00:00"
-    },
-    "5c4470fd6fc599d4": {
-      "title": "Show HN: XQc AI Academy – Swarming, bosses, tokens, resets, all of it",
-      "fetched_at": "2026-12-12T12:50:53.952705+00:00"
-    },
-    "89d630c0a808c0f3": {
-      "title": "BedCan co-ops save AI from our tech overlords?",
-      "fetched_at": "2026-12-12T12:50:54.573891+00:00"
-    },
-    "22c8469f87957b81": {
-      "title": "Broadcom's mystery AI chip customer could be SpaceX",
-      "fetched_at": "2026-12-12T12:50:55.190980+00:00"
-    },
-    "6882f01d6905e42c": {
-      "title": "Google Pauses Work with AI Data Labeler Mercor",
-      "fetched_at": "2026-12-12T12:50:55.817837+00:00"
-    },
-    "60041237921c8ae4": {
-      "title": "Trump memo stresses unmet cyber defenses amid AI-fueled attack surge",
-      "fetched_at": "2026-12-12T12:50:56.432572+00:00"
-    },
-    "a9687200694aa9da": {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "fetched_at": "2026-12-12T12:50:57.072228+00:00"
-    },
-    "977dae43178c8da7": {
-      "title": "Ask HN: Anyone using Agentic AI for business networking?",
-      "fetched_at": "2026-12-12T12:50:57.687902+00:00"
-    },
-    "4db5719eafc64b5e": {
-      "title": "Own the Territory: Base-3 Territory V9 Defeats Machine-Speed AI Malware",
-      "fetched_at": "2026-12-12T12:50:58.300830+00:00"
-    },
-    "b4a918895b01e16f": {
-      "title": "I burned leftover weekly AI tokens checking a claim about ReactOS and WRK",
-      "fetched_at": "2026-12-12T12:50:58.921136+00:00"
-    },
-    "5a94b542400602d9": {
-      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
-      "fetched_at": "2026-12-12T12:50:59.547398+00:00"
-    },
-    "e13a09797c76a5f0": {
-      "title": "Once worth over $1B, Character.AI is poised to sell user data for $10M",
-      "fetched_at": "2026-12-12T12:51:00.168617+00:00"
-    },
-    "5a535b9ba6952525": {
-      "title": "Towards safer frontier AI development: first technical best practices",
-      "fetched_at": "2026-12-12T12:51:00.806194+00:00"
-    },
-    "e95f8d76aea3b314": {
-      "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
-      "fetched_at": "2026-12-12T12:51:03.440738+00:00"
-    },
-    "a4db44c1d6a72518": {
-      "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
-      "fetched_at": "2026-12-12T12:51:06.068070+00:00"
-    },
-    "ee05e6acd89cfe5b": {
-      "title": "What happened to Nefertiti?",
-      "fetched_at": "2026-12-12T12:51:06.696962+00:00"
-    },
-    "b7769824cd36e412": {
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "fetched_at": "2026-12-12T12:51:07.304941+00:00"
-    },
-    "65973b5f31f5ce4d": {
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "fetched_at": "2026-12-12T12:51:07.924955+00:00"
-    },
     "8c8330277761d336": {
       "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
       "fetched_at": "2026-12-13T07:09:57.309771+00:00"
@@ -2323,7 +2223,23 @@
     "34d98dd6ff0e19da": {
       "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
       "fetched_at": "2026-12-20T11:22:14.596962+00:00"
+    },
+    "cee8360a8b418ac6": {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "fetched_at": "2026-12-20T16:28:52.240508+00:00"
+    },
+    "8d5d09a59c1bf0e0": {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "fetched_at": "2026-12-20T16:28:52.796601+00:00"
+    },
+    "d0f3295239ad7769": {
+      "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
+      "fetched_at": "2026-12-20T16:30:39.006881+00:00"
+    },
+    "5aa88fdfa49949d4": {
+      "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
+      "fetched_at": "2026-12-20T16:30:39.570168+00:00"
     }
   },
-  "last_updated": "2026-12-20T11:22:14.680291+00:00"
+  "last_updated": "2026-12-20T16:30:39.608518+00:00"
 }
