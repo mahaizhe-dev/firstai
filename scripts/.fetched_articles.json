@@ -1,201 +1,5 @@
 {
   "articles": {
-    "4267fb76320b80de": {
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "fetched_at": "2026-12-15T17:28:03.594448+00:00"
-    },
-    "d1282c06412f18ae": {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "fetched_at": "2026-12-15T17:28:04.250523+00:00"
-    },
-    "2c5a2ea2f36e090d": {
-      "title": "Public’s new trading platform is built around AI",
-      "fetched_at": "2026-12-15T17:28:04.892400+00:00"
-    },
-    "3fc29ae891449817": {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "fetched_at": "2026-12-15T17:28:05.528484+00:00"
-    },
-    "56c1f9407b073de1": {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "fetched_at": "2026-12-15T17:28:06.146095+00:00"
-    },
-    "54df11950483b52c": {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "fetched_at": "2026-12-15T17:28:06.767280+00:00"
-    },
-    "ed10faf46cf1a401": {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "fetched_at": "2026-12-15T17:28:07.407944+00:00"
-    },
-    "1d699710b0334203": {
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "fetched_at": "2026-12-15T17:28:08.029033+00:00"
-    },
-    "301e270873b81626": {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "fetched_at": "2026-12-15T17:28:08.661289+00:00"
-    },
-    "af4275bf6c9f1ed4": {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "fetched_at": "2026-12-15T17:28:09.282594+00:00"
-    },
-    "5f853ad56bc5deb2": {
-      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-      "fetched_at": "2026-12-15T17:28:09.916301+00:00"
-    },
-    "2fb40511bf6d8048": {
-      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-      "fetched_at": "2026-12-15T17:28:10.549112+00:00"
-    },
-    "6c1ddaac59a8abb8": {
-      "title": "这个跨年夜，来贵阳和科技一起过节",
-      "fetched_at": "2026-12-15T17:28:11.177582+00:00"
-    },
-    "ec0f2790d83d988c": {
-      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
-      "fetched_at": "2026-12-15T17:28:11.812226+00:00"
-    },
-    "919bf2ef7a7f8411": {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "fetched_at": "2026-12-15T17:28:12.453881+00:00"
-    },
-    "0e8f19e36090c3f9": {
-      "title": "派早报：vivo 发布 vivo S70 系列新机等",
-      "fetched_at": "2026-12-15T17:28:13.079997+00:00"
-    },
-    "95da78f1626e728f": {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "fetched_at": "2026-12-15T17:28:13.719623+00:00"
-    },
-    "1c139434f5671fb0": {
-      "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
-      "fetched_at": "2026-12-15T17:28:16.883053+00:00"
-    },
-    "007b91e1a8aae35a": {
-      "title": "普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
-      "fetched_at": "2026-12-15T17:28:17.514832+00:00"
-    },
-    "b31a03ae77f0e664": {
-      "title": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
-      "fetched_at": "2026-12-15T17:28:18.151279+00:00"
-    },
-    "ec9867b7d201ed51": {
-      "title": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
-      "fetched_at": "2026-12-15T17:28:18.787830+00:00"
-    },
-    "d20fc725790c1e17": {
-      "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
-      "fetched_at": "2026-12-15T17:28:19.446856+00:00"
-    },
-    "be563db130d07cdf": {
-      "title": "“双11”也不再买买买，中国国内消费持续低迷",
-      "fetched_at": "2026-12-15T17:28:20.068126+00:00"
-    },
-    "ebf95a5e32e31e20": {
-      "title": "白宫是如何说服英伟达让黄仁勋复职的",
-      "fetched_at": "2026-12-15T17:28:20.689386+00:00"
-    },
-    "b300cc2244a12ee5": {
-      "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
-      "fetched_at": "2026-12-15T17:28:21.328883+00:00"
-    },
-    "3e79ec1e16979654": {
-      "title": "梁杰财案中17岁嫌犯将在成人法庭接受审判",
-      "fetched_at": "2026-12-15T17:28:21.976217+00:00"
-    },
-    "89c6b9328e53bc1d": {
-      "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
-      "fetched_at": "2026-12-15T17:28:22.620567+00:00"
-    },
-    "60749954ab188043": {
-      "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
-      "fetched_at": "2026-12-15T17:28:23.239137+00:00"
-    },
-    "d2c3a578f67d755d": {
-      "title": "通用汽车和福特在电池领域追赶中国竞争对手",
-      "fetched_at": "2026-12-15T17:28:23.861112+00:00"
-    },
-    "c5dd66ead3d85249": {
-      "title": "「開口談錢不丟臉」：如何分攤聖誕大餐費用，又不傷感情",
-      "fetched_at": "2026-12-15T17:28:24.489943+00:00"
-    },
-    "3db574030adc18c5": {
-      "title": "BBC記者嘗試在10週內將生理年齡降低10歲，身體發生了什麼變化？",
-      "fetched_at": "2026-12-15T17:28:25.110277+00:00"
-    },
-    "87a636814572c4b3": {
-      "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
-      "fetched_at": "2026-12-15T17:28:25.753605+00:00"
-    },
-    "35922cc5cf1ced01": {
-      "title": "梁杰财案与亚裔受到的非人化对待",
-      "fetched_at": "2026-12-15T17:28:26.384273+00:00"
-    },
-    "b09fa6daa16340f3": {
-      "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-      "fetched_at": "2026-12-15T17:28:27.007192+00:00"
-    },
-    "6e6e6481c2c47fc4": {
-      "title": "The DNA discovery Rosalind Franklin made before Watson and Crick",
-      "fetched_at": "2026-12-15T17:28:29.397498+00:00"
-    },
-    "40fe79c098fede2f": {
-      "title": "Brain recordings captured in the 'twilight' between life and death are revealing more about what happens when we die",
-      "fetched_at": "2026-12-15T17:28:30.060647+00:00"
-    },
-    "1c2db04e2b09e8ad": {
-      "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-      "fetched_at": "2026-12-15T17:28:30.703707+00:00"
-    },
-    "50a6d89465a5e5f1": {
-      "title": "One of the world's highest lakes is disappearing — and an entire thriving ecosystem could vanish along with it",
-      "fetched_at": "2026-12-15T17:28:31.340714+00:00"
-    },
-    "afc42fd1d919d4d4": {
-      "title": "Blood-red 'heartbeat' pulses at the center of surging Svalbard glacier",
-      "fetched_at": "2026-12-15T17:28:31.973025+00:00"
-    },
-    "f0f91b5a72e3909a": {
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "fetched_at": "2026-12-15T17:28:32.592886+00:00"
-    },
-    "2a4a3243586f13f9": {
-      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-      "fetched_at": "2026-12-15T17:28:33.228354+00:00"
-    },
-    "fe68b32c380afa4d": {
-      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
-      "fetched_at": "2026-12-15T17:28:33.862443+00:00"
-    },
-    "ef3a03124e9a29dc": {
-      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-      "fetched_at": "2026-12-15T17:28:34.493523+00:00"
-    },
-    "1b92d1fda224abd1": {
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "fetched_at": "2026-12-15T17:28:35.117819+00:00"
-    },
-    "8c209dead1471acf": {
-      "title": "One of the biggest assumptions about dark matter may be wrong",
-      "fetched_at": "2026-12-15T17:28:35.735855+00:00"
-    },
-    "8d5251e5733c5362": {
-      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-      "fetched_at": "2026-12-15T17:28:36.367514+00:00"
-    },
-    "74e6d3c07da07e0a": {
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "fetched_at": "2026-12-15T17:28:36.993100+00:00"
-    },
-    "6172da41c28145c2": {
-      "title": "Diamonds aren’t forever at eight times the speed of sound",
-      "fetched_at": "2026-12-15T17:28:37.658563+00:00"
-    },
-    "227634421c890892": {
-      "title": "Scientists uncover a surprising reason why some children struggle with math",
-      "fetched_at": "2026-12-15T17:28:38.297098+00:00"
-    },
     "b907ece3dea94fb3": {
       "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
       "fetched_at": "2026-12-16T08:13:44.130833+00:00"
@@ -2643,7 +2447,103 @@
     "457f95421fa7f15b": {
       "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
       "fetched_at": "2026-12-23T12:52:04.336416+00:00"
+    },
+    "e2091eec4503617d": {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "fetched_at": "2026-12-23T22:23:09.740997+00:00"
+    },
+    "a621b93673962265": {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "fetched_at": "2026-12-23T22:23:10.445990+00:00"
+    },
+    "2429da2c79073665": {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "fetched_at": "2026-12-23T22:23:11.071122+00:00"
+    },
+    "f0c9d4f2d402eec3": {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "fetched_at": "2026-12-23T22:23:11.696704+00:00"
+    },
+    "c85e42c3c35b0616": {
+      "title": "Claude is refusing to do a ton of math now",
+      "fetched_at": "2026-12-23T22:23:12.333632+00:00"
+    },
+    "212402343173833a": {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "fetched_at": "2026-12-23T22:23:12.957175+00:00"
+    },
+    "310d9192da76cb25": {
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "fetched_at": "2026-12-23T22:23:13.656689+00:00"
+    },
+    "e77388c51e4daabf": {
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "fetched_at": "2026-12-23T22:23:14.264713+00:00"
+    },
+    "1e3369447e878d96": {
+      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+      "fetched_at": "2026-12-23T22:23:14.878227+00:00"
+    },
+    "52c41463d9fae6a5": {
+      "title": "The Archaeology of Agents",
+      "fetched_at": "2026-12-23T22:23:19.826375+00:00"
+    },
+    "688c37b6e1497c14": {
+      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+      "fetched_at": "2026-12-23T22:23:20.455019+00:00"
+    },
+    "f0e2a88b052c0aa0": {
+      "title": "750-Year-Old Persian Lime Identified in Israel",
+      "fetched_at": "2026-12-23T22:23:21.077629+00:00"
+    },
+    "6edf547cf7ae62db": {
+      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
+      "fetched_at": "2026-12-23T22:23:21.704253+00:00"
+    },
+    "3323448d93927cb6": {
+      "title": "Fashionable Shoes May Have Contributed to Arthritis in the Netherlands",
+      "fetched_at": "2026-12-23T22:23:22.355388+00:00"
+    },
+    "7f04454a059f35b3": {
+      "title": "'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
+      "fetched_at": "2026-12-23T22:23:22.973836+00:00"
+    },
+    "71b19e3d8623d734": {
+      "title": "Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean?",
+      "fetched_at": "2026-12-23T22:23:23.593231+00:00"
+    },
+    "690f608117104045": {
+      "title": "What does 'absolute zero' mean?",
+      "fetched_at": "2026-12-23T22:23:24.213557+00:00"
+    },
+    "1a56a48dd9db7c6c": {
+      "title": "Einstein's relativity rewrites decades-old rule of chemical bonding",
+      "fetched_at": "2026-12-23T22:23:24.827522+00:00"
+    },
+    "8e55c07cc3c03ddb": {
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "fetched_at": "2026-12-23T22:23:25.451991+00:00"
+    },
+    "8d2fc4f3aaec9e53": {
+      "title": "Organisms found in ancient charcoal appear to be like no other kind of life",
+      "fetched_at": "2026-12-23T22:23:26.079414+00:00"
+    },
+    "93505e8193e8aff0": {
+      "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+      "fetched_at": "2026-12-23T22:23:26.722215+00:00"
+    },
+    "b4bfbf796e89fb39": {
+      "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+      "fetched_at": "2026-12-23T22:23:27.348456+00:00"
+    },
+    "f1dbe7d81c08fd7a": {
+      "title": "Anatomy of a Shakespeare Discovery",
+      "fetched_at": "2026-12-23T22:23:28.059200+00:00"
+    },
+    "e93d797628b58826": {
+      "title": "Vesuvius Challenge: Resurrecting an ancient library from the ashes of a volcano",
+      "fetched_at": "2026-12-23T22:23:28.682592+00:00"
     }
   },
-  "last_updated": "2026-12-23T12:52:04.408008+00:00"
+  "last_updated": "2026-12-23T22:23:28.746118+00:00"
 }
