@@ -1,157 +1,5 @@
 {
   "articles": {
-    "71695081a77dd28a": {
-      "title": "Show HN: Buy your AI some fun this Christmas",
-      "fetched_at": "2026-12-16T20:31:49.376321+00:00"
-    },
-    "dd50e12c0b4610fd": {
-      "title": "New AI signs created for British Sign Language, including Deepfake, AI slop",
-      "fetched_at": "2026-12-16T20:31:49.941419+00:00"
-    },
-    "6ad15ab8aa7cdf36": {
-      "title": "Applied mathematics, pure mathematics, and the dawn of the AI age",
-      "fetched_at": "2026-12-16T20:31:50.508792+00:00"
-    },
-    "0c83edf8b1fbca62": {
-      "title": "AI-integrated digital breeding for crop improvement",
-      "fetched_at": "2026-12-16T20:31:51.075411+00:00"
-    },
-    "7b43ffb2e2c8e809": {
-      "title": "Where AI Shines",
-      "fetched_at": "2026-12-16T20:31:51.658012+00:00"
-    },
-    "109a9c2ba4828f79": {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "fetched_at": "2026-12-16T20:31:52.228323+00:00"
-    },
-    "f839ce49e4854a3e": {
-      "title": "Turning Art into Science: Let's Hill Climb AI Coding to Business Impact",
-      "fetched_at": "2026-12-16T20:31:52.885495+00:00"
-    },
-    "429c279fe5c822ae": {
-      "title": "13 Years Later: What Every Engineer Should Know About the Log in the Age of AI",
-      "fetched_at": "2026-12-16T20:31:53.479511+00:00"
-    },
-    "e17a75db874af66d": {
-      "title": "JEPA: Predicting Embeddings for Efficient AI World Models",
-      "fetched_at": "2026-12-16T20:31:54.052205+00:00"
-    },
-    "80815a2b63486e9b": {
-      "title": "Tell HN: AI tools running \"Written by AI\" checks might be a dangerous precedence",
-      "fetched_at": "2026-12-16T20:31:54.626596+00:00"
-    },
-    "75442650e60d6caa": {
-      "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
-      "fetched_at": "2026-12-16T20:31:55.188858+00:00"
-    },
-    "a288ffafb1b99ee9": {
-      "title": "Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log",
-      "fetched_at": "2026-12-16T20:31:55.754128+00:00"
-    },
-    "d1dced2ede5bb653": {
-      "title": "CS 329Z: Engineering AI Agents",
-      "fetched_at": "2026-12-16T20:31:56.317723+00:00"
-    },
-    "45b0100ad69a7ca3": {
-      "title": "Show HN: Track what all your AI agents did in one feed",
-      "fetched_at": "2026-12-16T20:31:56.888354+00:00"
-    },
-    "89c3fa4543af842a": {
-      "title": "AI anxiety moves from layoff worries to existential fears",
-      "fetched_at": "2026-12-16T20:31:57.459809+00:00"
-    },
-    "cf938d932d5a2bb4": {
-      "title": "Show HN: Autopilot – open-source AI software factory, from ticket to production",
-      "fetched_at": "2026-12-16T20:31:58.026816+00:00"
-    },
-    "ce2ab3370b1ce86f": {
-      "title": "Ask HN: How can I trust an LLM \"tutor\" to teach me?",
-      "fetched_at": "2026-12-16T20:31:58.590766+00:00"
-    },
-    "7c11219e10523017": {
-      "title": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
-      "fetched_at": "2026-12-16T20:31:59.162155+00:00"
-    },
-    "94afe3be49ba28ec": {
-      "title": "Ask HN: Which new problems are open now in math due to AI breakthroughs?",
-      "fetched_at": "2026-12-16T20:31:59.742892+00:00"
-    },
-    "f617ec5ca8bc1ba5": {
-      "title": "Friends don't let friends use AI on their own",
-      "fetched_at": "2026-12-16T20:32:00.304859+00:00"
-    },
-    "b25bd763a44bd184": {
-      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
-      "fetched_at": "2026-12-16T20:32:02.522540+00:00"
-    },
-    "f48fdcb80e858215": {
-      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
-      "fetched_at": "2026-12-16T20:32:03.095828+00:00"
-    },
-    "8deed4e4558a3524": {
-      "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
-      "fetched_at": "2026-12-16T20:32:03.658750+00:00"
-    },
-    "fbf437f01e0922d9": {
-      "title": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
-      "fetched_at": "2026-12-16T20:32:05.695364+00:00"
-    },
-    "8eebe82856952199": {
-      "title": "Submerged Bronze Age Harbor Town Mapped",
-      "fetched_at": "2026-12-16T20:32:06.273564+00:00"
-    },
-    "95829663eb6a439d": {
-      "title": "Finland’s Viking Age Swords Analyzed",
-      "fetched_at": "2026-12-16T20:32:06.840044+00:00"
-    },
-    "e24843400e02fba5": {
-      "title": "Oldest Incense Detected in Neolithic Arabian Monument",
-      "fetched_at": "2026-12-16T20:32:07.405709+00:00"
-    },
-    "b3a675567353a5ae": {
-      "title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
-      "fetched_at": "2026-12-16T20:32:07.977443+00:00"
-    },
-    "e9eb8e8a6dae3aeb": {
-      "title": "Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works",
-      "fetched_at": "2026-12-16T20:32:08.545631+00:00"
-    },
-    "ef1223945c29e339": {
-      "title": "How did Jonathan the tortoise, the world's oldest living land animal, live to 194?",
-      "fetched_at": "2026-12-16T20:32:09.115312+00:00"
-    },
-    "3585cc7e232c4df3": {
-      "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
-      "fetched_at": "2026-12-16T20:32:09.764864+00:00"
-    },
-    "0bafcebb2f665cc1": {
-      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
-      "fetched_at": "2026-12-16T20:32:10.332643+00:00"
-    },
-    "446e58be3ad1508d": {
-      "title": "Doctors couldn't explain a newborn's rare autoimmune disease until they uncovered a secret about how he was born",
-      "fetched_at": "2026-12-16T20:32:10.894624+00:00"
-    },
-    "5dbfcc4c494342b4": {
-      "title": "AI is developing its own language — but is 'neuralese' really a threat to humanity?",
-      "fetched_at": "2026-12-16T20:32:11.464342+00:00"
-    },
-    "aafed890dcdeb599": {
-      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-      "fetched_at": "2026-12-16T20:32:12.109245+00:00"
-    },
-    "2735f935fa1dc78c": {
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "fetched_at": "2026-12-16T20:32:12.670471+00:00"
-    },
-    "ff1de94431c4f820": {
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "fetched_at": "2026-12-16T20:32:13.237329+00:00"
-    },
-    "4076258a1031f297": {
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "fetched_at": "2026-12-16T20:32:13.808173+00:00"
-    },
     "73f9cf7d21d34afc": {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "fetched_at": "2026-12-17T03:48:44.451794+00:00"
@@ -2675,7 +2523,139 @@
     "7f0e887d5b045c5f": {
       "title": "New 'living' robotic muscle could lead to more lifelike androids in the future",
       "fetched_at": "2026-12-24T12:56:10.307005+00:00"
+    },
+    "c2219c01b526221d": {
+      "title": "AI Rocket Engine",
+      "fetched_at": "2026-12-24T22:18:41.687418+00:00"
+    },
+    "2309f3c29112b6e5": {
+      "title": "Show HN: Windows as a Time Machine Server",
+      "fetched_at": "2026-12-24T22:18:42.322652+00:00"
+    },
+    "57ad5db7d9386814": {
+      "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+      "fetched_at": "2026-12-24T22:18:42.947528+00:00"
+    },
+    "1070be2b973e356b": {
+      "title": "The Threat from AI to the Infrastructure of Daily Life",
+      "fetched_at": "2026-12-24T22:18:43.569395+00:00"
+    },
+    "38131ec5d4cf59bd": {
+      "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
+      "fetched_at": "2026-12-24T22:18:44.197236+00:00"
+    },
+    "2273d2ba91fb9420": {
+      "title": "AI Chatbots choose agreement over safety when chatting about health",
+      "fetched_at": "2026-12-24T22:18:44.824118+00:00"
+    },
+    "336b5d4351b79d6f": {
+      "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
+      "fetched_at": "2026-12-24T22:18:45.449812+00:00"
+    },
+    "18c2f3615633e4dd": {
+      "title": "LLM Mischief (Funny)",
+      "fetched_at": "2026-12-24T22:18:46.088261+00:00"
+    },
+    "2bb03f2dc04a101a": {
+      "title": "Ask HN: What AI provider lets you do security work?",
+      "fetched_at": "2026-12-24T22:18:46.721909+00:00"
+    },
+    "d1721a3aed60f1ac": {
+      "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+      "fetched_at": "2026-12-24T22:18:47.360460+00:00"
+    },
+    "1da28342798aa50a": {
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+      "fetched_at": "2026-12-24T22:18:47.986935+00:00"
+    },
+    "5fa663c91bbc1a68": {
+      "title": "To Kill an AI Company",
+      "fetched_at": "2026-12-24T22:18:48.624797+00:00"
+    },
+    "d7d881e1bade8ffe": {
+      "title": "AI Freedom Is the Most Important Issue of Our Time",
+      "fetched_at": "2026-12-24T22:18:49.250791+00:00"
+    },
+    "639ae2f44343766f": {
+      "title": "Agentic AI running nonstop for less than $5 a month",
+      "fetched_at": "2026-12-24T22:18:49.879275+00:00"
+    },
+    "80c26e7d29f5cb55": {
+      "title": "Local LLM Leaderboard",
+      "fetched_at": "2026-12-24T22:18:50.510181+00:00"
+    },
+    "18f602830c7af332": {
+      "title": "I'm an engineering student designing a chip with AI and zero fab experience",
+      "fetched_at": "2026-12-24T22:18:51.130468+00:00"
+    },
+    "4fefcd63d2c6d2d1": {
+      "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+      "fetched_at": "2026-12-24T22:18:51.765215+00:00"
+    },
+    "ba9fffd1e098a029": {
+      "title": "Show HN: AI-moderated space for sharing anti-AI opinions",
+      "fetched_at": "2026-12-24T22:18:52.469714+00:00"
+    },
+    "aa3a5fa0b06d505b": {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "fetched_at": "2026-12-24T22:18:53.091885+00:00"
+    },
+    "eb7a25d01a4bfa86": {
+      "title": "Will AI kill us all–or just make mathematicians obsolete?",
+      "fetched_at": "2026-12-24T22:18:53.718082+00:00"
+    },
+    "643e7e18fd74eb21": {
+      "title": "Nvidia醜聞會否讓競爭對手得利？",
+      "fetched_at": "2026-12-24T22:18:56.515460+00:00"
+    },
+    "f58cae9497ae0a0c": {
+      "title": "Scientists have invented batteries you can eat, and they're shaped like noodles",
+      "fetched_at": "2026-12-24T22:19:05.221494+00:00"
+    },
+    "876ab7f4b900dbb0": {
+      "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
+      "fetched_at": "2026-12-24T22:19:05.843571+00:00"
+    },
+    "b9d69bcf206fdcaf": {
+      "title": "Can we mine Earth's hydrogen?",
+      "fetched_at": "2026-12-24T22:19:06.476891+00:00"
+    },
+    "f7a480ee15ec863c": {
+      "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+      "fetched_at": "2026-12-24T22:19:07.181986+00:00"
+    },
+    "b30a42adcd166a14": {
+      "title": "What does 'Yellowstone' mean?",
+      "fetched_at": "2026-12-24T22:19:07.807890+00:00"
+    },
+    "b10f30992487e12a": {
+      "title": "Why are cancer rates rising in women but not in men?",
+      "fetched_at": "2026-12-24T22:19:08.435634+00:00"
+    },
+    "772f1d6c0182104f": {
+      "title": "Tiny 'bubbles' in breast milk may pass on benefits of exercise to babies, early study hints",
+      "fetched_at": "2026-12-24T22:19:09.066280+00:00"
+    },
+    "d054d256299899f1": {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "fetched_at": "2026-12-24T22:19:09.690187+00:00"
+    },
+    "998270fc13774009": {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "fetched_at": "2026-12-24T22:19:10.331506+00:00"
+    },
+    "8cf15bd33c5625ce": {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "fetched_at": "2026-12-24T22:19:10.958066+00:00"
+    },
+    "09f26c4718a8938f": {
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "fetched_at": "2026-12-24T22:19:11.588359+00:00"
+    },
+    "98f68de7462313d9": {
+      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+      "fetched_at": "2026-12-24T22:19:12.218530+00:00"
     }
   },
-  "last_updated": "2026-12-24T12:56:10.407010+00:00"
+  "last_updated": "2026-12-24T22:19:12.326125+00:00"
 }
