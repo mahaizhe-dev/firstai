@@ -1,165 +1,5 @@
 {
   "articles": {
-    "b907ece3dea94fb3": {
-      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-      "fetched_at": "2026-12-16T08:13:44.130833+00:00"
-    },
-    "1db06acbc0704eaa": {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "fetched_at": "2026-12-16T08:13:44.789147+00:00"
-    },
-    "5f1e160ddb592f8f": {
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "fetched_at": "2026-12-16T08:13:45.442993+00:00"
-    },
-    "3b8a829759eadc29": {
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "fetched_at": "2026-12-16T08:13:46.074028+00:00"
-    },
-    "ded7f4f4fd550d84": {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "fetched_at": "2026-12-16T08:13:46.702091+00:00"
-    },
-    "e2f7986d760c42f9": {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "fetched_at": "2026-12-16T08:13:47.330174+00:00"
-    },
-    "4440ffc48f62d231": {
-      "title": "Gemini’s computer use is now free on Mac",
-      "fetched_at": "2026-12-16T08:13:47.960077+00:00"
-    },
-    "66a201fbb10ef30e": {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "fetched_at": "2026-12-16T08:13:48.588746+00:00"
-    },
-    "2c81c65ea223e119": {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "fetched_at": "2026-12-16T08:13:49.210998+00:00"
-    },
-    "f1e654275d60da97": {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "fetched_at": "2026-12-16T08:13:49.830940+00:00"
-    },
-    "a299b41f4207410a": {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "fetched_at": "2026-12-16T08:13:50.477660+00:00"
-    },
-    "7120340bdaacd956": {
-      "title": "AI agents are running into a busywork problem",
-      "fetched_at": "2026-12-16T08:13:51.124681+00:00"
-    },
-    "a61490eecf148a53": {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "fetched_at": "2026-12-16T08:13:51.751340+00:00"
-    },
-    "aac1adc8504fb7ad": {
-      "title": "Muse AI now has a Windows app",
-      "fetched_at": "2026-12-16T08:13:52.379400+00:00"
-    },
-    "838372c3910b167e": {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "fetched_at": "2026-12-16T08:13:53.005327+00:00"
-    },
-    "fa582ef05e2a3abd": {
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-      "fetched_at": "2026-12-16T08:13:55.924967+00:00"
-    },
-    "e78355e4993b5965": {
-      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
-      "fetched_at": "2026-12-16T08:13:56.568453+00:00"
-    },
-    "68e8a255f4a07aee": {
-      "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
-      "fetched_at": "2026-12-16T08:13:57.186905+00:00"
-    },
-    "fe21457c6e1dcccf": {
-      "title": "黄仁勋承认与其他外国女性有婚外情，再次引发质疑",
-      "fetched_at": "2026-12-16T08:13:57.817104+00:00"
-    },
-    "8c139ad4147db5f9": {
-      "title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
-      "fetched_at": "2026-12-16T08:13:58.440360+00:00"
-    },
-    "0f2e0a0cad6f8c6d": {
-      "title": "唐寧街調查英國大使特朗普簡報如何外洩",
-      "fetched_at": "2026-12-16T08:13:59.077558+00:00"
-    },
-    "7862cf9669e15794": {
-      "title": "美国卡芯片，中国控制稀土和机器人",
-      "fetched_at": "2026-12-16T08:13:59.787267+00:00"
-    },
-    "c6c2878411e5bb96": {
-      "title": "巴菲特的遗产是如何分配的",
-      "fetched_at": "2026-12-16T08:14:00.431800+00:00"
-    },
-    "5bd4500253ee6a92": {
-      "title": "美国忽视了人工智能最重大的风险",
-      "fetched_at": "2026-12-16T08:14:01.061452+00:00"
-    },
-    "643e7e18fd74eb21": {
-      "title": "Nvidia醜聞會否讓競爭對手得利？",
-      "fetched_at": "2026-12-16T08:14:01.707898+00:00"
-    },
-    "c27716f6f506f3c0": {
-      "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
-      "fetched_at": "2026-12-16T08:14:02.330348+00:00"
-    },
-    "7fe897d0c1cc8087": {
-      "title": "英伟达丑闻和AI竞赛破坏特朗普推动对华缓和的努力",
-      "fetched_at": "2026-12-16T08:14:02.955504+00:00"
-    },
-    "2db0b19448e8a351": {
-      "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
-      "fetched_at": "2026-12-16T08:14:03.579269+00:00"
-    },
-    "6204d54ac01a5c63": {
-      "title": "黃仁勳遭參議院嚴厲質詢 美國科技巨頭的考驗或才剛開始",
-      "fetched_at": "2026-12-16T08:14:04.278950+00:00"
-    },
-    "5a7f66b772c2c3d4": {
-      "title": "'If any mammal were to do it, it's going to be this one': Naked mole rats can breathe through their skin, just like a frog, study finds",
-      "fetched_at": "2026-12-16T08:14:08.869693+00:00"
-    },
-    "94e40d8537696919": {
-      "title": "Scientists discover the brain’s secret weapon against cancer",
-      "fetched_at": "2026-12-16T08:14:09.520132+00:00"
-    },
-    "485a0be18a85daa7": {
-      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "fetched_at": "2026-12-16T08:14:10.187737+00:00"
-    },
-    "441d20b5b86c515b": {
-      "title": "Local Governor’s Tomb Uncovered in Egypt",
-      "fetched_at": "2026-12-16T08:14:10.803220+00:00"
-    },
-    "6591a11912e7e222": {
-      "title": "Etruscan Sanctuary Re-Examined in Central Italy",
-      "fetched_at": "2026-12-16T08:14:11.436127+00:00"
-    },
-    "8ff9ac137ac44218": {
-      "title": "Breadmaking in the Amazon Basin Investigated",
-      "fetched_at": "2026-12-16T08:14:12.060522+00:00"
-    },
-    "078a9178d24a69c7": {
-      "title": "Scientists zapped a superconductor with lasers, solving a 40-year-old quantum mystery",
-      "fetched_at": "2026-12-16T08:14:12.708307+00:00"
-    },
-    "98f68de7462313d9": {
-      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-      "fetched_at": "2026-12-16T08:14:13.327452+00:00"
-    },
-    "885b1c613627af88": {
-      "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
-      "fetched_at": "2026-12-16T08:14:13.327527+00:00"
-    },
-    "b34ce03e13c4df1b": {
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "fetched_at": "2026-12-16T08:14:13.948023+00:00"
-    },
-    "142b5f529fa08479": {
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "fetched_at": "2026-12-16T08:14:14.583678+00:00"
-    },
     "71695081a77dd28a": {
       "title": "Show HN: Buy your AI some fun this Christmas",
       "fetched_at": "2026-12-16T20:31:49.376321+00:00"
@@ -2719,7 +2559,123 @@
     "6172da41c28145c2": {
       "title": "Diamonds aren’t forever at eight times the speed of sound",
       "fetched_at": "2026-12-24T03:59:23.405690+00:00"
+    },
+    "e06662892a368883": {
+      "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
+      "fetched_at": "2026-12-24T12:55:51.651900+00:00"
+    },
+    "179efa25a48ae66f": {
+      "title": "Can an AI learn what to remember without seeing the questions?",
+      "fetched_at": "2026-12-24T12:55:52.212022+00:00"
+    },
+    "58cf057801103e5e": {
+      "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
+      "fetched_at": "2026-12-24T12:55:52.775858+00:00"
+    },
+    "bec47d8c7f22f2ac": {
+      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+      "fetched_at": "2026-12-24T12:55:53.374814+00:00"
+    },
+    "b948e577c466f6c2": {
+      "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
+      "fetched_at": "2026-12-24T12:55:53.941176+00:00"
+    },
+    "e967c8d8692e1d48": {
+      "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
+      "fetched_at": "2026-12-24T12:55:54.522795+00:00"
+    },
+    "03cf57b5ed1cdbb2": {
+      "title": "The night sky is not your server farm",
+      "fetched_at": "2026-12-24T12:55:55.088390+00:00"
+    },
+    "4d0c279a4153356f": {
+      "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
+      "fetched_at": "2026-12-24T12:55:55.671068+00:00"
+    },
+    "13f58030ac1b1397": {
+      "title": "Quality gates for AI agents: block a release when evals fail",
+      "fetched_at": "2026-12-24T12:55:56.249335+00:00"
+    },
+    "e7f1a6d1ce8f90a6": {
+      "title": "Show HN: Tambour – Machine embroidery digitizing studio in Rust and WebAssembly",
+      "fetched_at": "2026-12-24T12:55:56.812753+00:00"
+    },
+    "0cb2a3e67a6c8dfa": {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "fetched_at": "2026-12-24T12:55:57.383199+00:00"
+    },
+    "188f6dee24e88bae": {
+      "title": "You Can't Project-Manage Your Way to AI-Native",
+      "fetched_at": "2026-12-24T12:55:57.950929+00:00"
+    },
+    "43e08c71caecfca0": {
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "fetched_at": "2026-12-24T12:55:58.519734+00:00"
+    },
+    "4227f834139f998d": {
+      "title": "What 1,877 AI training listings pay by field",
+      "fetched_at": "2026-12-24T12:55:59.096021+00:00"
+    },
+    "2802f3dd41416207": {
+      "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
+      "fetched_at": "2026-12-24T12:55:59.667741+00:00"
+    },
+    "b49f5b793d4d8265": {
+      "title": "Show HN: Offloop – AI Native Slack",
+      "fetched_at": "2026-12-24T12:56:00.235665+00:00"
+    },
+    "3dc93ca852c183ee": {
+      "title": "American and Chinese approaches to AI will converge",
+      "fetched_at": "2026-12-24T12:56:00.801813+00:00"
+    },
+    "04d8a29bcd65fc9a": {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "fetched_at": "2026-12-24T12:56:01.369822+00:00"
+    },
+    "fb1c298a399786fd": {
+      "title": "Show HN: SkinGenerator – AI skin generator that lets you try before paying",
+      "fetched_at": "2026-12-24T12:56:01.948784+00:00"
+    },
+    "31a142d7fa4d55a5": {
+      "title": "AI toy for kids divulges chemical weapons recipie",
+      "fetched_at": "2026-12-24T12:56:02.514659+00:00"
+    },
+    "1eac09815d0ab350": {
+      "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
+      "fetched_at": "2026-12-24T12:56:04.535484+00:00"
+    },
+    "19bb5f2417da0cdf": {
+      "title": "中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？",
+      "fetched_at": "2026-12-24T12:56:05.189141+00:00"
+    },
+    "e1f2cf464a933b73": {
+      "title": "伊朗威脅列BBC為「軍事目標」 管理層向聯合國請願",
+      "fetched_at": "2026-12-24T12:56:05.758788+00:00"
+    },
+    "cfa199206e76e6d6": {
+      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
+      "fetched_at": "2026-12-24T12:56:06.329742+00:00"
+    },
+    "3151632ab6c77bb1": {
+      "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
+      "fetched_at": "2026-12-24T12:56:06.894551+00:00"
+    },
+    "ff461c2a5cf27bfd": {
+      "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
+      "fetched_at": "2026-12-24T12:56:07.470625+00:00"
+    },
+    "fe0df3fac5afdbcc": {
+      "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
+      "fetched_at": "2026-12-24T12:56:08.035454+00:00"
+    },
+    "b5bc640d9174fe8c": {
+      "title": "BBC記者嘗試在10週內降低生理年齡10歲，身體有何變化？",
+      "fetched_at": "2026-12-24T12:56:08.599521+00:00"
+    },
+    "7f0e887d5b045c5f": {
+      "title": "New 'living' robotic muscle could lead to more lifelike androids in the future",
+      "fetched_at": "2026-12-24T12:56:10.307005+00:00"
     }
   },
-  "last_updated": "2026-12-24T03:59:23.459796+00:00"
+  "last_updated": "2026-12-24T12:56:10.407010+00:00"
 }
