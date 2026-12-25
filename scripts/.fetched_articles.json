@@ -1,169 +1,5 @@
 {
   "articles": {
-    "f5a2d047cea4594d": {
-      "title": "Google's AI traffic light project now covers 44 Seattle intersections",
-      "fetched_at": "2026-12-17T21:36:11.455003+00:00"
-    },
-    "0e9581a100a1a8fc": {
-      "title": "AI companies said the quiet part out loud",
-      "fetched_at": "2026-12-17T21:36:12.087151+00:00"
-    },
-    "d5ecd7ccfe3c84b7": {
-      "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
-      "fetched_at": "2026-12-17T21:36:12.655023+00:00"
-    },
-    "f154ecb93907b1ea": {
-      "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
-      "fetched_at": "2026-12-17T21:36:13.215611+00:00"
-    },
-    "6a00298673b5842d": {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "fetched_at": "2026-12-17T21:36:13.782021+00:00"
-    },
-    "a0daf2922e8c0dcb": {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "fetched_at": "2026-12-17T21:36:14.348102+00:00"
-    },
-    "5cf2d3ec46d49feb": {
-      "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
-      "fetched_at": "2026-12-17T21:36:14.912130+00:00"
-    },
-    "622cefb9fed252e3": {
-      "title": "AI 10x in 2027",
-      "fetched_at": "2026-12-17T21:36:15.582254+00:00"
-    },
-    "a4e5efaa38f8538f": {
-      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales",
-      "fetched_at": "2026-12-17T21:36:16.150129+00:00"
-    },
-    "3a002e4f2ef72064": {
-      "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
-      "fetched_at": "2026-12-17T21:36:16.717545+00:00"
-    },
-    "76b89460e3fee97d": {
-      "title": "Could There Be Just Six Months Before the AI Takeover Begins?",
-      "fetched_at": "2026-12-17T21:36:17.364900+00:00"
-    },
-    "0647ac5a7029b86e": {
-      "title": "How AI can revolutionize historical research",
-      "fetched_at": "2026-12-17T21:36:17.939275+00:00"
-    },
-    "32e92b11577609a3": {
-      "title": "AI can make you 1k ads, but not the connection to your customer",
-      "fetched_at": "2026-12-17T21:36:18.502781+00:00"
-    },
-    "dcd720f15efe3035": {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "fetched_at": "2026-12-17T21:36:19.081153+00:00"
-    },
-    "c16b7772e65e0ce4": {
-      "title": "Show HN: Mythra – Open-Source AI Production Studio Demo",
-      "fetched_at": "2026-12-17T21:36:19.655646+00:00"
-    },
-    "005aa436400d8dcc": {
-      "title": "Perplexity for Engineering – AI Coding Agents for Your Stack",
-      "fetched_at": "2026-12-17T21:36:20.225030+00:00"
-    },
-    "6944e106a4d9dfa2": {
-      "title": "What do Americans gain from frontier AI?",
-      "fetched_at": "2026-12-17T21:36:20.796783+00:00"
-    },
-    "48692bfe2f2c52e8": {
-      "title": "Shown HN: Quackle -- Let everyone text your AI assistant",
-      "fetched_at": "2026-12-17T21:36:21.357460+00:00"
-    },
-    "70642fed51c63270": {
-      "title": "Aces: Specializing Query Engines with AI Agents",
-      "fetched_at": "2026-12-17T21:36:21.923193+00:00"
-    },
-    "21d39acad097301e": {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "fetched_at": "2026-12-17T21:36:22.492744+00:00"
-    },
-    "ad48f7a4a998759f": {
-      "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-      "fetched_at": "2026-12-17T21:36:24.531602+00:00"
-    },
-    "dd041497e059c203": {
-      "title": "各國如何為公共廣播服務籌措經費？",
-      "fetched_at": "2026-12-17T21:36:25.095870+00:00"
-    },
-    "53c44bfce19523f0": {
-      "title": "黃仁勳國會承認與更多外籍人士有過性關係 包含一台灣女性",
-      "fetched_at": "2026-12-17T21:36:25.660914+00:00"
-    },
-    "f26c10bea542f55c": {
-      "title": "Meta支付180億美元和解金後 推出首波青少年保護措施",
-      "fetched_at": "2026-12-17T21:36:26.224106+00:00"
-    },
-    "16a8a932f78cd6c3": {
-      "title": "Google涉向兒童「強推」AI工具 將付破紀錄10億美元和解",
-      "fetched_at": "2026-12-17T21:36:26.783132+00:00"
-    },
-    "2442176ff68c8f85": {
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市對華表態等六大看點",
-      "fetched_at": "2026-12-17T21:36:27.346063+00:00"
-    },
-    "c5a5f447d5ae3c2a": {
-      "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-      "fetched_at": "2026-12-17T21:36:51.225733+00:00"
-    },
-    "42ab279c3d76d9ec": {
-      "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-      "fetched_at": "2026-12-17T21:36:51.793073+00:00"
-    },
-    "824ff922c70451f3": {
-      "title": "Food Warehouse Found in Sumerian City",
-      "fetched_at": "2026-12-17T21:36:52.359884+00:00"
-    },
-    "294bc25158266a00": {
-      "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
-      "fetched_at": "2026-12-17T21:36:52.923402+00:00"
-    },
-    "dde6edf7180982ae": {
-      "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
-      "fetched_at": "2026-12-17T21:36:53.502066+00:00"
-    },
-    "2949e7cedfd1e0b1": {
-      "title": "120 Lines Added to Mesopotamian Literary Work",
-      "fetched_at": "2026-12-17T21:36:54.069172+00:00"
-    },
-    "d82e5de4668cd372": {
-      "title": "Geophysical Survey Reveals New Information About Pompeii’s Villa Cicero",
-      "fetched_at": "2026-12-17T21:36:54.630649+00:00"
-    },
-    "e4b3e2db3b6eaeef": {
-      "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
-      "fetched_at": "2026-12-17T21:36:55.200519+00:00"
-    },
-    "e00929010b32334c": {
-      "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
-      "fetched_at": "2026-12-17T21:36:55.768360+00:00"
-    },
-    "ed8c941bbfa13b4a": {
-      "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
-      "fetched_at": "2026-12-17T21:36:56.333348+00:00"
-    },
-    "edeb2fd580b884d1": {
-      "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
-      "fetched_at": "2026-12-17T21:36:56.902866+00:00"
-    },
-    "027ab17a256b4ad0": {
-      "title": "How AI is changing holiday shopping and product discovery",
-      "fetched_at": "2026-12-17T21:36:57.468372+00:00"
-    },
-    "25d9020deb6e5350": {
-      "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
-      "fetched_at": "2026-12-17T21:36:58.027566+00:00"
-    },
-    "acc6757a76f84a35": {
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "fetched_at": "2026-12-17T21:36:58.592089+00:00"
-    },
-    "1dd5105a5e1fc6a3": {
-      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-      "fetched_at": "2026-12-17T21:36:59.156147+00:00"
-    },
     "66d8ee438144a71e": {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "fetched_at": "2026-12-18T03:02:26.091677+00:00"
@@ -2671,7 +2507,123 @@
     "ddff824a1903176c": {
       "title": "China completes first piloted test of all-electric passenger plane",
       "fetched_at": "2026-12-25T12:47:25.858944+00:00"
+    },
+    "bd86234ab14367f5": {
+      "title": "Pope sounds alarm about AI in Christmas sermon",
+      "fetched_at": "2026-12-25T22:16:20.572130+00:00"
+    },
+    "4bc55230e54d0750": {
+      "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
+      "fetched_at": "2026-12-25T22:16:21.173564+00:00"
+    },
+    "3dfdfd42a77bbd07": {
+      "title": "The case against a zero-sum AI race",
+      "fetched_at": "2026-12-25T22:16:21.769373+00:00"
+    },
+    "fbefc16fc2c82a72": {
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "fetched_at": "2026-12-25T22:16:22.372245+00:00"
+    },
+    "2f9aa9eb92de27d5": {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "fetched_at": "2026-12-25T22:16:22.991629+00:00"
+    },
+    "d4fc129e94c5e3bc": {
+      "title": "AI Contribution Policies",
+      "fetched_at": "2026-12-25T22:16:23.610418+00:00"
+    },
+    "a962fe6dbf9ee56a": {
+      "title": "Security breaches where AI was the attacker, entry point or cause",
+      "fetched_at": "2026-12-25T22:16:24.230056+00:00"
+    },
+    "c49e1b7227f6d825": {
+      "title": "Why don't people consider 3D blender videos created by AI, AI?",
+      "fetched_at": "2026-12-25T22:16:24.843616+00:00"
+    },
+    "cf2de2c3aa57db91": {
+      "title": "Show HN: AI Self Portraits in SVG",
+      "fetched_at": "2026-12-25T22:16:25.448257+00:00"
+    },
+    "24d4f6d75a712bda": {
+      "title": "I built a guide to finding $1,500 in AI API credit opportunities",
+      "fetched_at": "2026-12-25T22:16:26.058261+00:00"
+    },
+    "6097792e8072d53c": {
+      "title": "We built an AI growth department and became its first customer",
+      "fetched_at": "2026-12-25T22:16:26.660709+00:00"
+    },
+    "47d7516115c79d49": {
+      "title": "What is the future of IoT and automation with AI",
+      "fetched_at": "2026-12-25T22:16:27.255141+00:00"
+    },
+    "b91d410ca32a4b88": {
+      "title": "Building a Private AI Homelab",
+      "fetched_at": "2026-12-25T22:16:27.859454+00:00"
+    },
+    "86cf6b0a0974e37c": {
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "fetched_at": "2026-12-25T22:16:28.462654+00:00"
+    },
+    "d6fceacc8c1b5c2a": {
+      "title": "FlowReplay – Record and replay AI agent tool calls",
+      "fetched_at": "2026-12-25T22:16:29.083163+00:00"
+    },
+    "d9d45fe3d714b625": {
+      "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?",
+      "fetched_at": "2026-12-25T22:16:29.682546+00:00"
+    },
+    "2b8a11a76bd88d3a": {
+      "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+      "fetched_at": "2026-12-25T22:16:30.304864+00:00"
+    },
+    "5e45012fb60fec22": {
+      "title": "AgentTrail – See what Claude Code, Codex and Aider did on your machine",
+      "fetched_at": "2026-12-25T22:16:30.914953+00:00"
+    },
+    "2a8d4706e66bd00a": {
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "fetched_at": "2026-12-25T22:16:31.516422+00:00"
+    },
+    "b648fffef2d93552": {
+      "title": "Ask HN: How much do you review AI code?",
+      "fetched_at": "2026-12-25T22:16:32.125312+00:00"
+    },
+    "48a89d36543d5ad0": {
+      "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+      "fetched_at": "2026-12-25T22:16:35.196040+00:00"
+    },
+    "58e04a116033b07e": {
+      "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
+      "fetched_at": "2026-12-25T22:16:37.032663+00:00"
+    },
+    "1d7f9abd434f9dc1": {
+      "title": "'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
+      "fetched_at": "2026-12-25T22:16:37.656415+00:00"
+    },
+    "ad3afc5ee52559f9": {
+      "title": "This youthful amphibian never grows up!",
+      "fetched_at": "2026-12-25T22:16:38.270953+00:00"
+    },
+    "5133fa5b94bc31d6": {
+      "title": "What does 'Brownian motion' mean?",
+      "fetched_at": "2026-12-25T22:16:38.877744+00:00"
+    },
+    "c77c1d01a54e13a1": {
+      "title": "7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago",
+      "fetched_at": "2026-12-25T22:16:39.509669+00:00"
+    },
+    "a36220c3fde78720": {
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "fetched_at": "2026-12-25T22:16:40.135910+00:00"
+    },
+    "083e028a6365d85d": {
+      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+      "fetched_at": "2026-12-25T22:16:40.759824+00:00"
+    },
+    "7a14baa5525e198a": {
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "fetched_at": "2026-12-25T22:16:41.368625+00:00"
     }
   },
-  "last_updated": "2026-12-25T12:47:25.938314+00:00"
+  "last_updated": "2026-12-25T22:16:41.413253+00:00"
 }
