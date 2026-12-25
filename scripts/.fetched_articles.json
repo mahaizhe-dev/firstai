@@ -1,205 +1,5 @@
 {
   "articles": {
-    "73f9cf7d21d34afc": {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "fetched_at": "2026-12-17T03:48:44.451794+00:00"
-    },
-    "3dcd1f15788a7c79": {
-      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "fetched_at": "2026-12-17T03:48:45.042072+00:00"
-    },
-    "32db01d80853f097": {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "fetched_at": "2026-12-17T03:48:45.660118+00:00"
-    },
-    "0c17719ffb9a0778": {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "fetched_at": "2026-12-17T03:48:46.270735+00:00"
-    },
-    "5ae681ccd4788c74": {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "fetched_at": "2026-12-17T03:48:46.867968+00:00"
-    },
-    "0f2e6b907889ebbe": {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "fetched_at": "2026-12-17T03:48:47.505833+00:00"
-    },
-    "4f16557be4ecebc1": {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "fetched_at": "2026-12-17T03:48:48.126670+00:00"
-    },
-    "00f2360558a60114": {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "fetched_at": "2026-12-17T03:48:48.731114+00:00"
-    },
-    "d6064548003daead": {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "fetched_at": "2026-12-17T03:48:49.331430+00:00"
-    },
-    "5f11a92b39866c7d": {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "fetched_at": "2026-12-17T03:48:49.945653+00:00"
-    },
-    "41f020ee21eccd39": {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "fetched_at": "2026-12-17T03:48:50.550004+00:00"
-    },
-    "d733e6f22eb35da7": {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "fetched_at": "2026-12-17T03:48:51.180134+00:00"
-    },
-    "610860e32ecc77d2": {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "fetched_at": "2026-12-17T03:48:51.792778+00:00"
-    },
-    "4b7c6860f0f52800": {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "fetched_at": "2026-12-17T03:48:52.410759+00:00"
-    },
-    "cb646002ed2fe832": {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "fetched_at": "2026-12-17T03:48:53.016003+00:00"
-    },
-    "97ddfddd58281020": {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "fetched_at": "2026-12-17T03:48:53.629445+00:00"
-    },
-    "4b7968e948885887": {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "fetched_at": "2026-12-17T03:48:54.237771+00:00"
-    },
-    "5b89ae2e8a9e1b62": {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "fetched_at": "2026-12-17T03:48:54.882359+00:00"
-    },
-    "ef2d5d1928bd422e": {
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "fetched_at": "2026-12-17T03:48:55.479390+00:00"
-    },
-    "ba80ca4982d99c19": {
-      "title": "有关后量子加密，你值得了解的这些事",
-      "fetched_at": "2026-12-17T03:48:56.072191+00:00"
-    },
-    "819df6759996fb0b": {
-      "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
-      "fetched_at": "2026-12-17T03:49:00.652733+00:00"
-    },
-    "59a2fdebd629ac82": {
-      "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
-      "fetched_at": "2026-12-17T03:49:01.257165+00:00"
-    },
-    "20409f7c1fa738a5": {
-      "title": "北京对“习特会”高度评价，但现实情况更为复杂",
-      "fetched_at": "2026-12-17T03:49:01.901777+00:00"
-    },
-    "7f301ebc9e6bf2f0": {
-      "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
-      "fetched_at": "2026-12-17T03:49:02.524895+00:00"
-    },
-    "3216f9468f233820": {
-      "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
-      "fetched_at": "2026-12-17T03:49:03.145720+00:00"
-    },
-    "7a14baa5525e198a": {
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "fetched_at": "2026-12-17T03:49:10.011095+00:00"
-    },
-    "39dfb329a6bc6482": {
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "fetched_at": "2026-12-17T03:49:10.633869+00:00"
-    },
-    "0bc5189f307eb8bf": {
-      "title": "Your brain has a hidden filter that helps decide which memories to keep",
-      "fetched_at": "2026-12-17T03:49:11.221401+00:00"
-    },
-    "6a6cce2829c43df7": {
-      "title": "Popular sweeteners may have hidden effects that last for generations",
-      "fetched_at": "2026-12-17T03:49:11.847965+00:00"
-    },
-    "b55d0c9b2f7eff56": {
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "fetched_at": "2026-12-17T03:49:12.459167+00:00"
-    },
-    "c2fba79ddd0ba873": {
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "fetched_at": "2026-12-17T03:49:13.062486+00:00"
-    },
-    "fc9417ba17493eea": {
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "fetched_at": "2026-12-17T03:49:13.658726+00:00"
-    },
-    "8bb49f555bada4c7": {
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "fetched_at": "2026-12-17T03:49:14.327345+00:00"
-    },
-    "7cfbdae660bd7b52": {
-      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-      "fetched_at": "2026-12-17T03:49:14.925000+00:00"
-    },
-    "40956892a5a61017": {
-      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-      "fetched_at": "2026-12-17T12:01:10.861409+00:00"
-    },
-    "e55fc6135a1714e9": {
-      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "fetched_at": "2026-12-17T12:01:11.491474+00:00"
-    },
-    "73a5298e97d8b9e0": {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "fetched_at": "2026-12-17T12:01:12.113370+00:00"
-    },
-    "6cbcdb14d6c33143": {
-      "title": "趁着年底，我们把几款复古周边做成了盲盒",
-      "fetched_at": "2026-12-17T12:01:12.740299+00:00"
-    },
-    "34c2739a12db536e": {
-      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-      "fetched_at": "2026-12-17T12:01:13.352609+00:00"
-    },
-    "065f81f70e4e6055": {
-      "title": "Nvidia黃仁勳國會承認與更多外籍人士有過性關係，包含一名台灣女性",
-      "fetched_at": "2026-12-17T12:01:15.901378+00:00"
-    },
-    "77793756fc4bc7a5": {
-      "title": "「停止滑動」：Meta支付180億美元和解金後，推出首波青少年保護措施",
-      "fetched_at": "2026-12-17T12:01:16.511802+00:00"
-    },
-    "11cff69817728109": {
-      "title": "「身體在說不」：減肥針如何改變聖誕節",
-      "fetched_at": "2026-12-17T12:01:17.152070+00:00"
-    },
-    "2020c80815a3b91d": {
-      "title": "Google被指向兒童及學校「強推」人工智能工具 將付破紀錄10億美元和解",
-      "fetched_at": "2026-12-17T12:01:17.774184+00:00"
-    },
-    "6fa502d03697d6d0": {
-      "title": "联邦检察官介入两起纽约地铁袭击案",
-      "fetched_at": "2026-12-17T12:01:18.396762+00:00"
-    },
-    "6995c43f018bf3c2": {
-      "title": "纽约州总检察长对英伟达展开调查",
-      "fetched_at": "2026-12-17T12:01:19.021930+00:00"
-    },
-    "43c417ca7d3fc11f": {
-      "title": "亚裔女遭休班联邦执法者枪杀：行车记录仪公开",
-      "fetched_at": "2026-12-17T12:01:19.676349+00:00"
-    },
-    "3f20569e5ddb312c": {
-      "title": "AI告訴BBC如何製造並引爆炸彈",
-      "fetched_at": "2026-12-17T12:01:20.300041+00:00"
-    },
-    "4bef365dce7e0839": {
-      "title": "NASA telescope discovers a record-breaking pair of black holes in the early universe",
-      "fetched_at": "2026-12-17T12:01:22.893497+00:00"
-    },
-    "147b28da211c6ce3": {
-      "title": "Possible Viking ship buried beneath a Cuban beach could rewrite history",
-      "fetched_at": "2026-12-17T12:01:23.520896+00:00"
-    },
-    "615b74131d45c3bc": {
-      "title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
-      "fetched_at": "2026-12-17T12:01:24.163744+00:00"
-    },
     "f5a2d047cea4594d": {
       "title": "Google's AI traffic light project now covers 44 Seattle intersections",
       "fetched_at": "2026-12-17T21:36:11.455003+00:00"
@@ -2791,7 +2591,87 @@
     "4076258a1031f297": {
       "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
       "fetched_at": "2026-12-25T03:46:21.154547+00:00"
+    },
+    "9b5efda7590130bf": {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "fetched_at": "2026-12-25T12:47:04.015842+00:00"
+    },
+    "a68a0c176ca61cc8": {
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "fetched_at": "2026-12-25T12:47:04.619964+00:00"
+    },
+    "1b30e51e9e45a6f5": {
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "fetched_at": "2026-12-25T12:47:05.227539+00:00"
+    },
+    "8ba13519ada02464": {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "fetched_at": "2026-12-25T12:47:05.833019+00:00"
+    },
+    "901ea11a27deb9e6": {
+      "title": "Why tech made us feel insane this year",
+      "fetched_at": "2026-12-25T12:47:06.435561+00:00"
+    },
+    "54ba22104940015b": {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "fetched_at": "2026-12-25T12:47:07.051514+00:00"
+    },
+    "ca9a9ba2b300949c": {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "fetched_at": "2026-12-25T12:47:07.669592+00:00"
+    },
+    "7b7aefcc32f9a75f": {
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "fetched_at": "2026-12-25T12:47:08.271053+00:00"
+    },
+    "ad6b13b319749d45": {
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+      "fetched_at": "2026-12-25T12:47:08.934463+00:00"
+    },
+    "0be6fc5a46038b8f": {
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "fetched_at": "2026-12-25T12:47:09.550424+00:00"
+    },
+    "5c335b6c8cd23987": {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "fetched_at": "2026-12-25T12:47:10.171735+00:00"
+    },
+    "1d9d2c8831baeea3": {
+      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+      "fetched_at": "2026-12-25T12:47:12.596539+00:00"
+    },
+    "fad034c580263610": {
+      "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "fetched_at": "2026-12-25T12:47:13.186045+00:00"
+    },
+    "732d7f49ff8b6cbc": {
+      "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+      "fetched_at": "2026-12-25T12:47:13.792617+00:00"
+    },
+    "fa3fc77238043a6b": {
+      "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
+      "fetched_at": "2026-12-25T12:47:14.393492+00:00"
+    },
+    "b72a19756a6739c1": {
+      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+      "fetched_at": "2026-12-25T12:47:15.004423+00:00"
+    },
+    "4369e7e91c84505b": {
+      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+      "fetched_at": "2026-12-25T12:47:15.601704+00:00"
+    },
+    "df1075bd4d72e219": {
+      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+      "fetched_at": "2026-12-25T12:47:16.198218+00:00"
+    },
+    "d59fe71c5d77e067": {
+      "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+      "fetched_at": "2026-12-25T12:47:16.781205+00:00"
+    },
+    "ddff824a1903176c": {
+      "title": "China completes first piloted test of all-electric passenger plane",
+      "fetched_at": "2026-12-25T12:47:25.858944+00:00"
     }
   },
-  "last_updated": "2026-12-25T03:46:21.219498+00:00"
+  "last_updated": "2026-12-25T12:47:25.938314+00:00"
 }
