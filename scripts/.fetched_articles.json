@@ -1,137 +1,5 @@
 {
   "articles": {
-    "05a83529216d9f06": {
-      "title": "Why AI agents stall on real websites: five rounds of field testing",
-      "fetched_at": "2026-12-18T11:43:52.375267+00:00"
-    },
-    "9ccdfeb928271031": {
-      "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
-      "fetched_at": "2026-12-18T11:43:53.019348+00:00"
-    },
-    "4f5ce377c5d92e04": {
-      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-      "fetched_at": "2026-12-18T11:43:53.578936+00:00"
-    },
-    "6fdf43485239dd95": {
-      "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
-      "fetched_at": "2026-12-18T11:43:54.141007+00:00"
-    },
-    "86023c5fce25a483": {
-      "title": "Show HN: XTeam – A task board where the devs are AI agents",
-      "fetched_at": "2026-12-18T11:43:54.722439+00:00"
-    },
-    "06df179166d82796": {
-      "title": "WSP MCP: AI-Powered WordPress Website Management",
-      "fetched_at": "2026-12-18T11:43:55.284757+00:00"
-    },
-    "8a8d58df7ab3e30e": {
-      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-      "fetched_at": "2026-12-18T11:43:55.853787+00:00"
-    },
-    "7078f538375bf49a": {
-      "title": "Show HN: AI Ratings Request for Comment",
-      "fetched_at": "2026-12-18T11:43:56.425818+00:00"
-    },
-    "c39d45c26df097f3": {
-      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-      "fetched_at": "2026-12-18T11:43:56.989027+00:00"
-    },
-    "66ea492440ab7485": {
-      "title": "Vaadin 25.4: Production-ready AI, video and audio",
-      "fetched_at": "2026-12-18T11:43:57.559417+00:00"
-    },
-    "3d664a3033bddf1a": {
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "fetched_at": "2026-12-18T11:43:58.139383+00:00"
-    },
-    "5f89aa7749b35ead": {
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "fetched_at": "2026-12-18T11:43:58.703545+00:00"
-    },
-    "b433ecb90a3417f2": {
-      "title": "Ask HN: Does AI unblock research on EM-field interaction with Proteins?",
-      "fetched_at": "2026-12-18T11:43:59.260688+00:00"
-    },
-    "a9219f72bf0584f1": {
-      "title": "Liminode – Pioneering Noetic AI",
-      "fetched_at": "2026-12-18T11:43:59.856565+00:00"
-    },
-    "05425a8239ac8b06": {
-      "title": "Evaluating long-horizon AI forecasting without waiting",
-      "fetched_at": "2026-12-18T11:44:00.419430+00:00"
-    },
-    "28f6a854525eb56b": {
-      "title": "Ask HN: What is AI not good at?",
-      "fetched_at": "2026-12-18T11:44:00.987065+00:00"
-    },
-    "71ee8cb3244f8035": {
-      "title": "Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots",
-      "fetched_at": "2026-12-18T11:44:01.634019+00:00"
-    },
-    "0df32941fb0092c4": {
-      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
-      "fetched_at": "2026-12-18T11:44:02.196633+00:00"
-    },
-    "7c6f93be1037aabf": {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "fetched_at": "2026-12-18T11:44:02.761484+00:00"
-    },
-    "7b66c236f207d3ad": {
-      "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
-      "fetched_at": "2026-12-18T11:44:03.332697+00:00"
-    },
-    "985ad8977e6fe83d": {
-      "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
-      "fetched_at": "2026-12-18T11:44:05.477861+00:00"
-    },
-    "b55f8665ed42a37a": {
-      "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-      "fetched_at": "2026-12-18T11:44:06.044992+00:00"
-    },
-    "cc8cbb4f9fb3c996": {
-      "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
-      "fetched_at": "2026-12-18T11:44:06.609826+00:00"
-    },
-    "1ecca3ab70e56303": {
-      "title": "美國國會通過法案禁售中國汽車至2042年",
-      "fetched_at": "2026-12-18T11:44:07.175935+00:00"
-    },
-    "1e17acb750ab9e5d": {
-      "title": "梁杰财案15岁涉案女孩获准回家候审",
-      "fetched_at": "2026-12-18T11:44:07.742972+00:00"
-    },
-    "97bcc39f0cbb7324": {
-      "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
-      "fetched_at": "2026-12-18T11:44:08.309878+00:00"
-    },
-    "b3bdee86ea64451c": {
-      "title": "Watch out, this bird can spit acid up to 10 feet!",
-      "fetched_at": "2026-12-18T11:44:10.161209+00:00"
-    },
-    "0f58225baa69524b": {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "fetched_at": "2026-12-18T11:44:10.750840+00:00"
-    },
-    "fe03f665e560a4b3": {
-      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "fetched_at": "2026-12-18T11:44:11.319631+00:00"
-    },
-    "5c444585379e2b53": {
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-      "fetched_at": "2026-12-18T11:44:11.887548+00:00"
-    },
-    "db4c2cd56e1d1657": {
-      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
-      "fetched_at": "2026-12-18T11:44:12.458642+00:00"
-    },
-    "3fd32fd1e2807f6f": {
-      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "fetched_at": "2026-12-18T11:44:13.041368+00:00"
-    },
-    "3adfadd130e80cac": {
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "fetched_at": "2026-12-18T11:44:13.609518+00:00"
-    },
     "28cfc20b7afc1a8e": {
       "title": "Ask HN: What is the point of LICENCE in AI age?",
       "fetched_at": "2026-12-18T17:02:11.216597+00:00"
@@ -2535,7 +2403,67 @@
     "1dd5105a5e1fc6a3": {
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "fetched_at": "2026-12-26T03:43:22.575891+00:00"
+    },
+    "7d5a27592a4afbc0": {
+      "title": "99 元，给新的一年留一点惊喜",
+      "fetched_at": "2026-12-26T12:03:17.778865+00:00"
+    },
+    "f358a6a26899d7bd": {
+      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+      "fetched_at": "2026-12-26T12:03:20.406305+00:00"
+    },
+    "c02765306dc4825c": {
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "fetched_at": "2026-12-26T12:03:21.039639+00:00"
+    },
+    "0e8822bdb407a0ab": {
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "fetched_at": "2026-12-26T12:03:21.665024+00:00"
+    },
+    "4c54c8851c547252": {
+      "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+      "fetched_at": "2026-12-26T12:03:22.280885+00:00"
+    },
+    "59d6909830eb1164": {
+      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+      "fetched_at": "2026-12-26T12:03:22.903439+00:00"
+    },
+    "9c417256cfe46939": {
+      "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
+      "fetched_at": "2026-12-26T12:03:23.525084+00:00"
+    },
+    "a9556cdb6f74656f": {
+      "title": "中國微短劇熱潮下的監管風暴：「霸總」、穿越等套路遭整治",
+      "fetched_at": "2026-12-26T12:03:24.143145+00:00"
+    },
+    "a83c47d0361d07f7": {
+      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+      "fetched_at": "2026-12-26T12:03:25.715306+00:00"
+    },
+    "31e139c8c28f1281": {
+      "title": "5 things you need to know before buying a smart telescope",
+      "fetched_at": "2026-12-26T12:03:26.418356+00:00"
+    },
+    "4e65ae55a478309a": {
+      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
+      "fetched_at": "2026-12-26T12:03:27.031331+00:00"
+    },
+    "4efe5a967aacf820": {
+      "title": "When could aliens have first recognized life on Earth?",
+      "fetched_at": "2026-12-26T12:03:27.649963+00:00"
+    },
+    "48b49fc893104124": {
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "fetched_at": "2026-12-26T12:03:28.271265+00:00"
+    },
+    "19449ec6afbf1074": {
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "fetched_at": "2026-12-26T12:03:28.889502+00:00"
+    },
+    "1764e7aab0730e14": {
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "fetched_at": "2026-12-26T12:03:29.509249+00:00"
     }
   },
-  "last_updated": "2026-12-26T03:43:22.618619+00:00"
+  "last_updated": "2026-12-26T12:03:29.566308+00:00"
 }
