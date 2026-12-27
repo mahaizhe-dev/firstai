@@ -1,73 +1,5 @@
 {
   "articles": {
-    "fdcba73c136c8829": {
-      "title": "装了啥：少数派编辑部的年度应用",
-      "fetched_at": "2026-12-19T11:11:45.678131+00:00"
-    },
-    "311a895a86a517d8": {
-      "title": "中国古代寺庙认神指南",
-      "fetched_at": "2026-12-19T11:11:46.326271+00:00"
-    },
-    "a3553e68fcb9798a": {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "fetched_at": "2026-12-19T11:11:46.949731+00:00"
-    },
-    "cbdadbf707006e48": {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "fetched_at": "2026-12-19T11:11:47.578084+00:00"
-    },
-    "5094897f7d8bd8f5": {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "fetched_at": "2026-12-19T11:11:48.198654+00:00"
-    },
-    "291521688e12baa4": {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "fetched_at": "2026-12-19T11:11:48.829927+00:00"
-    },
-    "866ec1dcf866abc8": {
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-      "fetched_at": "2026-12-19T11:11:49.447415+00:00"
-    },
-    "4c268b32c05f2113": {
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "fetched_at": "2026-12-19T11:11:50.068244+00:00"
-    },
-    "eacd417903df4535": {
-      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-      "fetched_at": "2026-12-19T11:11:50.688523+00:00"
-    },
-    "571fbb17f3030ee8": {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "fetched_at": "2026-12-19T11:11:50.688664+00:00"
-    },
-    "bc7ccb6b9a8edbb8": {
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "fetched_at": "2026-12-19T11:11:51.311656+00:00"
-    },
-    "4c2244f181ac1854": {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "fetched_at": "2026-12-19T11:11:51.931114+00:00"
-    },
-    "98f7e3f936cd3847": {
-      "title": "梁傑財紐約舉殯，數百人出席悼念",
-      "fetched_at": "2026-12-19T11:11:54.833846+00:00"
-    },
-    "0f991113728ac191": {
-      "title": "《沙丘3》中國首映禮及多地點映取消",
-      "fetched_at": "2026-12-19T11:11:55.458533+00:00"
-    },
-    "6d2b7ddacad41db3": {
-      "title": "Are some trees immortal?",
-      "fetched_at": "2026-12-19T11:11:56.980381+00:00"
-    },
-    "10ae16e2e5934291": {
-      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-      "fetched_at": "2026-12-19T11:11:57.601720+00:00"
-    },
-    "236dbf5d9a448efa": {
-      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-      "fetched_at": "2026-12-19T11:11:58.218504+00:00"
-    },
     "0429253d6f2bfa86": {
       "title": "The year AI got better, and the backlash got worse",
       "fetched_at": "2026-12-19T16:12:31.326271+00:00"
@@ -2219,7 +2151,123 @@
     "0c9dcb7d807fc2cc": {
       "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
       "fetched_at": "2026-12-27T03:16:30.131232+00:00"
+    },
+    "9876645ed5a3cbb0": {
+      "title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks",
+      "fetched_at": "2026-12-27T12:17:42.407539+00:00"
+    },
+    "6e336370f3ce8c54": {
+      "title": "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science [pdf]",
+      "fetched_at": "2026-12-27T12:17:43.023634+00:00"
+    },
+    "5835fa25a7831131": {
+      "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
+      "fetched_at": "2026-12-27T12:17:43.649028+00:00"
+    },
+    "aeccf4b6e77c1da7": {
+      "title": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI",
+      "fetched_at": "2026-12-27T12:17:44.268905+00:00"
+    },
+    "8bf821fefd167878": {
+      "title": "A guide for detecting AI Imagery [pdf]",
+      "fetched_at": "2026-12-27T12:17:44.968191+00:00"
+    },
+    "7f22afbdf78d74f5": {
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "fetched_at": "2026-12-27T12:17:45.642161+00:00"
+    },
+    "a94567c40923c28a": {
+      "title": "Ask HN: Do you think AI is capable of making VR mainstream",
+      "fetched_at": "2026-12-27T12:17:46.272612+00:00"
+    },
+    "82c43993b04d4ae6": {
+      "title": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue",
+      "fetched_at": "2026-12-27T12:17:46.896767+00:00"
+    },
+    "6007a1b5d62c125a": {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "fetched_at": "2026-12-27T12:17:47.527755+00:00"
+    },
+    "5eb3b986e5bb34fa": {
+      "title": "AI Coding Agent for Building Ambitious Software with No Limits",
+      "fetched_at": "2026-12-27T12:17:48.161720+00:00"
+    },
+    "43b9b512346e67f4": {
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "fetched_at": "2026-12-27T12:17:48.806157+00:00"
+    },
+    "bd007a6f89f8ebf9": {
+      "title": "My red lines for coding with AI",
+      "fetched_at": "2026-12-27T12:17:49.455620+00:00"
+    },
+    "896dc4c72e9c6e40": {
+      "title": "Ask HN: Is anyone reading AI summary websites?",
+      "fetched_at": "2026-12-27T12:17:50.077160+00:00"
+    },
+    "586c1505d2e6a1af": {
+      "title": "Miser – A security-first AI Gateway that saves you real money",
+      "fetched_at": "2026-12-27T12:17:50.688699+00:00"
+    },
+    "e81ab43a5fa1caec": {
+      "title": "Show HN: DLP in Miser AI Gateway",
+      "fetched_at": "2026-12-27T12:17:51.305577+00:00"
+    },
+    "b27d55829b36ea2a": {
+      "title": "Can AI fight cyber attacks?",
+      "fetched_at": "2026-12-27T12:17:51.917998+00:00"
+    },
+    "5070cfc837030ad6": {
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "fetched_at": "2026-12-27T12:17:52.542329+00:00"
+    },
+    "6ef1485f64fb2a52": {
+      "title": "Show HN: DeepTrainer – An open-source framework for experimental AI research",
+      "fetched_at": "2026-12-27T12:17:53.173355+00:00"
+    },
+    "16f8c3acb82d30ae": {
+      "title": "Intel lands up to $22B in Crescent Island AI GPU commitments from Chinese giants",
+      "fetched_at": "2026-12-27T12:17:53.793096+00:00"
+    },
+    "e548af017dff349b": {
+      "title": "Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn",
+      "fetched_at": "2026-12-27T12:17:54.421098+00:00"
+    },
+    "7b27920873b6cacf": {
+      "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "fetched_at": "2026-12-27T12:17:57.105038+00:00"
+    },
+    "1f0285a20be2a7da": {
+      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
+      "fetched_at": "2026-12-27T12:17:57.716153+00:00"
+    },
+    "a3c758914f34747d": {
+      "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+      "fetched_at": "2026-12-27T12:18:15.835926+00:00"
+    },
+    "5ee357c434d6cd6d": {
+      "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
+      "fetched_at": "2026-12-27T12:18:16.450866+00:00"
+    },
+    "6ab76f578f0b1989": {
+      "title": "What sort of contacts did ancient Rome and China have?",
+      "fetched_at": "2026-12-27T12:18:17.061561+00:00"
+    },
+    "2037a7dd80fecd00": {
+      "title": "Scientists may be close to the biggest planetary discovery in nearly 200 years",
+      "fetched_at": "2026-12-27T12:18:17.675644+00:00"
+    },
+    "a92f7daaef903a92": {
+      "title": "Show HN: Job Scout – An open-source Python toolkit for job discovery",
+      "fetched_at": "2026-12-27T12:18:18.297328+00:00"
+    },
+    "27d34e8489caf83f": {
+      "title": "750-year-old key lime found in ancient cave",
+      "fetched_at": "2026-12-27T12:18:18.917293+00:00"
+    },
+    "fdf767fdb85855ba": {
+      "title": "Residential Cesspit Excavated in Pompeii",
+      "fetched_at": "2026-12-27T12:18:19.535400+00:00"
     }
   },
-  "last_updated": "2026-12-27T03:16:30.179009+00:00"
+  "last_updated": "2026-12-27T12:18:19.618037+00:00"
 }
