@@ -1,61 +1,5 @@
 {
   "articles": {
-    "0429253d6f2bfa86": {
-      "title": "The year AI got better, and the backlash got worse",
-      "fetched_at": "2026-12-19T16:12:31.326271+00:00"
-    },
-    "4496ac250b89aed6": {
-      "title": "Of course AI can’t make GTA VI",
-      "fetched_at": "2026-12-19T16:12:31.937872+00:00"
-    },
-    "8b9cc791b99d6cd2": {
-      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-      "fetched_at": "2026-12-19T16:12:32.563248+00:00"
-    },
-    "926ba7cbc68922b7": {
-      "title": "Our favorite Installer things of 2026",
-      "fetched_at": "2026-12-19T16:12:33.192796+00:00"
-    },
-    "a3bbea6ad8bf3cdf": {
-      "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
-      "fetched_at": "2026-12-19T16:12:36.667685+00:00"
-    },
-    "8819580f015a21ad": {
-      "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
-      "fetched_at": "2026-12-19T16:12:37.287150+00:00"
-    },
-    "62bf3fb74038868c": {
-      "title": "'Farting' comet does something never seen before",
-      "fetched_at": "2026-12-19T16:12:39.183618+00:00"
-    },
-    "3d9688585729a517": {
-      "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
-      "fetched_at": "2026-12-19T16:12:39.812024+00:00"
-    },
-    "e74937fce838df6d": {
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "fetched_at": "2026-12-19T16:12:40.429841+00:00"
-    },
-    "8142087d78a4f2cf": {
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "fetched_at": "2026-12-19T16:12:41.045514+00:00"
-    },
-    "997dc16c0a543478": {
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "fetched_at": "2026-12-19T16:12:41.664672+00:00"
-    },
-    "e78d3265fc8b301c": {
-      "title": "A popular superfood could help fight vitamin B12 deficiency",
-      "fetched_at": "2026-12-19T16:12:42.317057+00:00"
-    },
-    "6c3a82d966a7d72d": {
-      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-      "fetched_at": "2026-12-19T16:12:42.932592+00:00"
-    },
-    "36a0085aa2993857": {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "fetched_at": "2026-12-19T20:41:12.073646+00:00"
-    },
     "849cfd8c15d80c02": {
       "title": "Models' stances on AI debates depend on who's asking",
       "fetched_at": "2026-12-20T02:43:26.983607+00:00"
@@ -2267,7 +2211,63 @@
     "fdf767fdb85855ba": {
       "title": "Residential Cesspit Excavated in Pompeii",
       "fetched_at": "2026-12-27T12:18:19.535400+00:00"
+    },
+    "5e84370afc47ce97": {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "fetched_at": "2026-12-27T21:39:49.904980+00:00"
+    },
+    "f31b3c9508217c23": {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "fetched_at": "2026-12-27T21:39:50.527094+00:00"
+    },
+    "7b3fac8664d36086": {
+      "title": "这是梁杰才故事中，让我久久无法释怀的部分",
+      "fetched_at": "2026-12-27T21:39:52.499480+00:00"
+    },
+    "74aeea5d27380189": {
+      "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
+      "fetched_at": "2026-12-27T21:39:54.810703+00:00"
+    },
+    "64e6f25e2399cff2": {
+      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
+      "fetched_at": "2026-12-27T21:39:55.438481+00:00"
+    },
+    "fb1281ea0a14dcbc": {
+      "title": "Is this our earliest known human relative?",
+      "fetched_at": "2026-12-27T21:39:56.076711+00:00"
+    },
+    "de6b1e65cfcde3cb": {
+      "title": "What does 'Wallace Line' mean?",
+      "fetched_at": "2026-12-27T21:39:56.692856+00:00"
+    },
+    "03632fab6d27a624": {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "fetched_at": "2026-12-27T21:39:57.315267+00:00"
+    },
+    "fc71d5e5b2c6b6d8": {
+      "title": "The mummy’s curse may be real, but it’s not supernatural",
+      "fetched_at": "2026-12-27T21:39:57.931237+00:00"
+    },
+    "b49d5bd379805eef": {
+      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+      "fetched_at": "2026-12-27T21:39:58.540163+00:00"
+    },
+    "f6f81bec5462f38f": {
+      "title": "The Moon may be hiding 100 million years of exploding stars",
+      "fetched_at": "2026-12-27T21:39:59.164055+00:00"
+    },
+    "7e187924b7a6d53f": {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "fetched_at": "2026-12-27T21:39:59.774563+00:00"
+    },
+    "10ae16e2e5934291": {
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "fetched_at": "2026-12-27T21:40:00.388033+00:00"
+    },
+    "236dbf5d9a448efa": {
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "fetched_at": "2026-12-27T21:40:00.997531+00:00"
     }
   },
-  "last_updated": "2026-12-27T12:18:19.618037+00:00"
+  "last_updated": "2026-12-27T21:40:01.038321+00:00"
 }
