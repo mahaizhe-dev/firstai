@@ -1,89 +1,5 @@
 {
   "articles": {
-    "849cfd8c15d80c02": {
-      "title": "Models' stances on AI debates depend on who's asking",
-      "fetched_at": "2026-12-20T02:43:26.983607+00:00"
-    },
-    "25e323b92c73d719": {
-      "title": "LLM Spam",
-      "fetched_at": "2026-12-20T02:43:27.608948+00:00"
-    },
-    "4c4cebd852fc6a51": {
-      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
-      "fetched_at": "2026-12-20T02:43:28.231788+00:00"
-    },
-    "c317466293858fe1": {
-      "title": "AI observability vs. evals: Why you need both (with real examples)",
-      "fetched_at": "2026-12-20T02:43:28.847270+00:00"
-    },
-    "1269bb5fe4664de3": {
-      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
-      "fetched_at": "2026-12-20T02:43:29.469597+00:00"
-    },
-    "381b8a6b2deb0e19": {
-      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
-      "fetched_at": "2026-12-20T02:43:30.094328+00:00"
-    },
-    "eea6d7f3f67ffad8": {
-      "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
-      "fetched_at": "2026-12-20T02:43:30.717233+00:00"
-    },
-    "e1505466e57f9bc3": {
-      "title": "Meta bringing in AI token budgets for employees as it tries to rein in costs",
-      "fetched_at": "2026-12-20T02:43:31.338404+00:00"
-    },
-    "4490dd9245544b56": {
-      "title": "China leaps ahead with AI-powered sewage treatment",
-      "fetched_at": "2026-12-20T02:43:31.960642+00:00"
-    },
-    "7996c6b3baf70e4e": {
-      "title": "A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research",
-      "fetched_at": "2026-12-20T02:43:32.575234+00:00"
-    },
-    "8cef564a1d6187b6": {
-      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
-      "fetched_at": "2026-12-20T02:43:33.190319+00:00"
-    },
-    "6b42f53763de12b5": {
-      "title": "AI 10x Acceleration in 2027",
-      "fetched_at": "2026-12-20T02:43:33.817652+00:00"
-    },
-    "89a908400ed8d416": {
-      "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
-      "fetched_at": "2026-12-20T02:43:34.433704+00:00"
-    },
-    "867061a8ff7b24b7": {
-      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "fetched_at": "2026-12-20T02:43:35.057662+00:00"
-    },
-    "a31279996e7631d9": {
-      "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
-      "fetched_at": "2026-12-20T02:43:35.676545+00:00"
-    },
-    "9c17076071570d62": {
-      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
-      "fetched_at": "2026-12-20T02:43:36.295965+00:00"
-    },
-    "34f9fbe2fcb2c891": {
-      "title": "The Right to Read in the Age of AI – Lawrence Lessig",
-      "fetched_at": "2026-12-20T02:43:36.922374+00:00"
-    },
-    "688c63707361fec8": {
-      "title": "Agent Garden: an experiment in AI leisure",
-      "fetched_at": "2026-12-20T02:43:37.538738+00:00"
-    },
-    "3f5c94e058ddc024": {
-      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
-      "fetched_at": "2026-12-20T02:43:38.189063+00:00"
-    },
-    "b54092458bf68935": {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "fetched_at": "2026-12-20T02:43:38.807303+00:00"
-    },
-    "3763f26096753be1": {
-      "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
-      "fetched_at": "2026-12-20T02:43:41.550834+00:00"
-    },
     "377af71685239a80": {
       "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
       "fetched_at": "2026-12-20T11:21:59.466912+00:00"
@@ -2267,7 +2183,67 @@
     "236dbf5d9a448efa": {
       "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
       "fetched_at": "2026-12-27T21:40:00.997531+00:00"
+    },
+    "eacd7748327b2488": {
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "fetched_at": "2026-12-28T03:47:10.417802+00:00"
+    },
+    "2095223a84978bb2": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "fetched_at": "2026-12-28T03:47:10.979323+00:00"
+    },
+    "f41d6375f74fdebb": {
+      "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
+      "fetched_at": "2026-12-28T03:47:13.948739+00:00"
+    },
+    "e1362775ab0d0a89": {
+      "title": "音乐剧《汉密尔顿》中国巡演未获批",
+      "fetched_at": "2026-12-28T03:47:14.503898+00:00"
+    },
+    "6a5a7060f62e68b9": {
+      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "fetched_at": "2026-12-28T03:47:15.063005+00:00"
+    },
+    "18138585337ede7c": {
+      "title": "特朗普称不会签署人工智能芯片管制法案",
+      "fetched_at": "2026-12-28T03:47:15.616902+00:00"
+    },
+    "385f58f451ca0079": {
+      "title": "这是梁杰才故事中让我久久无法释怀的部分",
+      "fetched_at": "2026-12-28T03:47:15.616986+00:00"
+    },
+    "9b7f4463b3a6a33b": {
+      "title": "美国加强芯片管制预计将扩大对华AI领先优势",
+      "fetched_at": "2026-12-28T03:47:16.176088+00:00"
+    },
+    "f906accd5f184207": {
+      "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "fetched_at": "2026-12-28T03:47:16.738037+00:00"
+    },
+    "3ab962821949a580": {
+      "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+      "fetched_at": "2026-12-28T03:47:17.300078+00:00"
+    },
+    "ca817d28efe27c5c": {
+      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "fetched_at": "2026-12-28T03:47:17.858537+00:00"
+    },
+    "c236d1a98e77a5e0": {
+      "title": "從企鵝到昆蟲：認識2026年前不為人知的物種",
+      "fetched_at": "2026-12-28T03:47:18.420791+00:00"
+    },
+    "14a6509eb5caa68e": {
+      "title": "遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實",
+      "fetched_at": "2026-12-28T03:47:18.979976+00:00"
+    },
+    "7d4730f644995b1e": {
+      "title": "Mistral Discovery Launches as Open AI Science Research Team",
+      "fetched_at": "2026-12-28T03:47:22.207011+00:00"
+    },
+    "91ffaf954a9c1e61": {
+      "title": "Show HN: Hourglass – Step into 60 living historical eras",
+      "fetched_at": "2026-12-28T03:47:22.761069+00:00"
     }
   },
-  "last_updated": "2026-12-27T21:40:01.038321+00:00"
+  "last_updated": "2026-12-28T03:47:22.813177+00:00"
 }
