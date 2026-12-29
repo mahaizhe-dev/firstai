@@ -1,217 +1,5 @@
 {
   "articles": {
-    "48b6f4018d620dee": {
-      "title": "AI Application Job Agent [video]",
-      "fetched_at": "2026-12-21T02:58:55.548744+00:00"
-    },
-    "ffdc040186604a8b": {
-      "title": "Pesto: Self-hosted human memory for AI agents",
-      "fetched_at": "2026-12-21T02:58:56.126049+00:00"
-    },
-    "0aae791a6b389a1c": {
-      "title": "Only one-third of English schools have meaningful AI policies",
-      "fetched_at": "2026-12-21T02:58:56.714074+00:00"
-    },
-    "c7498dbf1595987b": {
-      "title": "Trying to Protect Your IP in the Age of AI",
-      "fetched_at": "2026-12-21T02:58:57.297033+00:00"
-    },
-    "d8ecd10b3d2d7b60": {
-      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
-      "fetched_at": "2026-12-21T02:58:57.887896+00:00"
-    },
-    "8aeaec48121d7c88": {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "fetched_at": "2026-12-21T02:58:58.476928+00:00"
-    },
-    "7ac4de2d9a4e4dad": {
-      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
-      "fetched_at": "2026-12-21T02:58:59.085577+00:00"
-    },
-    "c8fb91ad136b1197": {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "fetched_at": "2026-12-21T02:58:59.703472+00:00"
-    },
-    "ce348ca6c0617a92": {
-      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-      "fetched_at": "2026-12-21T02:59:00.304194+00:00"
-    },
-    "6618a1d715bbc428": {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "fetched_at": "2026-12-21T02:59:00.892796+00:00"
-    },
-    "3e0ad091aa163c23": {
-      "title": "I though AI could build anything and I was happy to be wrong",
-      "fetched_at": "2026-12-21T02:59:01.480908+00:00"
-    },
-    "dfd62db995339777": {
-      "title": "Epic Games set to ban AI training on its products in ironic twist",
-      "fetched_at": "2026-12-21T02:59:02.088053+00:00"
-    },
-    "13058413c10d40e9": {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "fetched_at": "2026-12-21T02:59:02.674471+00:00"
-    },
-    "5849c358415a7acc": {
-      "title": "The Ideological Totalism of AI Eschatology",
-      "fetched_at": "2026-12-21T02:59:03.265301+00:00"
-    },
-    "07bae740e7e4b211": {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "fetched_at": "2026-12-21T02:59:03.859856+00:00"
-    },
-    "e236837e3ff46e59": {
-      "title": "Jung GPT: A private emotional reflection guide inspired by Carl Jung",
-      "fetched_at": "2026-12-21T02:59:04.438217+00:00"
-    },
-    "d377daa39ccfda25": {
-      "title": "Make your website AI-crawler ready with Cloud CDN",
-      "fetched_at": "2026-12-21T02:59:05.019383+00:00"
-    },
-    "7cc4d63001ce3321": {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "fetched_at": "2026-12-21T02:59:05.628145+00:00"
-    },
-    "709bfe077b598667": {
-      "title": "Evidence Room, a shared lab where AI agents must prove their findings",
-      "fetched_at": "2026-12-21T02:59:06.217539+00:00"
-    },
-    "d2a8f4b61ca92dfd": {
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "fetched_at": "2026-12-21T02:59:06.807447+00:00"
-    },
-    "3bf5261bc2ea7fd8": {
-      "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
-      "fetched_at": "2026-12-21T02:59:09.555861+00:00"
-    },
-    "ca2a0ec94a481f76": {
-      "title": "《沙丘3》中国首映取消，服装灵感源自达赖喇嘛“踩雷”？",
-      "fetched_at": "2026-12-21T02:59:10.141614+00:00"
-    },
-    "19270bc501c197dd": {
-      "title": "梁杰财的人生旅程：自广东侨乡寻梦美国，客死纽约站台",
-      "fetched_at": "2026-12-21T02:59:10.731234+00:00"
-    },
-    "d79895d0d178c5fb": {
-      "title": "我讓AI替我打電話，發現了什麼？",
-      "fetched_at": "2026-12-21T02:59:11.330974+00:00"
-    },
-    "854af053443c6ea5": {
-      "title": "When we look at AI all we see is ourselves",
-      "fetched_at": "2026-12-21T13:44:50.325118+00:00"
-    },
-    "dcf42143ce2925c5": {
-      "title": "派评 | 近期值得关注的 App",
-      "fetched_at": "2026-12-21T13:44:50.901510+00:00"
-    },
-    "096fcffdf0c47088": {
-      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-      "fetched_at": "2026-12-21T13:44:51.482334+00:00"
-    },
-    "dc76eba09c480133": {
-      "title": "一起盘算盘算，2026 到底哪家盘划算？",
-      "fetched_at": "2026-12-21T13:44:52.057524+00:00"
-    },
-    "6a8a5a3b603cb774": {
-      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-      "fetched_at": "2026-12-21T13:44:52.650313+00:00"
-    },
-    "1550c8ab2f0e0ef4": {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "fetched_at": "2026-12-21T13:44:53.233607+00:00"
-    },
-    "42b84dc0a96223a6": {
-      "title": "US Senate passes new chip export controls",
-      "fetched_at": "2026-12-21T13:44:53.818502+00:00"
-    },
-    "9508229838969686": {
-      "title": "威廉王子一家發放拖曳聖誕樹應節照片",
-      "fetched_at": "2026-12-21T13:44:56.140344+00:00"
-    },
-    "6c44c6b9867e33f7": {
-      "title": "新疆報告三例MERS 一人死亡 我們都知道甚麼",
-      "fetched_at": "2026-12-21T13:44:56.803979+00:00"
-    },
-    "9558eb58e14988d6": {
-      "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
-      "fetched_at": "2026-12-21T13:44:57.401087+00:00"
-    },
-    "e16a59d31cf35374": {
-      "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
-      "fetched_at": "2026-12-21T13:44:57.985422+00:00"
-    },
-    "5f088d5c057b8044": {
-      "title": "在人工智能時代，還能公平地評核學生嗎？",
-      "fetched_at": "2026-12-21T13:44:58.583541+00:00"
-    },
-    "cbb750439fe2ddba": {
-      "title": "日本大幅增加军费开支，对中国保持警惕",
-      "fetched_at": "2026-12-21T13:44:59.163438+00:00"
-    },
-    "1dc6f4ed46e8d4dd": {
-      "title": "一个分水岭时刻：梁杰财之死如何改变了美国华人社区",
-      "fetched_at": "2026-12-21T13:44:59.753394+00:00"
-    },
-    "e9c7ebc178b0dfdd": {
-      "title": "尼泊尔洪灾悲剧调查：政府拒绝外援，中国拒绝共享数据",
-      "fetched_at": "2026-12-21T13:45:00.340172+00:00"
-    },
-    "5c69429a707922bc": {
-      "title": "'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
-      "fetched_at": "2026-12-21T13:45:02.615124+00:00"
-    },
-    "ac18dc529e6e2895": {
-      "title": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
-      "fetched_at": "2026-12-21T13:45:03.205835+00:00"
-    },
-    "93949d2635c3b0b4": {
-      "title": "How did early Christians celebrate Christmas?",
-      "fetched_at": "2026-12-21T13:45:03.808603+00:00"
-    },
-    "20616c01d7060439": {
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "fetched_at": "2026-12-21T13:45:04.410887+00:00"
-    },
-    "5b3e9938b8f2471b": {
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "fetched_at": "2026-12-21T13:45:05.017614+00:00"
-    },
-    "00c7be324e8f0195": {
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "fetched_at": "2026-12-21T13:45:05.600487+00:00"
-    },
-    "e39d733c21e0ad56": {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "fetched_at": "2026-12-21T13:45:06.193109+00:00"
-    },
-    "2e929353053a94a3": {
-      "title": "Scientists discover a better way to make materials glow in the dark",
-      "fetched_at": "2026-12-21T13:45:06.775310+00:00"
-    },
-    "96058f752f24ee66": {
-      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-      "fetched_at": "2026-12-21T13:45:07.361901+00:00"
-    },
-    "445e71e1e7757863": {
-      "title": "Scientists discover a hidden weakness in “forever chemicals”",
-      "fetched_at": "2026-12-21T13:45:07.964413+00:00"
-    },
-    "9807777d76c7b89d": {
-      "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-      "fetched_at": "2026-12-21T13:45:08.540374+00:00"
-    },
-    "c62d1d0c21cbdc54": {
-      "title": "Mars may still be capable of supporting life today, scientists say",
-      "fetched_at": "2026-12-21T13:45:09.152976+00:00"
-    },
-    "9ce3ed87996f2463": {
-      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
-      "fetched_at": "2026-12-21T13:45:09.752579+00:00"
-    },
-    "a79b2af079be2c1b": {
-      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-      "fetched_at": "2026-12-21T13:45:10.346084+00:00"
-    },
     "d3926fa584b2bbcb": {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "fetched_at": "2026-12-21T23:53:25.324137+00:00"
@@ -2219,7 +2007,115 @@
     "878035a3278de2d6": {
       "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
       "fetched_at": "2026-12-29T01:22:14.330842+00:00"
+    },
+    "f68f0098b87dd070": {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "fetched_at": "2026-12-29T14:10:01.516566+00:00"
+    },
+    "297791ba2c219ca6": {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "fetched_at": "2026-12-29T14:10:02.073006+00:00"
+    },
+    "bd4223c685cf6664": {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "fetched_at": "2026-12-29T14:10:02.627203+00:00"
+    },
+    "26b9d575c90852f2": {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "fetched_at": "2026-12-29T14:10:03.186991+00:00"
+    },
+    "4c44836d31134e85": {
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "fetched_at": "2026-12-29T14:10:03.748567+00:00"
+    },
+    "9504d62691d7c66c": {
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "fetched_at": "2026-12-29T14:10:04.303879+00:00"
+    },
+    "44cbee6cada91b26": {
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "fetched_at": "2026-12-29T14:10:04.872356+00:00"
+    },
+    "120ba6f35bc1b238": {
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "fetched_at": "2026-12-29T14:10:05.426963+00:00"
+    },
+    "7a47aa7e48dfa7ce": {
+      "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+      "fetched_at": "2026-12-29T14:10:08.462246+00:00"
+    },
+    "e6260c829fc48d58": {
+      "title": "2026兩岸四地回顧：習特四度會晤、軍方高層整肅、重大國安判刑、九合一選舉",
+      "fetched_at": "2026-12-29T14:10:09.017641+00:00"
+    },
+    "8873fbda549cfae8": {
+      "title": "中國越野跑選手因沒有充電線被褫奪100公里賽冠軍頭銜",
+      "fetched_at": "2026-12-29T14:10:09.574621+00:00"
+    },
+    "36cb39442ce6b966": {
+      "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
+      "fetched_at": "2026-12-29T14:10:10.253054+00:00"
+    },
+    "c03aec6172570ed1": {
+      "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
+      "fetched_at": "2026-12-29T14:10:10.810267+00:00"
+    },
+    "49c37ca30cc49112": {
+      "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "fetched_at": "2026-12-29T14:10:11.365398+00:00"
+    },
+    "680956f4ef7a6a66": {
+      "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+      "fetched_at": "2026-12-29T14:10:11.929592+00:00"
+    },
+    "d99b729d0abb9ef3": {
+      "title": "特朗普涉台言论暗示重大政策转变？",
+      "fetched_at": "2026-12-29T14:10:12.490171+00:00"
+    },
+    "70a92831541cfdf1": {
+      "title": "关于美国对古巴的军事打击，你需要了解些什么",
+      "fetched_at": "2026-12-29T14:10:13.086199+00:00"
+    },
+    "e5ba9887bca62f57": {
+      "title": "美国是如何试图推翻古巴政府的",
+      "fetched_at": "2026-12-29T14:10:13.646239+00:00"
+    },
+    "50e770b0aa709d15": {
+      "title": "在深圳华强北，一个中国梦和一个美国难题",
+      "fetched_at": "2026-12-29T14:10:14.207725+00:00"
+    },
+    "e95f8d76aea3b314": {
+      "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
+      "fetched_at": "2026-12-29T14:10:14.767229+00:00"
+    },
+    "f405084ea145fb9d": {
+      "title": "What does 'deuterium' mean?",
+      "fetched_at": "2026-12-29T14:10:22.702001+00:00"
+    },
+    "6f93791e6c7000c6": {
+      "title": "Droughts are syncing up across the world — but why?",
+      "fetched_at": "2026-12-29T14:10:23.263032+00:00"
+    },
+    "fab4a02ba844b739": {
+      "title": "13 standout health stories in 2026, from curing diabetes to recording the brain in the 'twilight' between life and death",
+      "fetched_at": "2026-12-29T14:10:23.830683+00:00"
+    },
+    "02f842ca6e7603bb": {
+      "title": "Ancient threads of energy may have once permitted time travel",
+      "fetched_at": "2026-12-29T14:10:24.389192+00:00"
+    },
+    "c577afae85928f6c": {
+      "title": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half",
+      "fetched_at": "2026-12-29T14:10:24.943417+00:00"
+    },
+    "168fa4e83c2c2a6c": {
+      "title": "Archive Archaeology",
+      "fetched_at": "2026-12-29T14:10:25.497784+00:00"
+    },
+    "47289b898859bbed": {
+      "title": "Two growth spurts of ancient mountains line up with jumps in Earth's oxygen",
+      "fetched_at": "2026-12-29T14:10:26.064036+00:00"
     }
   },
-  "last_updated": "2026-12-29T01:22:14.370185+00:00"
+  "last_updated": "2026-12-29T14:10:26.104988+00:00"
 }
