@@ -1,113 +1,5 @@
 {
   "articles": {
-    "cee8360a8b418ac6": {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "fetched_at": "2026-12-20T16:28:52.240508+00:00"
-    },
-    "8d5d09a59c1bf0e0": {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "fetched_at": "2026-12-20T16:28:52.796601+00:00"
-    },
-    "d0f3295239ad7769": {
-      "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
-      "fetched_at": "2026-12-20T16:30:39.006881+00:00"
-    },
-    "5aa88fdfa49949d4": {
-      "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
-      "fetched_at": "2026-12-20T16:30:39.570168+00:00"
-    },
-    "190d84c01e98e96a": {
-      "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
-      "fetched_at": "2026-12-20T20:53:12.569356+00:00"
-    },
-    "066cf3648b9ff90e": {
-      "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
-      "fetched_at": "2026-12-20T20:53:13.266638+00:00"
-    },
-    "31759f3053fe24d7": {
-      "title": "Show HN: Tendling – a \"Tamagochi\" that lives in your AI chat",
-      "fetched_at": "2026-12-20T20:53:13.877643+00:00"
-    },
-    "59bfeec43fba187f": {
-      "title": "If an AI agent wrote your game, are you still a solo dev? [video]",
-      "fetched_at": "2026-12-20T20:53:14.503077+00:00"
-    },
-    "e92288c1fcd8e265": {
-      "title": "ElementaryOS Generative AI Policy",
-      "fetched_at": "2026-12-20T20:53:15.192181+00:00"
-    },
-    "486cefea63a1df3d": {
-      "title": "GPUDojo – GPU prices ranked by practical AI value",
-      "fetched_at": "2026-12-20T20:53:15.819837+00:00"
-    },
-    "c7512859932374d1": {
-      "title": "License Against the Machine (2021)",
-      "fetched_at": "2026-12-20T20:53:16.440363+00:00"
-    },
-    "ba7496467d31a73e": {
-      "title": "Compilation of Information Against the Use of AI",
-      "fetched_at": "2026-12-20T20:53:17.052738+00:00"
-    },
-    "76c9e419da87b733": {
-      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-      "fetched_at": "2026-12-20T20:53:17.683209+00:00"
-    },
-    "cf982eab3b4e436d": {
-      "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
-      "fetched_at": "2026-12-20T20:53:18.308896+00:00"
-    },
-    "1ed1bfe29e37358b": {
-      "title": "Global environmental burdens of AI token activity",
-      "fetched_at": "2026-12-20T20:53:18.935974+00:00"
-    },
-    "2006058f276bcc86": {
-      "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
-      "fetched_at": "2026-12-20T20:53:19.560182+00:00"
-    },
-    "e07509ee1e2280ec": {
-      "title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
-      "fetched_at": "2026-12-20T20:53:20.189846+00:00"
-    },
-    "bfec9d04221b0183": {
-      "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
-      "fetched_at": "2026-12-20T20:53:20.827514+00:00"
-    },
-    "4f81d2d5f1414562": {
-      "title": "Hala AI",
-      "fetched_at": "2026-12-20T20:53:21.447552+00:00"
-    },
-    "9f962c219d13ae68": {
-      "title": "AI Values Quiz",
-      "fetched_at": "2026-12-20T20:53:22.078969+00:00"
-    },
-    "ec2093ebf8e017f3": {
-      "title": "'AI has done away with writing as a proof of effort'",
-      "fetched_at": "2026-12-20T20:53:22.705846+00:00"
-    },
-    "a2ddc06c659c5d33": {
-      "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-      "fetched_at": "2026-12-20T20:53:23.337795+00:00"
-    },
-    "32e9b0cfba8d6972": {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "fetched_at": "2026-12-20T20:53:23.953745+00:00"
-    },
-    "0350bf7b827efa9b": {
-      "title": "DenyBench – How often AI models deny 100 cyber prompts",
-      "fetched_at": "2026-12-20T20:53:24.585439+00:00"
-    },
-    "e95f8d76aea3b314": {
-      "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
-      "fetched_at": "2026-12-20T20:54:58.183357+00:00"
-    },
-    "e8574f4b820cbc45": {
-      "title": "A papyrus from ancient Egypt holds a clue to how black ink evolved",
-      "fetched_at": "2026-12-20T20:55:00.515641+00:00"
-    },
-    "6afe1e8cac6b0848": {
-      "title": "Debt information and legal institutions in ancient Greece",
-      "fetched_at": "2026-12-20T20:55:01.132587+00:00"
-    },
     "48b6f4018d620dee": {
       "title": "AI Application Job Agent [video]",
       "fetched_at": "2026-12-21T02:58:55.548744+00:00"
@@ -2255,7 +2147,79 @@
     "43036fe74ae1775f": {
       "title": "Why does time seem to speed up as we age?",
       "fetched_at": "2026-12-28T15:01:29.529866+00:00"
+    },
+    "57c208c58c8c7330": {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "fetched_at": "2026-12-29T01:22:01.914529+00:00"
+    },
+    "4084a3f573d1f470": {
+      "title": "Can a word-guessing game keep AI under control?",
+      "fetched_at": "2026-12-29T01:22:02.541847+00:00"
+    },
+    "f2e22ab07cbfa746": {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "fetched_at": "2026-12-29T01:22:03.169915+00:00"
+    },
+    "f888bc43f3418227": {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "fetched_at": "2026-12-29T01:22:03.786854+00:00"
+    },
+    "e0bcc38b92141c7d": {
+      "title": "新加坡检方对Megaspeed提起刑事诉讼",
+      "fetched_at": "2026-12-29T01:22:05.473953+00:00"
+    },
+    "69868ee6a25df9f8": {
+      "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+      "fetched_at": "2026-12-29T01:22:06.094541+00:00"
+    },
+    "640f7bba494983a9": {
+      "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+      "fetched_at": "2026-12-29T01:22:06.796425+00:00"
+    },
+    "422702f18c7b5cb6": {
+      "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+      "fetched_at": "2026-12-29T01:22:07.422886+00:00"
+    },
+    "f5997e03acb37334": {
+      "title": "從農民工到零零後派對：「殺馬特」為何在中國重新流行？",
+      "fetched_at": "2026-12-29T01:22:08.050350+00:00"
+    },
+    "248e3c316efc2788": {
+      "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
+      "fetched_at": "2026-12-29T01:22:08.674804+00:00"
+    },
+    "2ee3d235b3a1e676": {
+      "title": "Relief Sculpture Depicts Famous Episode from Hindu Mythology",
+      "fetched_at": "2026-12-29T01:22:09.899916+00:00"
+    },
+    "ef4fd38cd82542c0": {
+      "title": "Tang Dynasty Mirror Unearthed in Japan",
+      "fetched_at": "2026-12-29T01:22:10.540324+00:00"
+    },
+    "8710709c307be705": {
+      "title": "Large Bakery Excavated in Armenia",
+      "fetched_at": "2026-12-29T01:22:11.180251+00:00"
+    },
+    "7748a01e5c5773d3": {
+      "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+      "fetched_at": "2026-12-29T01:22:11.815826+00:00"
+    },
+    "754b41376e097111": {
+      "title": "'It was an extremely inactive season': What happened to all the Atlantic hurricanes this year?",
+      "fetched_at": "2026-12-29T01:22:12.442038+00:00"
+    },
+    "f9f8fe3d31250f3e": {
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "fetched_at": "2026-12-29T01:22:13.078605+00:00"
+    },
+    "71d7aa08533f57f6": {
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "fetched_at": "2026-12-29T01:22:13.705309+00:00"
+    },
+    "878035a3278de2d6": {
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "fetched_at": "2026-12-29T01:22:14.330842+00:00"
     }
   },
-  "last_updated": "2026-12-28T15:01:29.568371+00:00"
+  "last_updated": "2026-12-29T01:22:14.370185+00:00"
 }
