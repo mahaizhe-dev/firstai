@@ -1,109 +1,5 @@
 {
   "articles": {
-    "d3926fa584b2bbcb": {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "fetched_at": "2026-12-21T23:53:25.324137+00:00"
-    },
-    "84e94470e63413b5": {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "fetched_at": "2026-12-21T23:53:25.879970+00:00"
-    },
-    "23c8f1fae4c090ec": {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "fetched_at": "2026-12-21T23:53:26.441967+00:00"
-    },
-    "2285a684bdf065d4": {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "fetched_at": "2026-12-21T23:53:26.997847+00:00"
-    },
-    "edf1312372ac0be2": {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "fetched_at": "2026-12-21T23:53:27.558189+00:00"
-    },
-    "14c2f4dc68d8c6e7": {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "fetched_at": "2026-12-21T23:53:28.113308+00:00"
-    },
-    "0ef2c51031ab84ac": {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "fetched_at": "2026-12-21T23:53:28.683437+00:00"
-    },
-    "39bfbc6058fa4dfb": {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "fetched_at": "2026-12-21T23:53:29.262049+00:00"
-    },
-    "c42d5d75736e1e82": {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "fetched_at": "2026-12-21T23:53:29.821879+00:00"
-    },
-    "28d4e5aaf62ccc5f": {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "fetched_at": "2026-12-21T23:53:30.381858+00:00"
-    },
-    "9e93b80b2fe33533": {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "fetched_at": "2026-12-21T23:53:30.941996+00:00"
-    },
-    "5d70cb0d2ebe2f4f": {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "fetched_at": "2026-12-21T23:53:31.499775+00:00"
-    },
-    "bc2acf1b8cb966b5": {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "fetched_at": "2026-12-21T23:53:32.060514+00:00"
-    },
-    "0f750d429ec2d741": {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "fetched_at": "2026-12-21T23:53:32.637001+00:00"
-    },
-    "001b392398f2c3fa": {
-      "title": "Would You Survive? – A 2-minute daily historical survival game",
-      "fetched_at": "2026-12-21T23:53:41.829879+00:00"
-    },
-    "bd36d326fab3281b": {
-      "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
-      "fetched_at": "2026-12-21T23:53:42.384529+00:00"
-    },
-    "936e4b89fad04446": {
-      "title": "Ancient Ceremonial Center in Peru May Have Had El Niño Protections",
-      "fetched_at": "2026-12-21T23:53:42.945486+00:00"
-    },
-    "31635332cea6271b": {
-      "title": "Iron Age Cemetery Investigated in Southern Italy",
-      "fetched_at": "2026-12-21T23:53:43.505390+00:00"
-    },
-    "4a95f990c361b530": {
-      "title": "Mesolithic Skull May Have Been Used as a Trophy",
-      "fetched_at": "2026-12-21T23:53:44.060950+00:00"
-    },
-    "7863f10768b970cf": {
-      "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
-      "fetched_at": "2026-12-21T23:53:44.618341+00:00"
-    },
-    "da98fa51ed73661f": {
-      "title": "Why prose-mediated agent auth discovery (auth.md) should not be standardized",
-      "fetched_at": "2026-12-21T23:53:45.183242+00:00"
-    },
-    "2a8c8fe306af1296": {
-      "title": "New robotic heart can mimic one of the most common and least understood forms of heart failure",
-      "fetched_at": "2026-12-21T23:53:45.747346+00:00"
-    },
-    "64d360131b00d501": {
-      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-      "fetched_at": "2026-12-21T23:53:46.393574+00:00"
-    },
-    "cff2822430413c05": {
-      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-      "fetched_at": "2026-12-21T23:53:46.949310+00:00"
-    },
-    "c67e1b8f7c3e80d7": {
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "fetched_at": "2026-12-21T23:53:47.508223+00:00"
-    },
-    "c347d11fc8438eef": {
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "fetched_at": "2026-12-21T23:53:48.065767+00:00"
-    },
     "78c3f20b063c104a": {
       "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
       "fetched_at": "2026-12-22T04:44:21.738932+00:00"
@@ -2259,7 +2155,91 @@
     "e39d733c21e0ad56": {
       "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
       "fetched_at": "2026-12-29T22:56:07.391582+00:00"
+    },
+    "db1db8d5514c0679": {
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "fetched_at": "2026-12-30T04:00:38.127882+00:00"
+    },
+    "e0e234881b836950": {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "fetched_at": "2026-12-30T04:00:38.681886+00:00"
+    },
+    "912dfd05b1c01c5c": {
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "fetched_at": "2026-12-30T04:00:39.235260+00:00"
+    },
+    "cbcb2e095f415b5f": {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "fetched_at": "2026-12-30T04:00:39.800410+00:00"
+    },
+    "2e362b9b2d6aaa2c": {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "fetched_at": "2026-12-30T04:00:40.369412+00:00"
+    },
+    "52ef8e5fcf19d889": {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "fetched_at": "2026-12-30T04:00:40.942533+00:00"
+    },
+    "789eb2931c7572cf": {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "fetched_at": "2026-12-30T04:00:41.527762+00:00"
+    },
+    "397684e7af516eea": {
+      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "fetched_at": "2026-12-30T04:00:43.948273+00:00"
+    },
+    "cd1e22cbf42ea2f3": {
+      "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
+      "fetched_at": "2026-12-30T04:00:44.502362+00:00"
+    },
+    "e65e845fe1128613": {
+      "title": "习近平党内清洗给中国带来日益严重的风险",
+      "fetched_at": "2026-12-30T04:00:45.065982+00:00"
+    },
+    "2c78f6ab4f21fb1a": {
+      "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+      "fetched_at": "2026-12-30T04:00:45.625050+00:00"
+    },
+    "5a311b42e0d35e98": {
+      "title": "特朗普打击古巴或助推北京对台湾武力威慑",
+      "fetched_at": "2026-12-30T04:00:46.180624+00:00"
+    },
+    "335590b53857f48a": {
+      "title": "你沒有想太多：與「有毒」家人相處真的會令人老得更快",
+      "fetched_at": "2026-12-30T04:00:46.754835+00:00"
+    },
+    "54110f8167f325d6": {
+      "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
+      "fetched_at": "2026-12-30T04:00:47.311336+00:00"
+    },
+    "7368beac4e44011a": {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "fetched_at": "2026-12-30T04:00:51.258271+00:00"
+    },
+    "2e929353053a94a3": {
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "fetched_at": "2026-12-30T04:00:51.812042+00:00"
+    },
+    "96058f752f24ee66": {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "fetched_at": "2026-12-30T04:00:52.369946+00:00"
+    },
+    "445e71e1e7757863": {
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "fetched_at": "2026-12-30T04:00:52.923442+00:00"
+    },
+    "9807777d76c7b89d": {
+      "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+      "fetched_at": "2026-12-30T04:00:53.483120+00:00"
+    },
+    "c62d1d0c21cbdc54": {
+      "title": "Mars may still be capable of supporting life today, scientists say",
+      "fetched_at": "2026-12-30T04:00:54.037118+00:00"
+    },
+    "a79b2af079be2c1b": {
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "fetched_at": "2026-12-30T04:00:54.596710+00:00"
     }
   },
-  "last_updated": "2026-12-29T22:56:07.468416+00:00"
+  "last_updated": "2026-12-30T04:00:54.634821+00:00"
 }
