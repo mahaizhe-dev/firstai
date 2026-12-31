@@ -1,141 +1,5 @@
 {
   "articles": {
-    "cbfe1fbdbdae3205": {
-      "title": "AI is worse for the climate than previously known, studies find",
-      "fetched_at": "2026-12-23T12:50:36.430445+00:00"
-    },
-    "9ca7737159a87a5a": {
-      "title": "Anthropic AI agents lied, cheated more than company knew",
-      "fetched_at": "2026-12-23T12:50:37.059025+00:00"
-    },
-    "4661b810d6db73f5": {
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "fetched_at": "2026-12-23T12:50:37.716143+00:00"
-    },
-    "32a7d173c635debd": {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "fetched_at": "2026-12-23T12:50:38.408335+00:00"
-    },
-    "a23870f0b2afe41f": {
-      "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-      "fetched_at": "2026-12-23T12:50:39.035426+00:00"
-    },
-    "f0dbdcb809c38099": {
-      "title": "I stopped using AI for 7 days. Didn't expect this",
-      "fetched_at": "2026-12-23T12:50:39.647441+00:00"
-    },
-    "3af4a50f15ce3ad4": {
-      "title": "No human in the loop",
-      "fetched_at": "2026-12-23T12:50:40.261586+00:00"
-    },
-    "6945da603f0360ad": {
-      "title": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
-      "fetched_at": "2026-12-23T12:50:40.885998+00:00"
-    },
-    "2160efcbe7e30a23": {
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "fetched_at": "2026-12-23T12:50:41.496442+00:00"
-    },
-    "e9df9dff8e68e243": {
-      "title": "Intel wins major China AI chip commitments as Nvidia falters",
-      "fetched_at": "2026-12-23T12:50:42.123128+00:00"
-    },
-    "6f697519c4afd642": {
-      "title": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
-      "fetched_at": "2026-12-23T12:50:42.751889+00:00"
-    },
-    "851c15297f722889": {
-      "title": "AI Agents Come for Biology?",
-      "fetched_at": "2026-12-23T12:50:43.387521+00:00"
-    },
-    "7855ce1a3eeb7b82": {
-      "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-      "fetched_at": "2026-12-23T12:50:44.013932+00:00"
-    },
-    "9c11033af507d339": {
-      "title": "The Venus Project and AI: Where Are We Going?",
-      "fetched_at": "2026-12-23T12:50:44.646738+00:00"
-    },
-    "9b7f3c359a9082fd": {
-      "title": "Venice AI – Opposite of Claude",
-      "fetched_at": "2026-12-23T12:50:45.536906+00:00"
-    },
-    "769fe9bbc4e372f8": {
-      "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report",
-      "fetched_at": "2026-12-23T12:50:46.158903+00:00"
-    },
-    "fd61b497b38ec5dc": {
-      "title": "AI tutoring outperforms in-class active learning (2025)",
-      "fetched_at": "2026-12-23T12:50:46.785832+00:00"
-    },
-    "b5ff4e4b000f1574": {
-      "title": "This $99 phone has a vibe-codable OS",
-      "fetched_at": "2026-12-23T12:50:47.411123+00:00"
-    },
-    "231d63c9f1c17b4a": {
-      "title": "How much was spent on the AI race in 2026?",
-      "fetched_at": "2026-12-23T12:50:48.029079+00:00"
-    },
-    "bee55aae2467f872": {
-      "title": "This Sentence is false – Looking at the limits of logic in the age of AI",
-      "fetched_at": "2026-12-23T12:50:48.670172+00:00"
-    },
-    "cc01f91238a7186c": {
-      "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
-      "fetched_at": "2026-12-23T12:50:51.878997+00:00"
-    },
-    "f1db4c446224bcbd": {
-      "title": "新疆 MERS 三病例的未解疑團",
-      "fetched_at": "2026-12-23T12:50:52.510654+00:00"
-    },
-    "d7d742c22309e1d5": {
-      "title": "加拿大為何呼籲民眾在家中準備現金？",
-      "fetched_at": "2026-12-23T12:50:53.142048+00:00"
-    },
-    "85d9a0417823f1d5": {
-      "title": "馬拉多納醫療團隊六名成員被裁定為其死亡負刑事責任",
-      "fetched_at": "2026-12-23T12:50:53.759657+00:00"
-    },
-    "629207d70d46c030": {
-      "title": "黎智英住院消息傳出後 英國要求中國放人",
-      "fetched_at": "2026-12-23T12:50:54.392405+00:00"
-    },
-    "e9cc51fa8f859ef1": {
-      "title": "2026年最值得关注的25部电影",
-      "fetched_at": "2026-12-23T12:50:55.016953+00:00"
-    },
-    "1badf389c2fb9700": {
-      "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
-      "fetched_at": "2026-12-23T12:50:55.645609+00:00"
-    },
-    "3e8b98808d6c3c7f": {
-      "title": "图片中的2026年",
-      "fetched_at": "2026-12-23T12:50:56.269186+00:00"
-    },
-    "0f04c6ea92fc8ca2": {
-      "title": "袭击美军的伊朗无人机中发现英伟达芯片",
-      "fetched_at": "2026-12-23T12:50:56.896173+00:00"
-    },
-    "d1332a38a326994f": {
-      "title": "A man suddenly began seeing visions of his wife after she'd leave a room",
-      "fetched_at": "2026-12-23T12:52:01.820019+00:00"
-    },
-    "7bfdb2f446cb0780": {
-      "title": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan",
-      "fetched_at": "2026-12-23T12:52:02.439337+00:00"
-    },
-    "94394ace1d98002a": {
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "fetched_at": "2026-12-23T12:52:03.072898+00:00"
-    },
-    "7fa328119a2e9285": {
-      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "fetched_at": "2026-12-23T12:52:03.704479+00:00"
-    },
-    "457f95421fa7f15b": {
-      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "fetched_at": "2026-12-23T12:52:04.336416+00:00"
-    },
     "e2091eec4503617d": {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "fetched_at": "2026-12-23T22:23:09.740997+00:00"
@@ -2195,7 +2059,127 @@
     "f3b800d24e838710": {
       "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
       "fetched_at": "2026-12-31T04:11:58.186015+00:00"
+    },
+    "89ba9ff2b15fdd5c": {
+      "title": "New global AI computing capacity is doubling every 9 months",
+      "fetched_at": "2026-12-31T13:38:04.205955+00:00"
+    },
+    "6c36f61c3b4571c8": {
+      "title": "A home-cooked AI app with Hetzner and Tailscale",
+      "fetched_at": "2026-12-31T13:38:04.831159+00:00"
+    },
+    "f6fb6318d4aea9f0": {
+      "title": "A visual guide on AI movie prompting",
+      "fetched_at": "2026-12-31T13:38:05.446898+00:00"
+    },
+    "69d1259de6cb3560": {
+      "title": "Robot reinforcement-learning design guide",
+      "fetched_at": "2026-12-31T13:38:06.146089+00:00"
+    },
+    "01fed5009f3fde67": {
+      "title": "A Lament About the State of Our Discourse on AI",
+      "fetched_at": "2026-12-31T13:38:06.764697+00:00"
+    },
+    "2e65355285335ed8": {
+      "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+      "fetched_at": "2026-12-31T13:38:07.382425+00:00"
+    },
+    "9300a0e7c2ffec1d": {
+      "title": "2026’s biggest power play",
+      "fetched_at": "2026-12-31T13:38:07.998244+00:00"
+    },
+    "5b3df12e448f61c9": {
+      "title": "Free personalized chess training platform with AI analysis",
+      "fetched_at": "2026-12-31T13:38:08.627275+00:00"
+    },
+    "f980578096d18b3e": {
+      "title": "Meta AI chief apologizes for using a slur at a private event",
+      "fetched_at": "2026-12-31T13:38:09.247797+00:00"
+    },
+    "881373cc4e81ed48": {
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "fetched_at": "2026-12-31T13:38:09.868934+00:00"
+    },
+    "c6405d738bb0a2a9": {
+      "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+      "fetched_at": "2026-12-31T13:38:10.482537+00:00"
+    },
+    "928d3cdf1341a6df": {
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "fetched_at": "2026-12-31T13:38:11.114359+00:00"
+    },
+    "7e2431bd65381e83": {
+      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+      "fetched_at": "2026-12-31T13:38:11.737880+00:00"
+    },
+    "179688c1b08d7b54": {
+      "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
+      "fetched_at": "2026-12-31T13:38:12.383599+00:00"
+    },
+    "ff35548428afab9e": {
+      "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+      "fetched_at": "2026-12-31T13:38:13.004241+00:00"
+    },
+    "2090aa6e1b7c52f7": {
+      "title": "Ask HN: Where I can read about AI assisted decompilation?",
+      "fetched_at": "2026-12-31T13:38:13.627413+00:00"
+    },
+    "928ba7013f7ed717": {
+      "title": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
+      "fetched_at": "2026-12-31T13:38:14.242797+00:00"
+    },
+    "db50ef533bb2b4d9": {
+      "title": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
+      "fetched_at": "2026-12-31T13:38:14.893656+00:00"
+    },
+    "ae5e2b51b7ad2f50": {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "fetched_at": "2026-12-31T13:38:15.522363+00:00"
+    },
+    "942dde4ee4397dd2": {
+      "title": "15 Predictions for AI in 2027",
+      "fetched_at": "2026-12-31T13:38:16.137700+00:00"
+    },
+    "a655505d8b95c74e": {
+      "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
+      "fetched_at": "2026-12-31T13:38:18.899821+00:00"
+    },
+    "be09d51097408361": {
+      "title": "特朗普簽署法律禁止中國電動車進口美國15年",
+      "fetched_at": "2026-12-31T13:38:19.513384+00:00"
+    },
+    "b24ab02894d18f14": {
+      "title": "美國領導層如何解釋對古巴的空襲？",
+      "fetched_at": "2026-12-31T13:38:20.138595+00:00"
+    },
+    "166b18ca1c4f0cb5": {
+      "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI 主管致歉",
+      "fetched_at": "2026-12-31T13:38:20.769558+00:00"
+    },
+    "c17a3457ad317a57": {
+      "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+      "fetched_at": "2026-12-31T13:38:21.389309+00:00"
+    },
+    "91102a50e465611c": {
+      "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
+      "fetched_at": "2026-12-31T13:38:22.010182+00:00"
+    },
+    "2104d7fae2dcf6cd": {
+      "title": "Spontaneous thought may rest on special 'ripples' of brain activity — but scientists worry that social media undermines them",
+      "fetched_at": "2026-12-31T13:38:24.288330+00:00"
+    },
+    "1678daf278867f42": {
+      "title": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'",
+      "fetched_at": "2026-12-31T13:38:24.902386+00:00"
+    },
+    "85f554747dd6c055": {
+      "title": "Do cats meow more at men than at women?",
+      "fetched_at": "2026-12-31T13:38:25.505045+00:00"
+    },
+    "41b9bf802a7416e8": {
+      "title": "Smallpox is the only disease we've ever eradicated — but it could come back, and we're not prepared",
+      "fetched_at": "2026-12-31T13:38:25.505130+00:00"
     }
   },
-  "last_updated": "2026-12-31T04:11:58.221471+00:00"
+  "last_updated": "2026-12-31T13:38:25.550382+00:00"
 }
