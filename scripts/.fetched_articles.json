@@ -1,33 +1,5 @@
 {
   "articles": {
-    "81f948f94d72ba98": {
-      "title": "派早报：《塞尔达传说》真人电影预告公布等",
-      "fetched_at": "2026-12-23T03:55:35.848329+00:00"
-    },
-    "c3017445dd44ff4f": {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "fetched_at": "2026-12-23T03:55:36.408512+00:00"
-    },
-    "6f5bedefcb6a43c9": {
-      "title": "美国芯片出口法案可能重塑贸易格局，并招致报复",
-      "fetched_at": "2026-12-23T03:55:38.460119+00:00"
-    },
-    "570c86d898c2f62e": {
-      "title": "新疆MERS病例令国际社会担忧，这里是我们已知的信息",
-      "fetched_at": "2026-12-23T03:55:39.029443+00:00"
-    },
-    "97ac834accfc97ac": {
-      "title": "中国、欧盟和日本一致反对美国限制芯片出口法案",
-      "fetched_at": "2026-12-23T03:55:39.610570+00:00"
-    },
-    "521b38a9b46ebdb5": {
-      "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
-      "fetched_at": "2026-12-23T03:55:40.177827+00:00"
-    },
-    "cddeb4a820a4712d": {
-      "title": "不滿前座乘客調低椅背，男子機上打人致航班折返終被判監",
-      "fetched_at": "2026-12-23T03:55:40.750270+00:00"
-    },
     "cbfe1fbdbdae3205": {
       "title": "AI is worse for the climate than previously known, studies find",
       "fetched_at": "2026-12-23T12:50:36.430445+00:00"
@@ -2071,7 +2043,159 @@
     "647c7d03a8845571": {
       "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
       "fetched_at": "2026-12-30T23:41:15.392142+00:00"
+    },
+    "76b11a971c9ec843": {
+      "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+      "fetched_at": "2026-12-31T04:11:31.184428+00:00"
+    },
+    "6bd1fe4a6dfc29a7": {
+      "title": "AI Security Tool",
+      "fetched_at": "2026-12-31T04:11:31.764684+00:00"
+    },
+    "e8d6b05881ae7366": {
+      "title": "Can you please stop selling me AI wrapper apps",
+      "fetched_at": "2026-12-31T04:11:32.358606+00:00"
+    },
+    "6441e2b489fdd710": {
+      "title": "Prize-winning Australian writer accused of wholesale use of generative AI",
+      "fetched_at": "2026-12-31T04:11:32.947626+00:00"
+    },
+    "55a890f6c53d86a4": {
+      "title": "The state of Rust LLM inference",
+      "fetched_at": "2026-12-31T04:11:33.539147+00:00"
+    },
+    "c687c6c64e04314c": {
+      "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+      "fetched_at": "2026-12-31T04:11:34.117639+00:00"
+    },
+    "f0b2ffd3da49a93c": {
+      "title": "Running local AI models on my M1 MacBook Air",
+      "fetched_at": "2026-12-31T04:11:34.698310+00:00"
+    },
+    "764e5e01a2fe1619": {
+      "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+      "fetched_at": "2026-12-31T04:11:35.284636+00:00"
+    },
+    "515308b2d45cba1f": {
+      "title": "Tell HN: I'm sick of the AI witch hunters",
+      "fetched_at": "2026-12-31T04:11:35.874630+00:00"
+    },
+    "3a7e045011972d2b": {
+      "title": "城市漫游指南：在神户、在山与海之间散步",
+      "fetched_at": "2026-12-31T04:11:36.455426+00:00"
+    },
+    "e8488d2a86305625": {
+      "title": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+      "fetched_at": "2026-12-31T04:11:37.038535+00:00"
+    },
+    "4bcd629d386c84d3": {
+      "title": "A visual, step-by-step example of reinforcement learning for LLM agents",
+      "fetched_at": "2026-12-31T04:11:37.641540+00:00"
+    },
+    "43a54927289aeefc": {
+      "title": "Chinese vs. Western interpretations of AI safety [video]",
+      "fetched_at": "2026-12-31T04:11:38.222950+00:00"
+    },
+    "ee6620cc8338382a": {
+      "title": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
+      "fetched_at": "2026-12-31T04:11:38.804752+00:00"
+    },
+    "4f68aade7b5d08fe": {
+      "title": "Ask HN: Has your AI missed things People spotted easily?",
+      "fetched_at": "2026-12-31T04:11:39.396072+00:00"
+    },
+    "1a354e827485b02c": {
+      "title": "OpenFactory by Agently: the open standard for AI factories",
+      "fetched_at": "2026-12-31T04:11:40.063425+00:00"
+    },
+    "f1479c3da29e981e": {
+      "title": "South Korea approves funding for public-private frontier AI company",
+      "fetched_at": "2026-12-31T04:11:40.652846+00:00"
+    },
+    "8fa2605bd403dee2": {
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "fetched_at": "2026-12-31T04:11:41.230723+00:00"
+    },
+    "a2fc94e97429403f": {
+      "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+      "fetched_at": "2026-12-31T04:11:41.837887+00:00"
+    },
+    "73ebfaeabf14de76": {
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+      "fetched_at": "2026-12-31T04:11:42.424557+00:00"
+    },
+    "8ba69ae7118a47c9": {
+      "title": "Gucci母公司老闆為「把大戶當擠乳牛般榨取」言論道歉",
+      "fetched_at": "2026-12-31T04:11:45.622812+00:00"
+    },
+    "4fc6b50f37f12009": {
+      "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
+      "fetched_at": "2026-12-31T04:11:46.204665+00:00"
+    },
+    "ee51e6df60880031": {
+      "title": "李敖故居清拆前 走進台北書房閱讀他的爭議人生",
+      "fetched_at": "2026-12-31T04:11:46.798839+00:00"
+    },
+    "2cc7b96887c5dea7": {
+      "title": "《沙丘3》中國首映禮取消後獲准上映",
+      "fetched_at": "2026-12-31T04:11:47.381534+00:00"
+    },
+    "59b7ce3be7f2ac29": {
+      "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+      "fetched_at": "2026-12-31T04:11:47.966302+00:00"
+    },
+    "ac08bb57c0fcb5f8": {
+      "title": "跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理",
+      "fetched_at": "2026-12-31T04:11:48.556757+00:00"
+    },
+    "33c2601c99e3ad90": {
+      "title": "從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像",
+      "fetched_at": "2026-12-31T04:11:49.145579+00:00"
+    },
+    "16861585debd5979": {
+      "title": "2027年，人類距離世界末日有多遠？",
+      "fetched_at": "2026-12-31T04:11:49.737566+00:00"
+    },
+    "cd913e9912ac07da": {
+      "title": "The discovery of fire by humans: a long and convoluted process",
+      "fetched_at": "2026-12-31T04:11:52.884682+00:00"
+    },
+    "4ce5b8566dacb598": {
+      "title": "Show HN: Museum of Ancient Software Engineering",
+      "fetched_at": "2026-12-31T04:11:53.469704+00:00"
+    },
+    "9fb405c4ef249679": {
+      "title": "Show HN: NewTube – Curated discovery for YouTube videos Ünder 500 views",
+      "fetched_at": "2026-12-31T04:11:54.048124+00:00"
+    },
+    "fbe180cc530f64a6": {
+      "title": "Show HN: FalconAI – Intent-Driven AI Media Discovery for Android and Android TV",
+      "fetched_at": "2026-12-31T04:11:54.630950+00:00"
+    },
+    "60f046e33fcb3eee": {
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "fetched_at": "2026-12-31T04:11:55.213061+00:00"
+    },
+    "e0c87fa8ccd60884": {
+      "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+      "fetched_at": "2026-12-31T04:11:55.822443+00:00"
+    },
+    "a9c490ce04ac3cc5": {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "fetched_at": "2026-12-31T04:11:56.418033+00:00"
+    },
+    "0a4a20978d695957": {
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "fetched_at": "2026-12-31T04:11:57.003766+00:00"
+    },
+    "f4b17b36b01f700c": {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "fetched_at": "2026-12-31T04:11:57.598901+00:00"
+    },
+    "f3b800d24e838710": {
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "fetched_at": "2026-12-31T04:11:58.186015+00:00"
     }
   },
-  "last_updated": "2026-12-30T23:41:15.426434+00:00"
+  "last_updated": "2026-12-31T04:11:58.221471+00:00"
 }
