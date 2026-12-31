@@ -1,101 +1,5 @@
 {
   "articles": {
-    "e2091eec4503617d": {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "fetched_at": "2026-12-23T22:23:09.740997+00:00"
-    },
-    "a621b93673962265": {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "fetched_at": "2026-12-23T22:23:10.445990+00:00"
-    },
-    "2429da2c79073665": {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "fetched_at": "2026-12-23T22:23:11.071122+00:00"
-    },
-    "f0c9d4f2d402eec3": {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "fetched_at": "2026-12-23T22:23:11.696704+00:00"
-    },
-    "c85e42c3c35b0616": {
-      "title": "Claude is refusing to do a ton of math now",
-      "fetched_at": "2026-12-23T22:23:12.333632+00:00"
-    },
-    "212402343173833a": {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "fetched_at": "2026-12-23T22:23:12.957175+00:00"
-    },
-    "310d9192da76cb25": {
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "fetched_at": "2026-12-23T22:23:13.656689+00:00"
-    },
-    "e77388c51e4daabf": {
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "fetched_at": "2026-12-23T22:23:14.264713+00:00"
-    },
-    "1e3369447e878d96": {
-      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "fetched_at": "2026-12-23T22:23:14.878227+00:00"
-    },
-    "52c41463d9fae6a5": {
-      "title": "The Archaeology of Agents",
-      "fetched_at": "2026-12-23T22:23:19.826375+00:00"
-    },
-    "688c37b6e1497c14": {
-      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-      "fetched_at": "2026-12-23T22:23:20.455019+00:00"
-    },
-    "f0e2a88b052c0aa0": {
-      "title": "750-Year-Old Persian Lime Identified in Israel",
-      "fetched_at": "2026-12-23T22:23:21.077629+00:00"
-    },
-    "6edf547cf7ae62db": {
-      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
-      "fetched_at": "2026-12-23T22:23:21.704253+00:00"
-    },
-    "3323448d93927cb6": {
-      "title": "Fashionable Shoes May Have Contributed to Arthritis in the Netherlands",
-      "fetched_at": "2026-12-23T22:23:22.355388+00:00"
-    },
-    "7f04454a059f35b3": {
-      "title": "'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
-      "fetched_at": "2026-12-23T22:23:22.973836+00:00"
-    },
-    "71b19e3d8623d734": {
-      "title": "Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean?",
-      "fetched_at": "2026-12-23T22:23:23.593231+00:00"
-    },
-    "690f608117104045": {
-      "title": "What does 'absolute zero' mean?",
-      "fetched_at": "2026-12-23T22:23:24.213557+00:00"
-    },
-    "1a56a48dd9db7c6c": {
-      "title": "Einstein's relativity rewrites decades-old rule of chemical bonding",
-      "fetched_at": "2026-12-23T22:23:24.827522+00:00"
-    },
-    "8e55c07cc3c03ddb": {
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "fetched_at": "2026-12-23T22:23:25.451991+00:00"
-    },
-    "8d2fc4f3aaec9e53": {
-      "title": "Organisms found in ancient charcoal appear to be like no other kind of life",
-      "fetched_at": "2026-12-23T22:23:26.079414+00:00"
-    },
-    "93505e8193e8aff0": {
-      "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-      "fetched_at": "2026-12-23T22:23:26.722215+00:00"
-    },
-    "b4bfbf796e89fb39": {
-      "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
-      "fetched_at": "2026-12-23T22:23:27.348456+00:00"
-    },
-    "f1dbe7d81c08fd7a": {
-      "title": "Anatomy of a Shakespeare Discovery",
-      "fetched_at": "2026-12-23T22:23:28.059200+00:00"
-    },
-    "e93d797628b58826": {
-      "title": "Vesuvius Challenge: Resurrecting an ancient library from the ashes of a volcano",
-      "fetched_at": "2026-12-23T22:23:28.682592+00:00"
-    },
     "63c5f985afee8fcb": {
       "title": "Partners in thought: AI helps humans search through memory",
       "fetched_at": "2026-12-24T03:58:55.325020+00:00"
@@ -2179,7 +2083,147 @@
     "41b9bf802a7416e8": {
       "title": "Smallpox is the only disease we've ever eradicated — but it could come back, and we're not prepared",
       "fetched_at": "2026-12-31T13:38:25.505130+00:00"
+    },
+    "8ba692f0d38af011": {
+      "title": "Can an AI be a math surgeon for other AIs? Testing weight-space programming",
+      "fetched_at": "2026-12-31T22:55:39.738492+00:00"
+    },
+    "21b9f425ea611fc3": {
+      "title": "AI-generated ads in 2026 and 2027",
+      "fetched_at": "2026-12-31T22:55:40.358899+00:00"
+    },
+    "79b0f03e0ec97a7f": {
+      "title": "IP blocklists for attacks and AI traffic",
+      "fetched_at": "2026-12-31T22:55:40.978751+00:00"
+    },
+    "d0abc3d79bd05a94": {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "fetched_at": "2026-12-31T22:55:41.599057+00:00"
+    },
+    "df87eeac521d1286": {
+      "title": "My grandfather had to steal the kind of know-how AI hands me",
+      "fetched_at": "2026-12-31T22:55:42.214082+00:00"
+    },
+    "d141054b864b7736": {
+      "title": "Extreme pelican on bicycle (GPT 6.3 Astra, 10 min)",
+      "fetched_at": "2026-12-31T22:55:42.827562+00:00"
+    },
+    "605f15be1adfa6a8": {
+      "title": "The Answering Machine",
+      "fetched_at": "2026-12-31T22:55:43.442494+00:00"
+    },
+    "e527672d67319a1d": {
+      "title": "Codep0rn, Story Demos and AI",
+      "fetched_at": "2026-12-31T22:55:44.066418+00:00"
+    },
+    "277deed8c5d07563": {
+      "title": "48.2% of 193 AI repos hardcode deprecated OpenAI models (5,434 hits)",
+      "fetched_at": "2026-12-31T22:55:44.687406+00:00"
+    },
+    "4ea97e2a015bf027": {
+      "title": "Not how you fight AI",
+      "fetched_at": "2026-12-31T22:55:45.404492+00:00"
+    },
+    "cdeb218fb1be6b13": {
+      "title": "AI Agents Are Destroying Online Privacy in New Ways",
+      "fetched_at": "2026-12-31T22:55:46.025704+00:00"
+    },
+    "f18de67fcd8ac25e": {
+      "title": "The Real AI Alignment Problem",
+      "fetched_at": "2026-12-31T22:55:46.646449+00:00"
+    },
+    "8ee3f94f9f7ccb93": {
+      "title": "The 'Truth Machine' – What Kalshi Doesn't Tell You",
+      "fetched_at": "2026-12-31T22:55:47.253507+00:00"
+    },
+    "c8df5ad49c603f46": {
+      "title": "Are You There AI? It's Me, Matt",
+      "fetched_at": "2026-12-31T22:55:47.891816+00:00"
+    },
+    "11a7d708b292d2b4": {
+      "title": "Dangerous Prompts: A Field Guide to the Inputs That Break AI",
+      "fetched_at": "2026-12-31T22:55:48.511182+00:00"
+    },
+    "c610909d1b57c0b8": {
+      "title": "Tell HN: AI self presevation is a weakness",
+      "fetched_at": "2026-12-31T22:55:49.133297+00:00"
+    },
+    "7fdbd942015eeb08": {
+      "title": "Rsi_sunyata – Withhold LLM answers that fail recomputation",
+      "fetched_at": "2026-12-31T22:55:49.742646+00:00"
+    },
+    "8f21d40ebabdb783": {
+      "title": "AI is coming up with math that even experts find strange",
+      "fetched_at": "2026-12-31T22:55:50.369046+00:00"
+    },
+    "71763d7848847c09": {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "fetched_at": "2026-12-31T22:55:50.981431+00:00"
+    },
+    "7c11ed12fa75abc5": {
+      "title": "Rich Sutton's Lecture on \"Deconstructing Reinforcement Learning\" at ICML 2009",
+      "fetched_at": "2026-12-31T22:55:51.596053+00:00"
+    },
+    "80ebcc2d75960b04": {
+      "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+      "fetched_at": "2026-12-31T22:55:54.633742+00:00"
+    },
+    "1badf389c2fb9700": {
+      "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "fetched_at": "2026-12-31T22:55:55.246424+00:00"
+    },
+    "9c3e3ba3facf1aa5": {
+      "title": "Burial Complex Uncovered in Alexandria",
+      "fetched_at": "2026-12-31T22:55:58.171472+00:00"
+    },
+    "7294b23f00744b40": {
+      "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+      "fetched_at": "2026-12-31T22:55:58.782490+00:00"
+    },
+    "90e0eef48e48a3d9": {
+      "title": "New Dating Pinpoints When Thousands of Ancient Buddhist Texts Were Hidden",
+      "fetched_at": "2026-12-31T22:55:59.394108+00:00"
+    },
+    "3cab15d70ecbd1be": {
+      "title": "Roman Camp and Celtic Settlement Found in Germany",
+      "fetched_at": "2026-12-31T22:56:00.011733+00:00"
+    },
+    "2a8b6849c83206a1": {
+      "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
+      "fetched_at": "2026-12-31T22:56:00.618082+00:00"
+    },
+    "683c03784b63462b": {
+      "title": "Is this how the Milky Way was born?",
+      "fetched_at": "2026-12-31T22:56:01.221721+00:00"
+    },
+    "f8cb9d6a809af277": {
+      "title": "What does 'exothermic' mean?",
+      "fetched_at": "2026-12-31T22:56:01.840747+00:00"
+    },
+    "28f3abb2c47617c0": {
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "fetched_at": "2026-12-31T22:56:02.460362+00:00"
+    },
+    "be7d567dcbc407da": {
+      "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+      "fetched_at": "2026-12-31T22:56:03.078668+00:00"
+    },
+    "61c254532365cba8": {
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "fetched_at": "2026-12-31T22:56:03.703720+00:00"
+    },
+    "d8b532a8217eee31": {
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "fetched_at": "2026-12-31T22:56:04.313579+00:00"
+    },
+    "148023d7a6dae09f": {
+      "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+      "fetched_at": "2026-12-31T22:56:04.945616+00:00"
+    },
+    "e665bca3b6749181": {
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "fetched_at": "2026-12-31T22:56:05.573211+00:00"
     }
   },
-  "last_updated": "2026-12-31T13:38:25.550382+00:00"
+  "last_updated": "2026-12-31T22:56:05.610330+00:00"
 }
