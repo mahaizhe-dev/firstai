@@ -1,121 +1,5 @@
 {
   "articles": {
-    "e06662892a368883": {
-      "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
-      "fetched_at": "2026-12-24T12:55:51.651900+00:00"
-    },
-    "179efa25a48ae66f": {
-      "title": "Can an AI learn what to remember without seeing the questions?",
-      "fetched_at": "2026-12-24T12:55:52.212022+00:00"
-    },
-    "58cf057801103e5e": {
-      "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
-      "fetched_at": "2026-12-24T12:55:52.775858+00:00"
-    },
-    "bec47d8c7f22f2ac": {
-      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
-      "fetched_at": "2026-12-24T12:55:53.374814+00:00"
-    },
-    "b948e577c466f6c2": {
-      "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
-      "fetched_at": "2026-12-24T12:55:53.941176+00:00"
-    },
-    "e967c8d8692e1d48": {
-      "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
-      "fetched_at": "2026-12-24T12:55:54.522795+00:00"
-    },
-    "03cf57b5ed1cdbb2": {
-      "title": "The night sky is not your server farm",
-      "fetched_at": "2026-12-24T12:55:55.088390+00:00"
-    },
-    "4d0c279a4153356f": {
-      "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
-      "fetched_at": "2026-12-24T12:55:55.671068+00:00"
-    },
-    "13f58030ac1b1397": {
-      "title": "Quality gates for AI agents: block a release when evals fail",
-      "fetched_at": "2026-12-24T12:55:56.249335+00:00"
-    },
-    "e7f1a6d1ce8f90a6": {
-      "title": "Show HN: Tambour – Machine embroidery digitizing studio in Rust and WebAssembly",
-      "fetched_at": "2026-12-24T12:55:56.812753+00:00"
-    },
-    "0cb2a3e67a6c8dfa": {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "fetched_at": "2026-12-24T12:55:57.383199+00:00"
-    },
-    "188f6dee24e88bae": {
-      "title": "You Can't Project-Manage Your Way to AI-Native",
-      "fetched_at": "2026-12-24T12:55:57.950929+00:00"
-    },
-    "43e08c71caecfca0": {
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "fetched_at": "2026-12-24T12:55:58.519734+00:00"
-    },
-    "4227f834139f998d": {
-      "title": "What 1,877 AI training listings pay by field",
-      "fetched_at": "2026-12-24T12:55:59.096021+00:00"
-    },
-    "2802f3dd41416207": {
-      "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
-      "fetched_at": "2026-12-24T12:55:59.667741+00:00"
-    },
-    "b49f5b793d4d8265": {
-      "title": "Show HN: Offloop – AI Native Slack",
-      "fetched_at": "2026-12-24T12:56:00.235665+00:00"
-    },
-    "3dc93ca852c183ee": {
-      "title": "American and Chinese approaches to AI will converge",
-      "fetched_at": "2026-12-24T12:56:00.801813+00:00"
-    },
-    "04d8a29bcd65fc9a": {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "fetched_at": "2026-12-24T12:56:01.369822+00:00"
-    },
-    "fb1c298a399786fd": {
-      "title": "Show HN: SkinGenerator – AI skin generator that lets you try before paying",
-      "fetched_at": "2026-12-24T12:56:01.948784+00:00"
-    },
-    "31a142d7fa4d55a5": {
-      "title": "AI toy for kids divulges chemical weapons recipie",
-      "fetched_at": "2026-12-24T12:56:02.514659+00:00"
-    },
-    "1eac09815d0ab350": {
-      "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
-      "fetched_at": "2026-12-24T12:56:04.535484+00:00"
-    },
-    "19bb5f2417da0cdf": {
-      "title": "中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？",
-      "fetched_at": "2026-12-24T12:56:05.189141+00:00"
-    },
-    "e1f2cf464a933b73": {
-      "title": "伊朗威脅列BBC為「軍事目標」 管理層向聯合國請願",
-      "fetched_at": "2026-12-24T12:56:05.758788+00:00"
-    },
-    "cfa199206e76e6d6": {
-      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-      "fetched_at": "2026-12-24T12:56:06.329742+00:00"
-    },
-    "3151632ab6c77bb1": {
-      "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
-      "fetched_at": "2026-12-24T12:56:06.894551+00:00"
-    },
-    "ff461c2a5cf27bfd": {
-      "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
-      "fetched_at": "2026-12-24T12:56:07.470625+00:00"
-    },
-    "fe0df3fac5afdbcc": {
-      "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
-      "fetched_at": "2026-12-24T12:56:08.035454+00:00"
-    },
-    "b5bc640d9174fe8c": {
-      "title": "BBC記者嘗試在10週內降低生理年齡10歲，身體有何變化？",
-      "fetched_at": "2026-12-24T12:56:08.599521+00:00"
-    },
-    "7f0e887d5b045c5f": {
-      "title": "New 'living' robotic muscle could lead to more lifelike androids in the future",
-      "fetched_at": "2026-12-24T12:56:10.307005+00:00"
-    },
     "c2219c01b526221d": {
       "title": "AI Rocket Engine",
       "fetched_at": "2026-12-24T22:18:41.687418+00:00"
@@ -2151,7 +2035,75 @@
     "8e55c07cc3c03ddb": {
       "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
       "fetched_at": "2027-01-01T04:31:43.779989+00:00"
+    },
+    "464b3583ed746fee": {
+      "title": "Meet the new tech laws of 2027",
+      "fetched_at": "2027-01-01T14:06:40.420867+00:00"
+    },
+    "a0c28dd171422a51": {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "fetched_at": "2027-01-01T14:06:40.972217+00:00"
+    },
+    "fba490c956d1c06b": {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "fetched_at": "2027-01-01T14:06:41.526335+00:00"
+    },
+    "a15d2d0a73817963": {
+      "title": "告别 2026，用这些数据回顾这一年",
+      "fetched_at": "2027-01-01T14:06:42.083259+00:00"
+    },
+    "ada8a60137a08d5d": {
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "fetched_at": "2027-01-01T14:06:44.278430+00:00"
+    },
+    "70db8544a4c4a184": {
+      "title": "英國18歲或以下終身禁煙令元旦日實施",
+      "fetched_at": "2027-01-01T14:06:44.835386+00:00"
+    },
+    "ab2f2bf4c361c8b5": {
+      "title": "歡迎2027！全球各地用煙火與希望迎接新年",
+      "fetched_at": "2027-01-01T14:06:45.390507+00:00"
+    },
+    "e947cd615fd59f30": {
+      "title": "廣州法院宣告恆大地產破產",
+      "fetched_at": "2027-01-01T14:06:45.946102+00:00"
+    },
+    "48c73df419c52f6f": {
+      "title": "美國為何禁止銷售中國汽車？",
+      "fetched_at": "2027-01-01T14:06:46.502292+00:00"
+    },
+    "237d9bdac87df17b": {
+      "title": "演員興訴稱《GTA 6》角色與自己相似",
+      "fetched_at": "2027-01-01T14:06:47.055443+00:00"
+    },
+    "946c98f25f73698c": {
+      "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
+      "fetched_at": "2027-01-01T14:06:47.614241+00:00"
+    },
+    "e1a036f3f1838e8a": {
+      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+      "fetched_at": "2027-01-01T14:06:48.173546+00:00"
+    },
+    "ed03846d0b131297": {
+      "title": "What does 'perihelion' mean?",
+      "fetched_at": "2027-01-01T14:06:51.322824+00:00"
+    },
+    "aa27286c58bf115f": {
+      "title": "Cats always land on their feet — here's the physics behind why",
+      "fetched_at": "2027-01-01T14:06:51.884029+00:00"
+    },
+    "16daef6b4114c6ba": {
+      "title": "Best telescopes 2027: The only telescope buying guide you need",
+      "fetched_at": "2027-01-01T14:06:52.440070+00:00"
+    },
+    "998cbe10645259b8": {
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "fetched_at": "2027-01-01T14:06:52.988931+00:00"
+    },
+    "9fbd0e8ec7cf44e0": {
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "fetched_at": "2027-01-01T14:06:53.544853+00:00"
     }
   },
-  "last_updated": "2027-01-01T04:31:43.818362+00:00"
+  "last_updated": "2027-01-01T14:06:53.581282+00:00"
 }
