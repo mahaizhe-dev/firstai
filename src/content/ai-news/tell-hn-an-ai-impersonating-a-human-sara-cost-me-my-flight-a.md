@@ -1,0 +1,10 @@
+---
+title: 'Tell HN: An AI impersonating a human (Sara), cost me my flight and lied'
+description: 'I strongly believe, that every company who allows their customer support to be an interactive chat with a bot/ai or a bot impersonating an actual human and keeping out the option of connecting users t'
+pubDate: 2027-01-01T03:03:39
+source: 'Hacker News'
+sourceUrl: 'https://news.ycombinator.com/item?id=51142296'
+tags: []
+---
+
+I strongly believe, that every company who allows their customer support to be an interactive chat with a bot/ai or a bot impersonating an actual human and keeping out the option of connecting users to a human whenever they ask for it, should be sued. Companies shouldn't be allowed to hide behind AI chatbots.My story: I was applying for an e-Visa through a reputable company (as it seems, i did my research), and the visa got delayed. I reached out to their customer support which was on whatsapp. It was clearly an AI bot chatting with me. The bot impersonates itself a human, Sarah, and keeps on answering you. I asked it are you an AI or a human? It answered repeatedly “I’m part of the X team“. i kept asking it to connect me to an agent since it was contradicting itself in what it needs/what it sent, and my flight was literally the next day (the visa, once submitted to the officials is processed within a couple of hours max). In short, Sara the bot, lied about submitting my visa, was asking for stuff i already sent (but if kept asking me to change them) and kept giving me fake reassuring messages to wait. I called the center several times no answer. And i couldn’t reapply with someone else, because it will be an auto rejection if i already had a visa in process. I rescheduled my flight, managed to cancel the ongoing visa (via an external source), and reapplied with someone else.AI-only customer support is a dark pattern for companies to make themselves unreachable / save money instead of hiring actual agents / sometimes commit fraud and hide behind the ‘AI’. And this should not be acceptable at all. Comments URL: https://news.ycombinator.com/item?id=51142296 Points: 2 # Comments: 0
