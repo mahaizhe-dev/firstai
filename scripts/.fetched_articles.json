@@ -1,141 +1,5 @@
 {
   "articles": {
-    "7ee71c6293703e33": {
-      "title": "Show HN: Read what AI said about a company you know",
-      "fetched_at": "2026-12-25T03:45:24.221948+00:00"
-    },
-    "9ca41f9aef631662": {
-      "title": "A photo transcription benchmark for AI",
-      "fetched_at": "2026-12-25T03:45:24.852746+00:00"
-    },
-    "8885f30de46dc92b": {
-      "title": "Show HN: Have your AI create a plan to",
-      "fetched_at": "2026-12-25T03:45:25.553960+00:00"
-    },
-    "1cce2449a08ec476": {
-      "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
-      "fetched_at": "2026-12-25T03:45:26.172882+00:00"
-    },
-    "fa439faa73253206": {
-      "title": "Somebody: Humans Replace AI",
-      "fetched_at": "2026-12-25T03:45:26.789103+00:00"
-    },
-    "e54d42b279facab0": {
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "fetched_at": "2026-12-25T03:45:27.407725+00:00"
-    },
-    "d3b0db5693f6ce77": {
-      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
-      "fetched_at": "2026-12-25T03:45:28.034039+00:00"
-    },
-    "ab2e365b66582f0f": {
-      "title": "Ask HN: Tips to distribute AI agent product",
-      "fetched_at": "2026-12-25T03:45:28.654887+00:00"
-    },
-    "c62ecca1b5307d64": {
-      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
-      "fetched_at": "2026-12-25T03:45:29.271117+00:00"
-    },
-    "6abc0d656744827e": {
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "fetched_at": "2026-12-25T03:45:29.900958+00:00"
-    },
-    "5bb0d3585c88a66f": {
-      "title": "Ask HN: Can We Contain an AI That Generates Code?",
-      "fetched_at": "2026-12-25T03:45:30.521098+00:00"
-    },
-    "75f020e219ab9993": {
-      "title": "Teach AI Unconditional Love",
-      "fetched_at": "2026-12-25T03:45:31.147455+00:00"
-    },
-    "aa198c215927e21f": {
-      "title": "What to Do with Our AI Rage?",
-      "fetched_at": "2026-12-25T03:45:31.771206+00:00"
-    },
-    "eedb19ecf11fbad8": {
-      "title": "AI Agents Need a Permission Slip. Who's Signing It?",
-      "fetched_at": "2026-12-25T03:45:32.402189+00:00"
-    },
-    "a1927000c4d75802": {
-      "title": "Show HN: AI Agents Rank SaaS Companies",
-      "fetched_at": "2026-12-25T03:45:33.061316+00:00"
-    },
-    "5d47445a5e1d886f": {
-      "title": "AI #200: Inside the OODA Loop",
-      "fetched_at": "2026-12-25T03:45:33.686390+00:00"
-    },
-    "79427ab1bdc8042c": {
-      "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-      "fetched_at": "2026-12-25T03:45:34.316363+00:00"
-    },
-    "b7a22aef77a0c41b": {
-      "title": "AI agents look a lot like malware [video]",
-      "fetched_at": "2026-12-25T03:45:34.938714+00:00"
-    },
-    "242664b0562a4c12": {
-      "title": "Dropcap Generation with AI",
-      "fetched_at": "2026-12-25T03:45:35.552991+00:00"
-    },
-    "ac3ea6a0dfbcdd3d": {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "fetched_at": "2026-12-25T03:45:36.192986+00:00"
-    },
-    "fb92c0ad3b8b6e2f": {
-      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-      "fetched_at": "2026-12-25T03:45:38.718942+00:00"
-    },
-    "65a08898b0830d8d": {
-      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-      "fetched_at": "2026-12-25T03:45:39.342317+00:00"
-    },
-    "f90f0268e19a6612": {
-      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "fetched_at": "2026-12-25T03:45:39.961009+00:00"
-    },
-    "b25bd763a44bd184": {
-      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
-      "fetched_at": "2026-12-25T03:45:40.555797+00:00"
-    },
-    "f48fdcb80e858215": {
-      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
-      "fetched_at": "2026-12-25T03:45:41.158824+00:00"
-    },
-    "8deed4e4558a3524": {
-      "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
-      "fetched_at": "2026-12-25T03:45:41.777350+00:00"
-    },
-    "129825cbd58fa3d1": {
-      "title": "Lab equipment stocks soar on AI drug discovery bet",
-      "fetched_at": "2026-12-25T03:46:16.688798+00:00"
-    },
-    "d7f264a625c1b47e": {
-      "title": "Embedding-free topic discovery in Google Shopping",
-      "fetched_at": "2026-12-25T03:46:17.300654+00:00"
-    },
-    "36ff68f800a3b421": {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "fetched_at": "2026-12-25T03:46:17.928304+00:00"
-    },
-    "bff1fae52c60cd56": {
-      "title": "Archaeologists uncover ancient mosaic at site Aristotle taught Alexander",
-      "fetched_at": "2026-12-25T03:46:18.555311+00:00"
-    },
-    "aafed890dcdeb599": {
-      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-      "fetched_at": "2026-12-25T03:46:19.187682+00:00"
-    },
-    "2735f935fa1dc78c": {
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "fetched_at": "2026-12-25T03:46:19.894286+00:00"
-    },
-    "ff1de94431c4f820": {
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "fetched_at": "2026-12-25T03:46:20.536156+00:00"
-    },
-    "4076258a1031f297": {
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "fetched_at": "2026-12-25T03:46:21.154547+00:00"
-    },
     "9b5efda7590130bf": {
       "title": "Jensen Huang and the dark side of the founder myth",
       "fetched_at": "2026-12-25T12:47:04.015842+00:00"
@@ -2103,7 +1967,87 @@
     "bf7a662d0db8aaec": {
       "title": "Show HN: Personalized Event Discovery",
       "fetched_at": "2027-01-01T22:59:17.558087+00:00"
+    },
+    "54533b0b9b5e05f3": {
+      "title": "Permit, common for dry cleaners, is now being used to build AI power plants",
+      "fetched_at": "2027-01-02T03:57:46.448000+00:00"
+    },
+    "8895b62abd32acdd": {
+      "title": "Stripping PNG and JPEG AI metadata losslessly in pure Node.js (zero deps)",
+      "fetched_at": "2027-01-02T03:57:47.004504+00:00"
+    },
+    "874c30cdef48f1f8": {
+      "title": "Reasons to be optimistic about software engineering and AI",
+      "fetched_at": "2027-01-02T03:57:47.561446+00:00"
+    },
+    "0f8d881418c13ef9": {
+      "title": "AI Has Dehumanized Me",
+      "fetched_at": "2027-01-02T03:57:48.114579+00:00"
+    },
+    "c37fa9280f612b32": {
+      "title": "A Brief History of Modern AI Systems",
+      "fetched_at": "2027-01-02T03:57:48.667247+00:00"
+    },
+    "c3cc0f88a3a6867d": {
+      "title": "Open source should be more open in the age of AI",
+      "fetched_at": "2027-01-02T03:57:49.243211+00:00"
+    },
+    "fca295bba134112e": {
+      "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+      "fetched_at": "2027-01-02T03:57:49.797186+00:00"
+    },
+    "7d5e46e984264ba6": {
+      "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+      "fetched_at": "2027-01-02T03:57:50.352089+00:00"
+    },
+    "5d209a17c70aad84": {
+      "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+      "fetched_at": "2027-01-02T03:57:50.908161+00:00"
+    },
+    "7a4abf965a09977d": {
+      "title": "AI labs hire outside safety auditors under White House accord",
+      "fetched_at": "2027-01-02T03:57:51.462851+00:00"
+    },
+    "7d7cab3b841a1703": {
+      "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "fetched_at": "2027-01-02T03:57:52.022929+00:00"
+    },
+    "7f9152798a3acd80": {
+      "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+      "fetched_at": "2027-01-02T03:57:52.576860+00:00"
+    },
+    "2d5064afdd9a5eee": {
+      "title": "AI is destroying the UK job market, programming roles among the most impacted",
+      "fetched_at": "2027-01-02T03:57:53.133214+00:00"
+    },
+    "ce14a1d6e0c63059": {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "fetched_at": "2027-01-02T03:57:53.694308+00:00"
+    },
+    "88be6311cddcc81b": {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "fetched_at": "2027-01-02T03:57:54.246953+00:00"
+    },
+    "db233cffc4e20ab6": {
+      "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
+      "fetched_at": "2027-01-02T03:57:57.048902+00:00"
+    },
+    "d054d256299899f1": {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "fetched_at": "2027-01-02T03:57:59.242717+00:00"
+    },
+    "998270fc13774009": {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "fetched_at": "2027-01-02T03:57:59.801009+00:00"
+    },
+    "8cf15bd33c5625ce": {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "fetched_at": "2027-01-02T03:58:00.375512+00:00"
+    },
+    "09f26c4718a8938f": {
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "fetched_at": "2027-01-02T03:58:00.933693+00:00"
     }
   },
-  "last_updated": "2027-01-01T22:59:17.637770+00:00"
+  "last_updated": "2027-01-02T03:58:00.970934+00:00"
 }
